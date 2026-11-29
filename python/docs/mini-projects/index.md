@@ -35,6 +35,8 @@ keywords: "overview, user, input, python, use, find, replace, split"
 
 **📝 Overview:** To create a simple "Guess the Number" game in Python using a `while` loop, demonstrating core programming concepts such as random number generation, user input, conditional statements (`if-elif-else`), and iteration.
 
+---
+
 ## [Simple Weather App with API Integration](python-weather-app.md)
 
 Develop a Python-based Weather Application that retrieves real-time weather information for a city using the OpenWeatherMap API. The application displays temperature, weather conditions, humidity, and wind speed while handling invalid inputs and API errors.

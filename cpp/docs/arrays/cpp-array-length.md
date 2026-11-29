@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "C++ Array Length — How to Get Array Size with sizeof & std::size"
+title: "C++ Array Length — How to Finding the Length of an Array"
 description: "Learn how to determine an array's length in C++ using sizeof, std::size, and template helpers. Clear examples, common pitfalls, and best practices for safe array sizing."
 keywords: C++ array length, array size C++, sizeof array, std::size, compute array length, C++ arrays tutorial, array length example, array size pitfalls
 ---
