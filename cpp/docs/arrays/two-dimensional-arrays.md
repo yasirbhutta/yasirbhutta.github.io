@@ -36,8 +36,6 @@ Suppose a teacher wants to store the marks of 3 students in 4 subjects.
 
 Instead of declaring 12 separate variables, we can use a two-dimensional array.
 
-[Learn Slicing in 2D Arrays | Indexing and Slicing](https://images.openai.com/static-rsc-4/6MMuqjQjhTi84-NxXl2FZSNHpYw4J-S1VhQyc6pXzGwBBuekj3KdYzYU80hsP-_pKHdysMFYZUWuHs9CcAPIBYPJkPQSuIu1GLS6uWssKcPddVljhYPf4lhB4c3yprCqG292k9HY7723e2mKZLJSoqQfKUqtWbNHwN3BNP0AalU?purpose=inline)
-
 | Student   | English | Maths | Computer | Physics |
 | --------- | ------- | ----- | -------- | ------- |
 | Student 1 | 75      | 80    | 85       | 90      |
@@ -68,25 +66,9 @@ This array contains:
 
 **Total Elements = Rows × Columns**
 
-\\[ 3 \times 4 = 12 \\]
-
-### Understanding Array Indexes
-
-In C++, array indexing starts from **0**, not 1. Each element in a two-dimensional array is identified by two indexes:
-
-- **First index:** Represents the row number.
-- **Second index:** Represents the column number.
-
-Consider the following two-dimensional array:
-
-```cpp
-int marks[3][4] = {
-    {75, 80, 85, 90},
-    {65, 70, 75, 80},
-    {85, 90, 95, 88}
-};
-
-**Important:** The first index represents the row, and the second index represents the column.
+$$
+3 \times 4 = 12
+$$
 
 ## **3. Declaration of a Two-Dimensional Array**
 
@@ -190,23 +172,86 @@ int main()
 }
 ```
 
-### **Understand the Code**
+This array contains:
 
-| Statement     | Output | Explanation              |
-| ------------- | ------ | ------------------------ |
-| `marks[0][0]` | 75     | First row, first column  |
-| `marks[1][2]` | 75     | Second row, third column |
-| `marks[2][3]` | 88     | Third row, fourth column |
+- 3 rows (students).
+- 4 columns (subjects).
+- 12 total elements.
 
-**Program Output:**
+### **Visual representation of a 2D array**
 
-```cpp
-75
-75
-88
+The following table shows the array values with their row and column indexes.
+
+| Row / Column | Column 0 | Column 1 | Column 2 | Column 3 |
+| ------------ | -------- | -------- | -------- | -------- |
+| **Row 0**    | 75       | 80       | 85       | 90       |
+| **Row 1**    | 65       | 70       | 75       | 80       |
+| **Row 2**    | 85       | 90       | 95       | 88       |
+
+**Understanding indexes:**
+
+- Row indexes: `0, 1, 2`
+- Column indexes: `0, 1, 2, 3`
+
+Remember: Array indexes always start from **0** in C++.
+
+### **Understanding each element's index**
+
+In C++, we access an element using:
+
+```
+marks[row][column]
 ```
 
-### **Modify the Code – Practice 1**
+| Element (Marks) | Row Index | Column Index | C++ Access    |
+| --------------- | --------- | ------------ | ------------- |
+| 75              | 0         | 0            | `marks[0][0]` |
+| 80              | 0         | 1            | `marks[0][1]` |
+| 85              | 0         | 2            | `marks[0][2]` |
+| 90              | 0         | 3            | `marks[0][3]` |
+| 65              | 1         | 0            | `marks[1][0]` |
+| 70              | 1         | 1            | `marks[1][1]` |
+| 75              | 1         | 2            | `marks[1][2]` |
+| 80              | 1         | 3            | `marks[1][3]` |
+| 85              | 2         | 0            | `marks[2][0]` |
+| 90              | 2         | 1            | `marks[2][1]` |
+| 95              | 2         | 2            | `marks[2][2]` |
+| 88              | 2         | 3            | `marks[2][3]` |
+
+### **Accessing individual elements**
+
+To access a particular mark, specify its row and column indexes.
+
+```cpp
+cout << marks[0][0];  // Output: 75
+cout << marks[1][2];  // Output: 75
+cout << marks[2][3];  // Output: 88
+```
+
+For example:
+
+`marks[1][2]` means:
+
+- `1` → Second row.
+- `2` → Third column.
+- Value → `75`.
+
+
+### **Important points to remember**
+
+| Concept            | Explanation        |
+| ------------------ | ------------------ |
+| Array declaration  | `int marks[3][4]`  |
+| Number of rows     | 3                  |
+| Number of columns  | 4                  |
+| First row index    | 0                  |
+| First column index | 0                  |
+| Last row index     | 2                  |
+| Last column index  | 3                  |
+| Total elements     | 3 × 4 = 12         |
+| Last element       | `marks[2][3]` = 88 |
+
+### **Modify the Code**
 
 Try making the following changes:
 
@@ -412,7 +457,7 @@ Suppose a weather department wants to record the morning and evening temperature
 
 We can use a two-dimensional array to store this information.
 
-[Exercices - 01-Nombres Relatifs](https://images.openai.com/static-rsc-4/kU-MxVoI65E-LUU1LDcit8F08HZH6CqnhnTV4kNAFS9fv8M9ngnqO6WQGUR2nYwhTR_I0PUJ936DaZRh_Qc05jEAlFsw-muRajfcfOtxtPwRIL4-tlztJjJnErPDR--QA84GDpRTYsH2P5RVSdYMcNFqBBsTpa8t4FYgIjEFFoI?purpose=inline)
+![Exercices - 01-Nombres Relatifs](https://images.openai.com/static-rsc-4/kU-MxVoI65E-LUU1LDcit8F08HZH6CqnhnTV4kNAFS9fv8M9ngnqO6WQGUR2nYwhTR_I0PUJ936DaZRh_Qc05jEAlFsw-muRajfcfOtxtPwRIL4-tlztJjJnErPDR--QA84GDpRTYsH2P5RVSdYMcNFqBBsTpa8t4FYgIjEFFoI?purpose=inline)
 
 [monsieur-garcia.prof](https://monsieur-garcia.prof/Divers/Archives/2024-2025/Cinqui%C3%A8me/01-Nombres_Relatifs/Exercices)
 
@@ -609,167 +654,6 @@ Displays A for Absent.
 
 **Important:** Always use valid row and column indexes. For an array declared as `int arr[3][4]`, valid row indexes are 0–2 and valid column indexes are 0–3.
 
-## **11. Programming Exercises**
-
-Try these exercises to improve your understanding and programming skills.
-
-Beginner
-
-**Exercise 1: Display a 3 × 3 Matrix**
-
-Write a C++ program to declare and initialize a 3 × 3 integer array. Display all elements using nested loops.
-
-**Requirements:**
-
-- Declare a two-dimensional array.
-- Initialize nine integer values.
-- Display the elements in matrix form.
-
-  Beginner
-
-  **Exercise 2: Input and Display a Matrix**
-
-Write a program that takes nine integers from the user and displays them in a 3 × 3 matrix.
-
-**Requirements:**
-
-- Use nested loops for input.
-- Use nested loops for output.
-- Display the matrix in rows and columns.
-
-  Intermediate
-
-  **Exercise 3: Calculate the Sum of All Elements**
-
-Write a program to input a 3 × 3 matrix and calculate the sum of all its elements.
-
-**Requirements:**
-
-- Declare and input a 3 × 3 array.
-- Use nested loops to access elements.
-- Calculate the total sum.
-- Display the result.
-
-  Intermediate
-
-  **Exercise 4: Calculate Row-wise Sum**
-
-Write a program to input a 3 × 4 matrix and calculate the sum of each row separately.
-
-**Requirements:**
-
-- Input 12 integers.
-- Calculate the sum of each row.
-- Display the sum of all three rows.
-
-  Real-World Application
-
-  **Exercise 5: Monthly Sales Record**
-
-A shop maintains the sales records of four products for three months.
-
-Write a program to store and display the sales of each product.
-
-**Requirements:**
-
-- Use a 2D array with four rows and three columns.
-- Take sales values from the user.
-- Calculate the total sales of each product.
-- Calculate the total sales for all products.
-
-  Real-World Application
-
-  **Exercise 6: Student Marks Management System**
-
-A teacher wants to maintain the marks of five students in four subjects.
-
-Write a program to input and display student marks.
-
-**Requirements:**
-
-- Use a 2D array with five rows and four columns.
-- Take marks from the user.
-- Calculate the total marks of each student.
-- Calculate the average marks of each student.
-- Display the results.
-
-## **12. Quick Knowledge Check**
-
-**Test your understanding**
-
-0 / 5 answered
-
-**Q1. What does a two-dimensional array store?**
-
-A. Only one value
-
-B. Values in rows and columns
-
-C. Different data types in one element
-
-D. Only characters
-
-Check answer
-
-**Q2. What is the first element of int arr[3][4]?**
-
-A. arr[1][1]
-
-B. arr[0][1]
-
-C. arr[0][0]
-
-D. arr[3][4]
-
-Check answer
-
-**Q3. How many elements are present in int arr[3][4]?**
-
-A. 7
-
-B. 12
-
-C. 16
-
-D. 9
-
-Check answer
-
-**Q4. Which loop controls the rows in the usual nested-loop approach?**
-
-A. Inner loop
-
-B. Outer loop
-
-C. Both always control columns
-
-D. Neither
-
-Check answer
-
-**Q5. What does arr[1][2] represent?**
-
-A. First row, second column
-
-B. Second row, third column
-
-C. Third row, second column
-
-D. Second row, second column
-
-Check answer
-
-Reset knowledge check
-
-## **13. Lesson Summary**
-
-In this lesson, we learned:
-
-- What two-dimensional arrays are and why they are useful.
-- How to declare and initialize 2D arrays.
-- How to access individual elements using row and column indexes.
-- How to use nested loops to input and display array elements.
-- How to solve real-world problems using 2D arrays.
 
 ### **References and Bibliography**
 
