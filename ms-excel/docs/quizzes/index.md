@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Microsoft Excel Quizzes and Practice Tests
+title: "Microsoft Excel Quizzes and Practice Tests"
 description: "Test and improve your Microsoft Excel skills with beginner-friendly quizzes covering Excel basics, cell formatting, formulas, and essential spreadsheet concepts."
 keywords: Microsoft Excel quizzes, Excel practice tests, Excel basics quiz, Excel formatting quiz, Excel formulas quiz, Excel MCQs, spreadsheet skills, Excel for beginners
 ---

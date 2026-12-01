@@ -13,6 +13,7 @@ Practice C++ programming topic by topic. Each topic includes three types of acti
 - [Input & Output](#input-output)
 - [Conditional Structures](#conditional-structures)
 - [Loops](#loops)
+- [Arrays](#Arrays)
   
 ---
 

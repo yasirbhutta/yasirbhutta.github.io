@@ -11,11 +11,11 @@ It combines Excel's spreadsheet capabilities with Python libraries such as panda
 
 ## **1. How to enable Python in Excel**
 
-[How to Use Python in Excel | Built In](https://images.openai.com/static-rsc-4/hbb9S_J5hJ9BvCo1J7u3WcJTrQMND-Re8ldoIDdFZAZzmZz5DsapgDNOtgrN_3s30f2JLt2Tn4EmuRFUSK6UO0rxbOnZm3XQhu1B6GUAhKYUUfGk9iuu2ytzY0_fTr3F5aZXcuzscP1wMgPzKn69Lq-Q7-gGfrIW5VZdeq5zZcI?purpose=inline)
+![How to Use Python in Excel | Built In](https://images.openai.com/static-rsc-4/hbb9S_J5hJ9BvCo1J7u3WcJTrQMND-Re8ldoIDdFZAZzmZz5DsapgDNOtgrN_3s30f2JLt2Tn4EmuRFUSK6UO0rxbOnZm3XQhu1B6GUAhKYUUfGk9iuu2ytzY0_fTr3F5aZXcuzscP1wMgPzKn69Lq-Q7-gGfrIW5VZdeq5zZcI?purpose=inline)
 
-[Writing Python code within an Excel workbook to fill cells](https://images.openai.com/static-rsc-4/0ADs-DBNEmBQhO3_iADfDnqyvWv-Lv1iPn7QpQCBfBRdY2mXiWhnkBc6GCnsEWCi4N2STqK-vsgWbAdgYgcQI-1hnvJXp2KsJL3KXZemEMMAPWbLzYpmTPJznn2LotKwTmKddXK0ZElsd7WJCbHhOjfTmqEQiBmC6ypbnyFj-Ek?purpose=inline)
+![Writing Python code within an Excel workbook to fill cells](https://images.openai.com/static-rsc-4/0ADs-DBNEmBQhO3_iADfDnqyvWv-Lv1iPn7QpQCBfBRdY2mXiWhnkBc6GCnsEWCi4N2STqK-vsgWbAdgYgcQI-1hnvJXp2KsJL3KXZemEMMAPWbLzYpmTPJznn2LotKwTmKddXK0ZElsd7WJCbHhOjfTmqEQiBmC6ypbnyFj-Ek?purpose=inline)
 
-[PY function: How to use Python in Excel - gHacks Tech News](https://images.openai.com/static-rsc-4/T73XlLCZFSBrRN1hTjNi53Ol7xtsGayq8YPRNnRzDlzbdnq6UmHrWQgNoBkG4dbU76kvc3ulmJmMip6mWbbzueJG7lsf7N9tdLEpOuwJvOxo6P1orVlRPKJ57564QqPNvIq2OFfHnh-A2Q0mgFR8yXnWOhtTZTioyyFMMkSgusg?purpose=inline)
+![PY function: How to use Python in Excel - gHacks Tech News](https://images.openai.com/static-rsc-4/T73XlLCZFSBrRN1hTjNi53Ol7xtsGayq8YPRNnRzDlzbdnq6UmHrWQgNoBkG4dbU76kvc3ulmJmMip6mWbbzueJG7lsf7N9tdLEpOuwJvOxo6P1orVlRPKJ57564QqPNvIq2OFfHnh-A2Q0mgFR8yXnWOhtTZTioyyFMMkSgusg?purpose=inline)
 
 1. Open Microsoft Excel.
 2. Open a supported Microsoft 365 Excel workbook.
@@ -119,7 +119,7 @@ Excel displays the resulting chart as a Python visual.
 
 Python in Excel has security restrictions. For example, you cannot directly use `pandas.read_excel()` to open arbitrary local files. Import external data through Power Query instead.&#x20;
 
-[image](https://www.google.com/s2/favicons?domain=https://support.microsoft.com\&sz=32)
+![image](https://www.google.com/s2/favicons?domain=https://support.microsoft.com\&sz=32)
 
 Microsoft Support+1
 
@@ -129,7 +129,7 @@ Microsoft Support+1
 
 Python in Excel requires an eligible Microsoft 365 subscription and supported Excel version. Availability differs between Business, Education, Personal and Family subscriptions.
 
-[image](https://www.google.com/s2/favicons?domain=https://support.microsoft.com\&sz=32)
+![image](https://www.google.com/s2/favicons?domain=https://support.microsoft.com\&sz=32)
 
 
 ## **8. Suggested lessons for your Microsoft Excel Mastery Series**
