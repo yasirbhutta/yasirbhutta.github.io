@@ -68,7 +68,7 @@ keywords: CS-303, Programming Fundamentals, C++, weekly teaching schedule, C++ p
   
 ### Week 13
 
-* **Lecture 1:** Two-Dimensional Arrays: Examples
+* **Lecture 1:** Introduction to Two-Dimensional Arrays in C++: Declaration, Initialization, Indexing, Element Access, and Traversal Using Nested Loops.
 * **Lecture 2:** 
 
 ### Week 14
