@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "PostgreSQL Backup and Restore"
+title: "gi"
 description: Learn how to back up and restore PostgreSQL databases using pg_dump, pg_restore, psql, and pgAdmin, including backup formats, table backups, and recovery best practices.
 keywords: PostgreSQL backup, PostgreSQL restore, pg_dump, pg_restore, psql, pgAdmin, custom format backup, database backup, database restore, PostgreSQL recovery
 ---
@@ -145,10 +145,6 @@ The custom-format backup can be restored using `pg_restore`.
 ## 9. Creating a Backup Using pgAdmin
 
 pgAdmin provides a graphical interface for creating database backups.
-
-![How to Dump Your Database – Data Science for Social Good](https://images.openai.com/static-rsc-4/0BBBitFP2t-tOMOJjFIGrOlRSVj3jOWeXIyIQlMki2T-z7B940YawwAsBXGat3o6ziZtGV7AGg0w3ZIZ9aydm797bj1Wg5lY4lJNx7ziyC4Kfewx3mhCEjyqt1DFYRh9Htg8pTWyPD8Gr9YsIokdkpTNzo4gBxLaIDEznoJ3z5U?purpose=inline)
-
-[Backup Dialog — pgAdmin 4 9.12 documentation](https://images.openai.com/static-rsc-4/t2nG29Fn_76-h5dxuyEKOl_2lqoU3oKyqViZ3JBEaDWwGh-rfFWaUYisxQ07RF-tWJvcQ8Ol7KjFOq9Yx9-bHqU0LaIeqFkw4ZKVOZODDwz7BaBd4EFjn7pOIb0ThyH5X9sfqC88lyi6ptypRdsE8zX4-FzKz56zYlqnQg0Hj54?purpose=inline)
 
 Follow these steps:
 
