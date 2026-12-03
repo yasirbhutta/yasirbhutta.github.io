@@ -1,4 +1,9 @@
-# Student Notes: Backup and Restore in PostgreSQL
+---
+layout: page
+title: "PostgreSQL Backup and Restore"
+description: Learn how to back up and restore PostgreSQL databases using pg_dump, pg_restore, psql, and pgAdmin, including backup formats, table backups, and recovery best practices.
+keywords: PostgreSQL backup, PostgreSQL restore, pg_dump, pg_restore, psql, pgAdmin, custom format backup, database backup, database restore, PostgreSQL recovery
+---
 
 ## 1. Introduction
 
@@ -31,7 +36,7 @@ Suppose a university has a database named `university_db`.
 
 We can create a backup file:
 
-```
+```bash
 university_db.backup
 ```
 
@@ -97,7 +102,7 @@ The `pg_dump` utility creates a backup of a PostgreSQL database.
 
 Syntax:
 
-```
+```bash
 pg_dump -U username -d database_name -f backup_file.sql
 ```
 
@@ -110,13 +115,13 @@ Explanation:
 
 Example:
 
-```
-pg_dump -U postgres -d university_db -f university_backup.sql
+```bash
+pg_dump -U postgres -d dvdrental -f "d:\backup\dvd_backup.sql"
 ```
 
 This command creates a plain SQL backup file named:
 
-```
+```bash
 university_backup.sql
 ```
 
@@ -126,8 +131,8 @@ We can create a custom-format backup using the `-F c` option.
 
 Example:
 
-```
-pg_dump -U postgres -d university_db -F c -f university_backup.backup
+```bash
+pg_dump -U postgres -d dvdrental -F c -f "d:\backup\dvd_backup.backup"
 ```
 
 Explanation:
@@ -141,7 +146,7 @@ The custom-format backup can be restored using `pg_restore`.
 
 pgAdmin provides a graphical interface for creating database backups.
 
-[How to Dump Your Database – Data Science for Social Good](https://images.openai.com/static-rsc-4/0BBBitFP2t-tOMOJjFIGrOlRSVj3jOWeXIyIQlMki2T-z7B940YawwAsBXGat3o6ziZtGV7AGg0w3ZIZ9aydm797bj1Wg5lY4lJNx7ziyC4Kfewx3mhCEjyqt1DFYRh9Htg8pTWyPD8Gr9YsIokdkpTNzo4gBxLaIDEznoJ3z5U?purpose=inline)
+![How to Dump Your Database – Data Science for Social Good](https://images.openai.com/static-rsc-4/0BBBitFP2t-tOMOJjFIGrOlRSVj3jOWeXIyIQlMki2T-z7B940YawwAsBXGat3o6ziZtGV7AGg0w3ZIZ9aydm797bj1Wg5lY4lJNx7ziyC4Kfewx3mhCEjyqt1DFYRh9Htg8pTWyPD8Gr9YsIokdkpTNzo4gBxLaIDEznoJ3z5U?purpose=inline)
 
 [Backup Dialog — pgAdmin 4 9.12 documentation](https://images.openai.com/static-rsc-4/t2nG29Fn_76-h5dxuyEKOl_2lqoU3oKyqViZ3JBEaDWwGh-rfFWaUYisxQ07RF-tWJvcQ8Ol7KjFOq9Yx9-bHqU0LaIeqFkw4ZKVOZODDwz7BaBd4EFjn7pOIb0ThyH5X9sfqC88lyi6ptypRdsE8zX4-FzKz56zYlqnQg0Hj54?purpose=inline)
 
@@ -168,13 +173,13 @@ We can restore it using the `psql` utility.
 
 Syntax:
 
-```
+```sql
 psql -U username -d database_name -f backup_file.sql
 ```
 
 Example:
 
-```
+```sql
 psql -U postgres -d university_db -f university_backup.sql
 ```
 
@@ -188,14 +193,14 @@ If you want to restore the backup into a new database, first create the database
 
 Connect to PostgreSQL and execute:
 
-```
+```sql
 CREATE DATABASE university_restore;
 ```
 
 Then restore the plain SQL backup:
 
-```
-psql -U postgres -d university_restore -f university_backup.sql
+```sql
+>psql -U postgres -d db_restore -f d:\backup\dvd_backup.sql;
 ```
 
 This restores the backup contents into `university_restore`.
@@ -206,14 +211,14 @@ The `pg_restore` utility restores custom, directory, and tar-format backups.
 
 Syntax:
 
-```
+```sql
 pg_restore -U username -d database_name backup_file
 ```
 
 Example:
 
 ```
-pg_restore -U postgres -d university_restore university_backup.backup
+pg_restore -U postgres -d db_restore2 d:\backup\dvd_backup.backup
 ```
 
 This restores the custom-format backup into the `university_restore` database.
@@ -241,13 +246,11 @@ This is useful when the backup contains the database creation information.
 
 We can also restore a database through pgAdmin.
 
-[How to Restore a Database in pgAdmin 4](https://images.openai.com/static-rsc-4/ubQ3-tyET0ZgTQ-_XVTwpW20Bc6oyqTMVNsNAKs7MtVwT2CQaRAI9kBqjp0F2eioLIUchYPs5_ntGQk5FyS8nHFgYbLfaw56o6cCn8E1K4ugXTr9SBUzaEGcno1uM7g3VnclLFNU_owOgSx-30fIX3mwb0JqJ1s3GqmNAu0bMFM?purpose=inline)
+![How to Restore a Database in pgAdmin 4](https://images.openai.com/static-rsc-4/ubQ3-tyET0ZgTQ-_XVTwpW20Bc6oyqTMVNsNAKs7MtVwT2CQaRAI9kBqjp0F2eioLIUchYPs5_ntGQk5FyS8nHFgYbLfaw56o6cCn8E1K4ugXTr9SBUzaEGcno1uM7g3VnclLFNU_owOgSx-30fIX3mwb0JqJ1s3GqmNAu0bMFM?purpose=inline)
 
-[Restore Dialog — pgAdmin 4 9.17 documentation](https://images.openai.com/static-rsc-4/EK19X33laHS3on33WX6RASW4WKeBGZXm1exd55T5TDAOdBDS_8EmqAvWrV-V9qWzETv1F_ea_vHS8uYbxIQpofPkxLU9svrar1g0cAwBX-Y1Pe7l3sQAX5wTGyTZTEaPPtNKulpH17Snah8U4nt3K7gAsorsi1lF8-kqvEdgfrw?purpose=inline)
+![Restore Dialog — pgAdmin 4 9.17 documentation](https://images.openai.com/static-rsc-4/EK19X33laHS3on33WX6RASW4WKeBGZXm1exd55T5TDAOdBDS_8EmqAvWrV-V9qWzETv1F_ea_vHS8uYbxIQpofPkxLU9svrar1g0cAwBX-Y1Pe7l3sQAX5wTGyTZTEaPPtNKulpH17Snah8U4nt3K7gAsorsi1lF8-kqvEdgfrw?purpose=inline)
 
-4
-
-Follow these steps:
+**Follow these steps:**
 
 1. Open pgAdmin.
 2. Connect to your PostgreSQL server.
@@ -272,13 +275,13 @@ We can back up an individual table using `pg_dump` with the `-t` option.
 
 Syntax:
 
-```
+```sql
 pg_dump -U username -d database_name -t table_name -f backup.sql
 ```
 
 Example:
 
-```
+```sql
 pg_dump -U postgres -d university_db -t students -f students_backup.sql
 ```
 
@@ -290,7 +293,7 @@ A custom-format backup can be used to restore selected tables.
 
 Example:
 
-```
+```sql
 pg_restore -U postgres -d university_restore -t students university_backup.backup
 ```
 
@@ -304,7 +307,7 @@ The `pg_dumpall` utility creates a backup of all databases in a PostgreSQL serve
 
 Syntax:
 
-```
+```sql
 pg_dumpall -U postgres -f all_databases.sql
 ```
 
@@ -312,7 +315,7 @@ This creates a plain SQL file containing the server-wide backup.
 
 To restore it:
 
-```
+```sql
 psql -U postgres -d postgres -f all_databases.sql
 ```
 
@@ -326,7 +329,7 @@ Use the `-l` option with `pg_restore`.
 
 Example:
 
-```
+```sql
 pg_restore -l university_backup.backup
 ```
 
@@ -348,7 +351,7 @@ This is called a schema-only backup.
 
 Example:
 
-```
+```sql
 pg_dump -U postgres -d university_db --schema-only -f schema_backup.sql
 ```
 
@@ -368,7 +371,7 @@ We can also create a backup containing only the table data without the database 
 
 Example:
 
-```
+```sql
 pg_dump -U postgres -d university_db --data-only -f data_backup.sql
 ```
 
@@ -388,7 +391,7 @@ PostgreSQL custom-format backups support compression.
 
 Example:
 
-```
+```sql
 pg_dump -U postgres -d university_db -F c -Z 6 -f university_backup.backup
 ```
 
@@ -410,19 +413,19 @@ We can check whether they are installed and accessible.
 
 Example:
 
-```
+```sql
 pg_dump --version
 ```
 
 Check the restore utility:
 
-```
+```sql
 pg_restore --version
 ```
 
 Check the psql utility:
 
-```
+```sql
 psql --version
 ```
 
@@ -430,7 +433,7 @@ If these commands are not recognized, check whether the PostgreSQL `bin` directo
 
 On Windows, the tools are commonly located in a directory similar to:
 
-```
+```bash
 C:\Program Files\PostgreSQL\17\bin
 ```
 
@@ -456,7 +459,7 @@ Let's perform a complete practical exercise using a database named `university_d
 
 ### Step 1: Create a Database
 
-```
+```sql
 CREATE DATABASE university_db;
 ```
 
@@ -466,7 +469,7 @@ In pgAdmin, select `university_db` and open the Query Tool.
 
 ### Step 3: Create a Table
 
-```
+```sql
 CREATE TABLE students (
     student_id INT PRIMARY KEY,
     student_name VARCHAR(50),
@@ -476,7 +479,7 @@ CREATE TABLE students (
 
 ### Step 4: Insert Sample Records
 
-```
+```sql
 INSERT INTO students
 VALUES
 (1, 'Ali', 'Computer Science'),
@@ -486,7 +489,7 @@ VALUES
 
 ### Step 5: Verify the Records
 
-```
+```sql
 SELECT * FROM students;
 ```
 
@@ -494,13 +497,13 @@ SELECT * FROM students;
 
 Run this command in the operating system terminal:
 
-```
+```sql
 pg_dump -U postgres -d university_db -F c -f university_backup.backup
 ```
 
 ### Step 7: Create a New Database
 
-```
+```sql
 CREATE DATABASE university_restore;
 ```
 
@@ -508,7 +511,7 @@ CREATE DATABASE university_restore;
 
 Run:
 
-```
+```sql
 pg_restore -U postgres -d university_restore university_backup.backup
 ```
 
@@ -516,7 +519,7 @@ pg_restore -U postgres -d university_restore university_backup.backup
 
 Connect to `university_restore` and execute:
 
-```
+```sql
 SELECT * FROM students;
 ```
 
@@ -547,7 +550,7 @@ The records from the original database have been restored into a new database.
 
 Example backup file naming:
 
-```
+```bash
 university_backup_2026-11-09.backup
 ```
 
@@ -661,7 +664,3 @@ Exercise 15: Back up all PostgreSQL databases using `pg_dumpall`.
 | Data-only backup      | `pg_dump -U postgres -d university_db --data-only -f data.sql`     |
 | List backup contents  | `pg_restore -l backup.backup`                                      |
 | Check tool version    | `pg_dump --version`                                                |
-
-Next Lesson: PostgreSQL User Management and Roles
-
-In the next lesson, students will learn how to create database users, create roles, assign permissions, change passwords, and manage database access using `CREATE USER`, `CREATE ROLE`, `GRANT`, and `REVOKE`.
