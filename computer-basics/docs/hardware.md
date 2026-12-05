@@ -67,7 +67,7 @@ url: /computer-basics/
 - The physical parts of a computer are called hardware.
 - The user can see and touch hardware. computer is a collection of several different parts
 
-![Computer](images/computer.png)
+![Computer](/images/content/computer-basics/computer.png)
 
 **Fig. 1.** Desktop computer sytem [5].
 
@@ -94,18 +94,6 @@ Other types of computer hardware include:
 
 - [Video: Computer Basics- Inside a Computer](https://youtu.be/HB4I2CgkcCo?si=rexzU0om0nweOy0r)
 - [Video: What are internal components of CPU? Animated E learning Video](https://youtu.be/s_Jv2k27A9U?si=9Z5QPUnhgAsF3tsb)
-
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1602443888929206"
-     crossorigin="anonymous"></script>
-<ins class="adsbygoogle"
-     style="display:block; text-align:center;"
-     data-ad-layout="in-article"
-     data-ad-format="fluid"
-     data-ad-client="ca-pub-1602443888929206"
-     data-ad-slot="6296238623"></ins>
-<script>
-     (adsbygoogle = window.adsbygoogle || []).push({});
-</script>
 
 ### Input Devices
 
@@ -208,18 +196,6 @@ Microphones are essential for a variety of tasks on a computer, including:
 
 Most computers have a built-in microphone, but you can also purchase external microphones that offer better sound quality. 
 
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1602443888929206"
-     crossorigin="anonymous"></script>
-<ins class="adsbygoogle"
-     style="display:block; text-align:center;"
-     data-ad-layout="in-article"
-     data-ad-format="fluid"
-     data-ad-client="ca-pub-1602443888929206"
-     data-ad-slot="6296238623"></ins>
-<script>
-     (adsbygoogle = window.adsbygoogle || []).push({});
-</script>
-
 ### Output Devices
 
 - The hardware components that are used to receive information from the computer are called output devices.
@@ -274,13 +250,13 @@ The contrast ratio (CR) is a property of a display system, defined as the ratio 
 - **Laser printers:** Laser printers use toner for fast prints at a lower cost per page, ideal for high-volume black and white printing.
   - Laser printers use powdered toner.[4]
 
-![toner](images/toner_256x.jpg)
+![toner](/images/content/computer-basics/toner_256x.jpg)
 Image source: [amazon.in](https://www.amazon.in/HP-146A-Laserjet-Toner-Cartridge/dp/B0BZPX76WG)
 
 - **Dot-matrix printers:** Less common today, they were known for their reliability and ability to print multiple carbon copies, but with `noisier operation` and `lower print quality`.
   - Dot-matrix printers use an ink-soaked ribbon. The print head strikes the ribbon against the paper to form characters and images. This type of ink delivery is known as impact printing. [4]
 
-![printer ribbon](images/ribbon.jpg)
+![printer ribbon](/images/content/computer-basics/ribbon.jpg)
 
 Image source: [shopse.pk](https://shopse.pk/product/print-rate-printer-ribbon-lq-1000-print-rite/)
 
@@ -293,7 +269,7 @@ There are different types of computer speakers available, each catering to vario
 
 - **External speakers:** These are the most common type. They come in various sizes and configurations, from simple two-speaker stereo systems to surround sound setups for an immersive audio experience.
 
-![speakers](images/speakers.jpg)
+![speakers](/images/content/computer-basics/speakers.jpg)
 
 Image source: [freepik.com](https://www.freepik.com/free-vector/realistic-3d-black-speaker-background_4471533.htm#fromView=search&page=1&position=2&uuid=3b85517e-6f61-4e9e-a512-e2a49829f4b8)
 
@@ -320,18 +296,6 @@ How they work:
 - **Presentations:** Businesses and educators often use them to display presentations, charts, and other visual aids for a larger audience.
 - **Movies and entertainment:** They can be used for home entertainment to watch movies or play video games on a bigger screen.
 - **Public displays:** In some cases, they might be used for public displays of information or advertising in spaces like airports or train stations.
-
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1602443888929206"
-     crossorigin="anonymous"></script>
-<ins class="adsbygoogle"
-     style="display:block; text-align:center;"
-     data-ad-layout="in-article"
-     data-ad-format="fluid"
-     data-ad-client="ca-pub-1602443888929206"
-     data-ad-slot="6296238623"></ins>
-<script>
-     (adsbygoogle = window.adsbygoogle || []).push({});
-</script>
 
 ### CPU or Processor
 
@@ -400,23 +364,13 @@ The performance of your CPU significantly impacts how fast your computer can run
 - **Control Center:** It houses the chipset, a group of specialized chips that manage communication between different parts and control functions like USB ports, audio, and network connectivity.
 - **Power Delivery:** The motherboard distributes power from the power supply unit (PSU) to all the connected components.
 
-![motherboard image](images/motherboard_512x.jpg)
+![motherboard image](/images/content/computer-basics/motherboard_512x.jpg)
 Image by [macrovector](https://www.freepik.com/free-vector/system-plate-pc-isometric-illustration-with-semiconductor-elements-slots-microchips-capacitors-diodes-transistors_7496526.htm#query=ram%20primary%20memory&position=18&from_view=search&track=ais&uuid=fa5ec5b5-0f6c-45d6-b8ec-a91050618307) on Freepik
 
 [Video:Motherboards Explained](https://youtu.be/b2pd3Y6aBag?si=__bg3hplHR-CdkkU)
 
 **Buses:** Buses on a motherboard are electrical pathways that allow different components on the motherboard to communicate with each other.
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1602443888929206"
-     crossorigin="anonymous"></script>
-<ins class="adsbygoogle"
-     style="display:block; text-align:center;"
-     data-ad-layout="in-article"
-     data-ad-format="fluid"
-     data-ad-client="ca-pub-1602443888929206"
-     data-ad-slot="6296238623"></ins>
-<script>
-     (adsbygoogle = window.adsbygoogle || []).push({});
-</script>
+
 ### Computer Peripherals
 
 #### System Unit
@@ -443,7 +397,7 @@ Types of system units:
 - A Network Interface Card (NIC), also known as a network adapter or network interface controller, is a hardware component that allows a computer or device to connect to a network. 
 - It facilitates communication between the device and the network, enabling data transfer and network connectivity.
 
-![network interface card](images/nic.jpg)
+![network interface card](/images/content/computer-basics//nic.jpg)
 
 Image source: [denny.id](https://denny.id/komponen-jaringan-komputer/)
 
@@ -451,7 +405,7 @@ Image source: [denny.id](https://denny.id/komponen-jaringan-komputer/)
 
 - Power supply is used to provide electric circuit to different computer hardware components. Like Motherboard, Hard disk, CD Rom.
 
-![power supply image](images/power-supply.jpg)
+![power supply image](/images/content/computer-basics//power-supply.jpg)
 
 Image source: [freeimageslive.co.uk](https://www.freeimageslive.co.uk/free_stock_image/computeratxpsujpg)
 
@@ -461,24 +415,12 @@ Image source: [freeimageslive.co.uk](https://www.freeimageslive.co.uk/free_stock
 - UPS is used to provide continuous power supply for computers and other devices during electricity break down.
 - UPS has batteries to store electricity powers.
 
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1602443888929206"
-     crossorigin="anonymous"></script>
-<ins class="adsbygoogle"
-     style="display:block; text-align:center;"
-     data-ad-layout="in-article"
-     data-ad-format="fluid"
-     data-ad-client="ca-pub-1602443888929206"
-     data-ad-slot="6296238623"></ins>
-<script>
-     (adsbygoogle = window.adsbygoogle || []).push({});
-</script>
-
 ### Ports
 
 - A port is an interface on a computer to which other devices are connected.
 - It is used to connect peripheral devices with computer such as printers, keyboards or mouse.
 
-![io ports](images/io-ports.jpg)
+![io ports](/images/content/computer-basics/io-ports.jpg)
 
 Image source: [www.flickr.com](https://www.flickr.com/photos/befuddledsenses/7708696538)
 
@@ -509,19 +451,6 @@ DisplayPort is another type of port that is used to connect high-definition vide
 **Audio ports:**
 
 - Audio ports are used to connect speakers and microphones to a computer.
-
-
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1602443888929206"
-     crossorigin="anonymous"></script>
-<ins class="adsbygoogle"
-     style="display:block; text-align:center;"
-     data-ad-layout="in-article"
-     data-ad-format="fluid"
-     data-ad-client="ca-pub-1602443888929206"
-     data-ad-slot="6296238623"></ins>
-<script>
-     (adsbygoogle = window.adsbygoogle || []).push({});
-</script>
 
 ## True/False (Mark T for True and F for False)
 

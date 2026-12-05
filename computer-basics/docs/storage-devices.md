@@ -65,7 +65,7 @@ there are two more sub-layers of the primary storage, besides main large-capacit
 
 **Processor Cache:** is an intermediate stage between ultra-fast registers and much slower main memory. The data and instructions that are most recently or most frequently used by CPU are stored in cache.
 
-![processor](images/processor.jpg)
+![processor](/images/content/computer-basics/processor.jpg)
 Image by [Pixabay](https://www.pexels.com/photo/pen-technology-computer-pc-40879/)
 
 ### Secondary Storage
@@ -96,7 +96,7 @@ Image by [Pixabay](https://www.pexels.com/photo/pen-technology-computer-pc-40879
 - Provides large capacity (250GB, 320GB, 500GB ,750GB, 1TB, 2TB and more.)
 - It is primary media for storing data and programs.
 
-![hard disk](images/harddisk_512x.jpg)
+![hard disk](/images/content/computer-basics/harddisk_512x.jpg)
 Image by [Freepik]("https://www.freepik.com/free-vector/flat-design-hard-drive-illustration_25560978.htm">Freepik)
 
 **See also:**
@@ -144,30 +144,20 @@ Here are some of the things you can do with an SSD:
 - Make your computer more responsive.
 - Increase the lifespan of your computer.
 - Reduce noise pollution.
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1602443888929206"
-     crossorigin="anonymous"></script>
-<ins class="adsbygoogle"
-     style="display:block; text-align:center;"
-     data-ad-layout="in-article"
-     data-ad-format="fluid"
-     data-ad-client="ca-pub-1602443888929206"
-     data-ad-slot="6296238623"></ins>
-<script>
-     (adsbygoogle = window.adsbygoogle || []).push({});
-</script>
+
 ##### USB flash drive
 
 - USB flash drives are small and portable, and they can be used to store a variety of data, including documents, photos, and music.
 - Storage capacities can range from 8 GB to 2 TB with steady improvements in size and price per capacity.
 
-![usb flash drive](images/usb_flash_drive_256x.jpg)
+![usb flash drive](/images/content/computer-basics/usb_flash_drive_256x.jpg)
 Image by Freepik
 
 ##### SD cards
 
 SD cards are a type of flash memory card that is used in digital cameras and other devices.
 
-![sd card](images/sd_card.jpg)
+![sd card](/images/content/computer-basics/sd_card.jpg)
 
 Image by [rawpixel.com](https://www.freepik.com/free-vector/chip_2921376.htm#query=sd%20card&position=4&from_view=search&track=ais&uuid=e68beed9-6211-4599-b0c9-0cd2bbb9d538) on Freepik
 
@@ -222,18 +212,6 @@ Optical Disk uses laser technology to read and write data.
 ✅ **Power Supply Unit (PSU)** – Gives power to the computer.  
 ✅ **Cooling Fan** – Keeps the computer from overheating.  
 
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1602443888929206"
-     crossorigin="anonymous"></script>
-<ins class="adsbygoogle"
-     style="display:block; text-align:center;"
-     data-ad-layout="in-article"
-     data-ad-format="fluid"
-     data-ad-client="ca-pub-1602443888929206"
-     data-ad-slot="6296238623"></ins>
-<script>
-     (adsbygoogle = window.adsbygoogle || []).push({});
-</script>
-
 ## Additional topics
 
 ## Flash memory
@@ -263,19 +241,6 @@ Here are some of the advantages of flash memory:
 
 Overall, flash memory is a versatile and reliable storage solution for various electronic devices.
 
-
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1602443888929206"
-     crossorigin="anonymous"></script>
-<ins class="adsbygoogle"
-     style="display:block; text-align:center;"
-     data-ad-layout="in-article"
-     data-ad-format="fluid"
-     data-ad-client="ca-pub-1602443888929206"
-     data-ad-slot="6296238623"></ins>
-<script>
-     (adsbygoogle = window.adsbygoogle || []).push({});
-</script>
-
 ## True/False (Mark T for True and F for False)
 
 1. Processor registers are the fastest form of computer storage. 
@@ -303,18 +268,6 @@ Overall, flash memory is a versatile and reliable storage solution for various e
 9. True
 10. True
 11. True
-
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1602443888929206"
-     crossorigin="anonymous"></script>
-<ins class="adsbygoogle"
-     style="display:block; text-align:center;"
-     data-ad-layout="in-article"
-     data-ad-format="fluid"
-     data-ad-client="ca-pub-1602443888929206"
-     data-ad-slot="6296238623"></ins>
-<script>
-     (adsbygoogle = window.adsbygoogle || []).push({});
-</script>
 
 ## Multiple Choice (Select the best answer)
 
@@ -407,4 +360,14 @@ Overall, flash memory is a versatile and reliable storage solution for various e
 
 ## References and Bibliography
 
-Computer Basics: Computer Data Storage Devices. https://github.com/topics/data-storage
+[1] GeeksforGeeks, “Secondary Memory,” *GeeksforGeeks*. [Online]. Available: [https://www.geeksforgeeks.org/secondary-memory/](https://www.geeksforgeeks.org/secondary-memory/). [Accessed: Dec. 5, 2026].
+
+[2] IBM, “What Is Computer Data Storage?” *IBM*. [Online]. Available: [https://www.ibm.com/think/topics/data-storage](https://www.ibm.com/think/topics/data-storage). [Accessed: Dec. 5, 2026].
+
+[3] Western Digital, “What Is an SSD?” *Western Digital*. [Online]. Available: [https://www.westerndigital.com/solutions/ssd](https://www.westerndigital.com/solutions/ssd). [Accessed: Dec. 5, 2026].
+
+[4] Encyclopaedia Britannica, “Computer Memory,” *Britannica*. [Online]. Available: [https://www.britannica.com/technology/computer-memory](https://www.britannica.com/technology/computer-memory). [Accessed: Dec. 5, 2026].
+
+[5] Y. Bhutta, “Storage Devices Explained: Types, Examples & Uses (HDD, SSD, USB, Cloud),” *Computer Basics*, Yasir Bhutta. [Online]. Available: [https://www.yasirbhutta.com/computer-basics/storage-devices](https://www.yasirbhutta.com/computer-basics/storage-devices). [Accessed: Dec. 5, 2026].
+
+
