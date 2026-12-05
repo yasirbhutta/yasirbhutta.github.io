@@ -152,6 +152,9 @@ I recommend adding a separate module:
 
 ## Further Reading
 
+- [Excel Formulas: Create and Use Formulas in Spreadsheets](formulas.md)
+- [Excel Functions and Formulas](functions.md)
+
 ## References and Bibliography
 
 - [Introduction to Python in Excel - Microsoft Support](https://support.microsoft.com/en-us/office/introduction-to-python-in-excel-55643c2e-ff56-4168-b1ce-9428c8308545)
