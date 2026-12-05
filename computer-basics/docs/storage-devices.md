@@ -3,22 +3,9 @@ layout: page
 title: "Storage Devices Explained: Types, Examples & Uses (HDD, SSD, USB, Cloud)"
 description: Learn about different storage devices (HDD, SSD, USB, Cloud) – how they work, advantages, and uses. Essential guide for computer basics!.
 keywords: storage devices, types of storage devices, HDD vs SSD, USB flash drive, cloud storage, primary and secondary storage, computer memory devices, best storage devices, examples of storage devices, hard disk drive explained, solid-state drive benefits, external storage devices, data storage solutions, storage devices in computer, RAM vs storage
-author: Muhammad Yasir Bhutta
-course: computer-basics
-topic: hardware
-toc: toc/computer-basics.html
-prev: /computer-basics/docs/hardware.html
-next: /computer-basics/docs/software.html
-breadcrumb: 
-- title: Computer Basics
-url: /computer-basics/
 ---
 
 # Computer Basics: Computer Data Storage Devices
-
-- [Download PDF](https://yasirbhutta.github.io/computer-basics/docs/storage-devices.pdf)
-- To access the updated handouts, please click on the following link:
-[https://yasirbhutta.github.io/computer-basics/docs/storage-devices.html](https://yasirbhutta.github.io/computer-basics/docs/storage-devices.html)
 
 - [Computer Basics: Computer Data Storage Devices](#computer-basics-computer-data-storage-devices)
   - [Data Storage Device](#data-storage-device)
@@ -67,21 +54,8 @@ url: /computer-basics/
 - RAM is a volatile memory as the information or instructions stored in it will be lost if the power is switched off.
 RAM
 
-![ram](images/ram_512x.jpg)
+![ram](/images/content/computer-basics/ram_512x.jpg)
 Image by [Freepik](https://www.freepik.com/free-photo/it-person-repairing-hardware-equipment-s_2944515.htm#query=ram%20primary%20memory&position=11&from_view=search&track=ais&uuid=e289623e-4318-4d74-a39d-29b1694c1ccd)
-
-
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1602443888929206"
-     crossorigin="anonymous"></script>
-<ins class="adsbygoogle"
-     style="display:block; text-align:center;"
-     data-ad-layout="in-article"
-     data-ad-format="fluid"
-     data-ad-client="ca-pub-1602443888929206"
-     data-ad-slot="6296238623"></ins>
-<script>
-     (adsbygoogle = window.adsbygoogle || []).push({});
-</script>
 
 #### Processor Cache & Register
 

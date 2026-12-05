@@ -1,8 +1,8 @@
 ---
 layout: page
-title: "Python Mini Projects"
-description: Explore hands-on Python mini projects designed to practice real concepts with code examples.
-keywords: "overview, user, input, python, use, find, replace, split"
+title: "Python Mini Projects for Beginners"
+description: Explore beginner-friendly Python mini projects with practical examples covering strings, lists, tuples, loops, functions, games, and API integration.
+keywords: Python mini projects, Python projects for beginners, Python programming exercises, Python string manipulation, Python calculator project, student grade tracker, number guessing game, Python weather app, Python API integration, beginner Python practice
 ---
 
 ## 🔤 Mini Projects

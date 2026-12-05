@@ -1,0 +1,5 @@
+images/content/ — Images embedded in Markdown lessons and articles.
+images/projects/ — Mini-project screenshots and illustrations.
+images/courses/ — Course thumbnails and banners.
+images/blog/ — Blog post images.
+images/general/ — Shared website graphics.

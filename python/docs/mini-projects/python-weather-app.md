@@ -215,9 +215,17 @@ Example output – illustrative values
 
 Retrieve and display weather information for the next five days.
 
-[Retrieve and display weather information for the next five days](https://images.openai.com/static-rsc-4/A_bw0FaugQDDxDmOBIYcycbrV4k2gps-PaznHhFc5pajIBxoCebKgZjnwcLwQrQfFAL6RBn2pkuuXGpwIBTDrLkLiiB0MzKwMax42y_tPOfKsqFYCO52kVoR-5KYDvs_1oLkLofRNSDPXLy2x_JvwDuFlavPGQGOmMUxal_OC_w?purpose=inline)
+![Retrieve and display weather information for the next five days](https://images.openai.com/static-rsc-4/A_bw0FaugQDDxDmOBIYcycbrV4k2gps-PaznHhFc5pajIBxoCebKgZjnwcLwQrQfFAL6RBn2pkuuXGpwIBTDrLkLiiB0MzKwMax42y_tPOfKsqFYCO52kVoR-5KYDvs_1oLkLofRNSDPXLy2x_JvwDuFlavPGQGOmMUxal_OC_w?purpose=inline)
 
 **Web-Based Weather Application**
 
 Use Python Flask with HTML and CSS to develop a web application.
 
+## Further Reading
+
+- [Python Mini-Projects](https://www.yasirbhutta.com/python/mini-projects/index)
+- [Learn Python in 45 Days](https://www.yasirbhutta.com/python-45-days)
+
+## References and Bibliography
+
+- [1] OpenWeather, “Current Weather Data API,” OpenWeatherMap. [Online]. Available: [https://openweathermap.org/current](https://openweathermap.org/current). [Accessed: Dec. 5, 2026].

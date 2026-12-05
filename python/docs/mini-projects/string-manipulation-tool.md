@@ -3,16 +3,6 @@ layout: page
 title: "Mini Project: String Manipulation Tool"
 description: Learn how to use the SUM function and AutoSum in Microsoft Excel to quickly add values across cells, columns, or rows. Includes syntax, examples, and tips for efficient usage.
 keywords: Excel SUM function, how to use SUM in Excel, Excel functions guide, Excel SUM formula, Excel add cells, Excel basics, Excel tutorials, Microsoft Excel functions, SUM formula examples
-author: Muhammad Yasir Bhutta
-course: python
-topic: mini-projects
-show_toc: true
-toc: toc/python.html
-show_practice_progress: false
-show_mini_project: false
-breadcrumb: 
-- title: Mini Projects
-url: /python/mini-projects/
 ---
 
 ### 📖 **Objective**

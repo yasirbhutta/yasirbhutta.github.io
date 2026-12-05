@@ -3,16 +3,6 @@ layout: page
 title: "Student Grade Tracker – Python Mini‑Project for Beginners"
 description: Build a hands‑on Student Grade Tracker using Python. Learn to record, update, and calculate student grades with file handling, average scoring, and interactive console features in this beginner-friendly mini-project.
 keywords: Python student grade tracker, Python mini project, grade tracking Python, beginner Python projects, student grades console app, Python file handling project, Python average score calculator, Python practice project, grade management Python tutorial
-author: Muhammad Yasir Bhutta
-course: python
-topic: mini-projects
-show_toc: true
-toc: toc/python.html
-show_practice_progress: false
-show_mini_project: false
-breadcrumb: 
-- title: Mini Projects
-url: /python/mini-projects/
 ---
 
 This project uses **lists** and **tuples** to store and manage student records, including their names and grades.  

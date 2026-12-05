@@ -3,16 +3,6 @@ layout: page
 title: "Student Grade Tracker Solution – Python Mini Project with Code"
 description: Explore the complete Python solution for the Student Grade Tracker mini project. Learn how to implement grade entry, calculation, and file-based data management with clean and beginner-friendly code.
 keywords: Python student grade tracker solution, Python mini project code, grade tracker Python example, student grade management Python, Python file handling project, beginner Python project solution, Python grading system, Python student record program
-author: Muhammad Yasir Bhutta
-course: python
-topic: mini-projects
-show_toc: true
-toc: toc/python.html
-show_practice_progress: false
-show_mini_project: false
-breadcrumb: 
-- title: Mini Projects
-url: /python/mini-projects/
 ---
 
 [Project Details](../student-grade-tracker-python-mini-project.md)

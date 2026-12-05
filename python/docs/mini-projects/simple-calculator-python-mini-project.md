@@ -3,16 +3,6 @@ layout: page
 title: "Simple Calculator in Python – Mini Project for Beginners"
 description: Build a simple calculator using Python in this beginner-friendly mini project. Learn how to implement basic arithmetic operations like addition, subtraction, multiplication, and division.
 keywords: Python calculator project, simple calculator Python, Python mini project for beginners, basic arithmetic in Python, Python calculator code, Python project with source code, calculator app Python, beginner Python coding project
-author: Muhammad Yasir Bhutta
-course: python
-topic: mini-projects
-show_toc: true
-toc: toc/python.html
-show_practice_progress: false
-show_mini_project: false
-breadcrumb: 
-- title: Mini Projects
-url: /python/mini-projects/
 ---
 
 Write a Python program that allows the user to perform basic arithmetic operations (addition, subtraction, multiplication, and division) until they choose to exit. The program should take two numbers and an operation from the user, perform the calculation, and display the result.
