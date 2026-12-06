@@ -111,9 +111,9 @@ Image by [Freepik]("https://www.freepik.com/free-vector/flat-design-hard-drive-i
 - They are used for copying or carrying data from one machine to the other.
 - Floppies are commonly found in two sizes namely 5.1/4“ and 3.5”
 
-![floppy disk](https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Floppy_disk_%28back%29.jpg/512px-Floppy_disk_%28back%29.jpg)
+![floppy disk](/images/content/computer-basics/floppy-disk.png)
 
-Image by [Ivan Radic, CC BY 2.0 <https://creativecommons.org/licenses/by/2.0>, via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Floppy_disk_(back).jpg)
+Image by [https://freepngimg.com/](https://freepngimg.com/)
 
 #### Flash memory devices
 
@@ -125,10 +125,8 @@ Flash memory devices use `electronic circuits` to store data. These devices incl
 - SSDs use flash memory, which is much faster than the magnetic platters used in HDDs.
 - This makes SSDs ideal for applications that require fast access to data, such as operating systems, applications, and games.
 
-![ssd](https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/2017_Dysk_SSD_ADATA_SX900_128GB.jpg/512px-2017_Dysk_SSD_ADATA_SX900_128GB.jpg)
+![ssd](/images/content/computer-basics/ssd.png)
 
-Image by Jacek Halicki, CC BY-SA 4.0 <https://creativecommons.org/licenses/by-sa/4.0>, via Wikimedia Commons
-  
 SSDs also have a number of other advantages over HDDs, including:
 
 - They are more resistant to shocks and vibrations.
@@ -144,6 +142,8 @@ Here are some of the things you can do with an SSD:
 - Make your computer more responsive.
 - Increase the lifespan of your computer.
 - Reduce noise pollution.
+
+![hdd vs ssd](/images/content/computer-basics/hdd-vs-ssd.png)
 
 ##### USB flash drive
 
