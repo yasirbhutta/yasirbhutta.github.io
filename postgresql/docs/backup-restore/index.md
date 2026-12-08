@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "gi"
+title: "PostgreSQL Database Backup and Restore"
 description: Learn how to back up and restore PostgreSQL databases using pg_dump, pg_restore, psql, and pgAdmin, including backup formats, table backups, and recovery best practices.
 keywords: PostgreSQL backup, PostgreSQL restore, pg_dump, pg_restore, psql, pgAdmin, custom format backup, database backup, database restore, PostgreSQL recovery
 ---
