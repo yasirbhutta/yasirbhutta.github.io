@@ -1,12 +1,9 @@
-# **CS-303: Programming Fundamentals**
-
-## **Lecture 2 – Function Parameters and Return Values in C++**
-
-Beginner level
-
-Theory + Practical
-
-60–75 minutes
+---
+layout: page
+title: "Function Parameters and Return Values in C++"
+description: "Learn C++ function parameters and return values with beginner-friendly examples. Understand parameters and arguments, pass values to functions, use the return statement, and write functions for different parameter and return combinations."
+keywords: C++ function parameters, C++ arguments, C++ return values, C++ return statement, pass values to functions, parameter vs argument, C++ function examples, C++ functions tutorial, programming fundamentals
+---
 
 ## **1. Learning objectives**
 
@@ -20,7 +17,7 @@ After completing this lecture, students will be able to:
 6. Identify the four types of functions.
 7. Write C++ programs using parameters and return values.
 
-## **2. Recap of Lecture 1**
+## **2. Recap**
 
 In the previous lecture, we learned:
 
@@ -32,7 +29,7 @@ In the previous lecture, we learned:
 
 Example:
 
-```
+```sql
 #include <iostream>
 using namespace std;
 
@@ -61,9 +58,9 @@ Writing a separate function for every student is not a good approach.
 
 We can solve this problem using **function parameters**.
 
-# **Part 1: Function Parameters**
+<!-- # **Part 1: ** -->
 
-## **3. What are function parameters?**
+## **3. Function Parameters: What are function parameters?**
 
 Parameters are variables declared inside the parentheses of a function definition. They receive values when the function is called.
 
@@ -73,7 +70,7 @@ In simple words:
 
 ### **Example 1: Function with one parameter**
 
-```
+```sql
 #include <iostream>
 using namespace std;
 
@@ -102,7 +99,7 @@ Welcome Sara!
 
 ### **Understand the code**
 
-```
+```sql
 void greet(string name)
 ```
 
@@ -113,7 +110,7 @@ void greet(string name)
 
 When we call:
 
-```
+```sql
 greet("Ali");
 ```
 
@@ -121,19 +118,20 @@ The value `"Ali"` is passed to the function and stored in the parameter `name`.
 
 **How a parameter receives a value**
 
-**Function call**
+1. **Function call**
 
-# **greet("Ali")**
+**greet("Ali")**
 
 Argument: "Ali"
 
-**Function definition**
+2. **Function definition**
 
-# **greet(string name)**
+**greet(string name)**
 
 Parameter receives the value "Ali"
 
-**Function output**\
+3. **Function output**
+
 Welcome Ali!
 
 ## **4. Parameters vs Arguments**
@@ -142,7 +140,7 @@ These two terms are very important.
 
 Consider:
 
-```
+```cpp
 void displayNumber(int num)
 {
     cout << num;
@@ -173,7 +171,7 @@ A function can receive more than one parameter.
 
 ### **Example 2: Add two numbers**
 
-```
+```cpp
 #include <iostream>
 using namespace std;
 
@@ -221,7 +219,9 @@ Calculation:
 
 This is a common programming approach.
 
-```
+### **Example 3: C++ Function to Calculate and Display the Square of a Number**
+
+```cpp
 #include <iostream>
 using namespace std;
 
@@ -245,7 +245,7 @@ int main()
 
 Sample output:
 
-```
+```cpp
 Enter a number: 5
 Square = 25
 ```
@@ -257,9 +257,9 @@ Notice that:
 3. The function calculates its square.
 4. The function displays the result.
 
-# **Part 2: Return Values**
+<!-- # **Part 2: Return Values** -->
 
-## **7. What is a return value?**
+## **7. Return Values: What is a return value?**
 
 A return value is the result that a function sends back to the part of the program that called it.
 
@@ -275,7 +275,7 @@ We can calculate the sum inside a function and return it to `main()`.
 
 Example:
 
-```
+```cpp
 int add(int a, int b)
 {
     return a + b;
@@ -291,7 +291,7 @@ Explanation:
 
 Calling the function:
 
-```
+```cpp
 int result = add(10, 20);
 ```
 
@@ -299,24 +299,27 @@ The returned value is stored in `result`.
 
 **How a function returns a value**
 
-**Function call**
+1. **Function call**
 
-# **add(10, 20)**
+**add(10, 20)**
 
-**Function calculation**
+2. **Function calculation**
 
-# **10 + 20 = 30**
+**10 + 20 = 30**
 
-**Return value**
+3. **Return value**
 
-# **30**
+**30**
 
-**Store in main()**\
+4. **Store in main()**
+
 `int result = 30;`
 
 ## **9. Complete example: Function with parameters and return value**
 
-```
+### **Example 4:**
+
+```cpp
 #include <iostream>
 using namespace std;
 
@@ -371,7 +374,7 @@ Compare:
 
 **Using cout:**
 
-```
+```cpp
 void add(int a, int b)
 {
     cout << a + b;
@@ -380,7 +383,7 @@ void add(int a, int b)
 
 **Using return:**
 
-```
+```cpp
 int add(int a, int b)
 {
     return a + b;
@@ -389,13 +392,13 @@ int add(int a, int b)
 
 In the second example, we can use the returned result in another calculation:
 
-```
+```cpp
 int result = add(10, 20) * 2;
 ```
 
 The value of `result` will be `60`.
 
-# **Part 3: Four Types of Functions**
+<!-- # **Part 3: Four Types of Functions** -->
 
 ## **11. Classification of functions**
 
@@ -404,32 +407,32 @@ Functions can be classified into four types based on two characteristics:
 1. Whether a function receives parameters.
 2. Whether a function returns a value.
 
-## **Four types of functions**
+**Four types of functions**
 
-Type 1
+### Type 1
 
-**No parameters**\
+**No parameters**
 **No return value**
 
 void display()
 
-Type 2
+### Type 2
 
-**Parameters**\
+**Parameters**
 **No return value**
 
 void display(int a)
 
-Type 3
+### Type 3
 
-**No parameters**\
+**No parameters**
 **Return value**
 
 int getNumber()
 
-Type 4
+### Type 4
 
-**Parameters**\
+**Parameters**
 **Return value**
 
 int add(int a, int b)
@@ -438,7 +441,9 @@ int add(int a, int b)
 
 The function neither receives information nor returns a result.
 
-```
+#### **Example 5:**
+
+``` cpp
 #include <iostream>
 using namespace std;
 
@@ -465,7 +470,9 @@ int main()
 
 The function receives information but does not return a result.
 
-```
+#### **Example 6:**
+
+```cpp
 #include <iostream>
 using namespace std;
 
@@ -493,7 +500,9 @@ int main()
 
 The function does not receive information but returns a result.
 
-```
+#### **Example 7:**
+
+```cpp
 #include <iostream>
 using namespace std;
 
@@ -528,7 +537,9 @@ Output:
 
 The function receives information and returns a result.
 
-```
+#### **Example 8:**
+
+```cpp
 #include <iostream>
 using namespace std;
 
@@ -569,15 +580,13 @@ Result = 20
 | Return type  | void        | void       | int (example) | int (example)   |
 | Example      | `display()` | `add(a,b)` | `getNumber()` | `multiply(a,b)` |
 
-**Teaching recommendation:** Ask students to identify the type of function before writing its code. This helps them understand the concept instead of memorizing four examples.
+<!-- # **Part 4: Practical Examples** -->
 
-# **Part 4: Practical Examples**
-
-## **13. Example: Calculate the square of a number**
+## **13. Example 9: Calculate the square of a number**
 
 **Problem:** Write a function that receives an integer and returns its square.
 
-```
+```cpp
 #include <iostream>
 using namespace std;
 
@@ -606,11 +615,11 @@ Enter a number: 6
 Square = 36
 ```
 
-## **14. Example: Check even or odd**
+## **14. Example 10: Check even or odd**
 
 **Problem:** Write a function that receives an integer and returns `true` if it is even; otherwise, it returns `false`.
 
-```
+```cpp
 #include <iostream>
 using namespace std;
 
@@ -644,9 +653,9 @@ Even Number
 
 Notice that the function return type is `bool`, because it returns either `true` or `false`.
 
-## **15. Example: Find the maximum of two numbers**
+## **15. Example 11: Find the maximum of two numbers**
 
-```
+```cpp
 #include <iostream>
 using namespace std;
 
@@ -684,7 +693,7 @@ Maximum = 25
 
 Consider:
 
-```
+```cpp
 int add(int a, int b)
 {
     return a + b;
@@ -727,111 +736,9 @@ Ask students to make these modifications:
 4. Create a function that divides two numbers.
 5. Store and display the returned result.
 
-# **Part 6: Programming Exercises**
+<!-- # **Part 7: Common Mistakes** -->
 
-The following exercises are arranged from beginner to intermediate level.
-
-## **18. Beginner exercises**
-
-**Problem Statement 1: Display Student Name**
-
-Write a function named `displayName()` that receives a student's name and displays it.
-
-Tasks:
-
-1. Accept a student's name in `main()`.
-2. Pass the name to the function.
-3. Display the name inside the function.
-
-Requirements:
-
-- Use `void` return type.
-- Use one string parameter.
-
-**Problem Statement 2: Calculate Cube**
-
-Write a function named `cube()` that receives an integer and returns its cube.
-
-Tasks:
-
-1. Accept an integer from the user.
-2. Pass it to the function.
-3. Display the returned result.
-
-Requirements:
-
-- Use one integer parameter.
-- Return an integer value.
-
-**Problem Statement 3: Calculate Average**
-
-Write a function named `calculateAverage()` that receives three numbers and returns their average.
-
-Tasks:
-
-1. Input three numbers.
-2. Pass them to the function.
-3. Calculate their average.
-4. Display the returned result.
-
-Requirements:
-
-- Use three parameters.
-- Use `double` as the return type.
-
-## **19. Intermediate exercises**
-
-**Problem Statement 4: Find Minimum**
-
-Write a function named `findMinimum()` that receives two integers and returns the smaller value.
-
-Tasks:
-
-1. Input two integers.
-2. Pass both values to the function.
-3. Find the smaller number.
-4. Display the returned result.
-
-Requirements:
-
-- Use two integer parameters.
-- Return an integer.
-
-**Problem Statement 5: Calculate Rectangle Area**
-
-Write a function named `calculateArea()` that receives the length and width of a rectangle and returns its area.
-
-Tasks:
-
-1. Input length and width.
-2. Pass both values to the function.
-3. Calculate the area.
-4. Display the returned result.
-
-Requirements:
-
-- Use two parameters.
-- Return an integer or appropriate numeric type.
-
-**Problem Statement 6: Check Positive, Negative or Zero**
-
-Write a function named `checkNumber()` that receives an integer and displays whether it is positive, negative, or zero.
-
-Tasks:
-
-1. Input an integer.
-2. Pass it to the function.
-3. Check the number.
-4. Display the appropriate message.
-
-Requirements:
-
-- Use `void` return type.
-- Use one integer parameter.
-
-# **Part 7: Common Mistakes**
-
-## **20. Errors students should avoid**
+## **20. Common Mistakes***
 
 | Mistake                                       | Explanation                                                                           |
 | --------------------------------------------- | ------------------------------------------------------------------------------------- |
@@ -842,102 +749,8 @@ Requirements:
 | Confusing parameters with arguments           | Parameters are declared in definitions; arguments are supplied in calls               |
 | Assuming `cout` returns a value               | `cout` displays information; it does not replace `return`                             |
 
-# **Part 8: Assessment**
+## **21. Summary**
 
-## **21. Short questions**
-
-1. What are function parameters?
-2. What are function arguments?
-3. Differentiate between parameters and arguments.
-4. What is the purpose of the `return` statement?
-5. What is the difference between `void` and `int` return types?
-6. Explain the four types of functions.
-7. Can a function receive multiple parameters?
-8. Can a function return a Boolean value?
-9. What happens after a function returns a value?
-10. What is the difference between `cout` and `return`?
-
-## **22. Interactive quiz**
-
-**Lecture 2 knowledge check**
-
-0/7 answered
-
-**Q1. In void display(int num), what is num?**
-
-A. Argument
-
-B. Parameter
-
-C. Return value
-
-D. Function call
-
-**Q2. In add(10, 20), what are 10 and 20?**
-
-A. Parameters
-
-B. Arguments
-
-C. Return types
-
-D. Function names
-
-**Q3. Which keyword sends a value back from a function?**
-
-A. cout
-
-B. void
-
-C. return
-
-D. int
-
-**Q4. Which return type is appropriate for a function returning true or false?**
-
-A. int
-
-B. void
-
-C. bool
-
-D. char
-
-**Q5. Which function type receives parameters and returns a value?**
-
-A. Type 1
-
-B. Type 2
-
-C. Type 3
-
-D. Type 4
-
-**Q6. What is the output of return 5 + 3?**
-
-A. 5
-
-B. 3
-
-C. 8
-
-D. 53
-
-**Q7. Which statement is correct about cout?**
-
-A. It returns a value to main
-
-B. It displays information
-
-C. It declares parameters
-
-D. It defines a function
-
-Submit answers
-
-# **23. Lecture summary**
-
-Students should remember:
 
 | Concept      | Key point                                |
 | ------------ | ---------------------------------------- |
