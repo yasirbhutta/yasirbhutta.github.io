@@ -14,6 +14,7 @@ Practice C++ programming topic by topic. Each topic includes three types of acti
 - [Conditional Structures](#conditional-structures)
 - [Loops](#loops)
 - [Arrays](#Arrays)
+- [Functions][#functions]
   
 ---
 
@@ -76,12 +77,13 @@ Practice using one-dimensional and two-dimensional arrays with loops through the
 
 | Practice Activity | Description |
 |---|---|
-| [MCQs](./arrays/practice-and-progress/mcqs.md) |Test your understanding of arrays.|
+| [Multiple Choice Questions (MCQs)](./arrays/practice-and-progress/mcqs.md) |Test your understanding of arrays.|
 | [Output Practice](./arrays/practice-and-progress/output-practice.md) | Predict the output of loop-based programs. |
 | [Find and Fix Mistakes](./arrays/practice-and-progress/find-fix-mistakes.md) | Identify and correct errors in loops. |
 | [Coding Exercises](./arrays/practice-and-progress/coding-exercises.md) | Solve programming problems using loops. |
 | [Review Questions](./arrays/practice-and-progress/review-questions.md) | Review Questions |
 
+<a id="functions"></a>
 
 ## 5. Functions
 
@@ -89,8 +91,9 @@ Practice function declaration, definition, parameters, arguments, and return val
 
 | Practice Activity | Description |
 |---|---|
-| [Output Practice](./functions/practice-and-progress/output-practice.md) | Trace function calls and predict output. |
-| [Find and Fix Mistakes](./functions/practice-and-progress/find-fix-mistakes.md) | Identify and correct mistakes in functions. |
+| [Multiple Choice Questions (MCQs)](./functions/practice-and-progress/mcqs.md) |Test your understanding of functions.|
+<!-- | [Output Practice](./functions/practice-and-progress/output-practice.md) | Trace function calls and predict output. | -->
+<!-- | [Find and Fix Mistakes](./functions/practice-and-progress/find-fix-mistakes.md) | Identify and correct mistakes in functions. | -->
 | [Coding Exercises](./functions/practice-and-progress/coding-exercises.md) | Write programs using functions. |
 | [Review Questions](./functions/practice-and-progress/review-questions.md) | Review Questions |
 

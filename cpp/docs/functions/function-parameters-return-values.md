@@ -765,3 +765,4 @@ Ask students to make these modifications:
 | Type 3       | No parameters, return value              |
 | Type 4       | Parameters and return value              |
 
+## [Practice and Progress](../practice-and-progress.md#functions)
