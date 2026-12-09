@@ -169,7 +169,7 @@ A DBA is responsible for protecting organizational data against accidental delet
 
 1. Develop a database backup strategy.
 2. Schedule regular database backups.
-3. Perform full and [incremental backups](../backup-restore/incremental-backup.md) where supported.
+3. Perform full and [incremental backups](/postgresql/backup-restore/incremental-backup.md) where supported.
 4. Maintain backup copies in secure locations.
 5. Monitor backup completion.
 6. Test backup files by performing restoration exercises.
@@ -184,7 +184,7 @@ A DBA is responsible for protecting organizational data against accidental delet
 | Full Backup            | Creates a complete copy of the database.                                                             |
 | Incremental Backup     | Copies changes made since a previous backup, according to the backup strategy.                       |
 | Differential Backup    | Copies changes made since the last full backup.                                                      |
-| Transaction Log Backup | Saves [transaction log](../backup-restore/transaction-log.md) records to support [point-in-time recovery](../backup-restore/postgresql-pitr.md) in systems that support this method. |
+| Transaction Log Backup | Saves [transaction log](/postgresql/backup-restore/transaction-log.md) records to support [point-in-time recovery](/postgresql/backup-restore/postgresql-pitr.md) in systems that support this method. |
 
 **Practical Example:**
 
@@ -206,7 +206,7 @@ The DBA performs the following activities:
 
 For example, an **RPO** of 30 minutes means the organization aims to lose no more than 30 minutes of data. An RTO of two hours means the service should be restored within two hours.
 
-for more details about RPO and RTO, see [Understanding RPO and RTO in Database Recovery](../backup-restore/postgresql-rpo-rto.md)
+for more details about RPO and RTO, see [Understanding RPO and RTO in Database Recovery](/postgresql//backup-restore/postgresql-rpo-rto.md)
 
 ### **3.5 Database Performance Monitoring and Tuning**
 

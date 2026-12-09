@@ -91,7 +91,7 @@ Practice function declaration, definition, parameters, arguments, and return val
 
 | Practice Activity | Description |
 |---|---|
-| [Multiple Choice Questions (MCQs)](./functions/practice-and-progress/mcqs.md) |Test your understanding of functions.|
+git | [Multiple Choice Questions (MCQs)](./functions/practice-and-progress/mcqs.md) |Test your understanding of functions.|
 | [Coding Exercises](./functions/practice-and-progress/coding-exercises.md) | Write programs using functions. |
 | [Review Questions](./functions/practice-and-progress/review-questions.md) | Review Questions |
 
