@@ -4,9 +4,15 @@ title: Best Way to Write Urdu in WhatsApp
 description: Learn WhatsApp par urdu me typing kaise kare, urdu typing kaise kare, whatsapp me urdu typing kaise kare, urdu mein typing kaise karen.
 keywords: "write urdu in whatsapp, urdu typing in whatsapp, whatsapp urdu keyboard, urdu me typing kaise kare, urdu keyboard setup, whatsapp urdu language, urdu phonetic keyboard, urdu typing guide, whatsapp urdu settings, urdu chat tips"
 ---
-{% assign video_type = "short" %}
-{% assign video_id = "rEkPltqJVmc" %}
-{% include youtube-video.html video_type=video_type video_id=video_id %}
+<div class="yt-short">
+<iframe 
+  src="https://youtu.be/rEkPltqJVmc?si=wVHnNrDEA9PoZVDm" 
+  title="YouTube Shorts player" 
+  frameborder="0" 
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+  referrerpolicy="strict-origin-when-cross-origin" 
+  allowfullscreen>
+</iframe>
 
 ## **📺 WhatsApp Tutorial in Urdu: Best Way to Write Urdu in WhatsApp**  
 **The video explains how to type in Urdu on WhatsApp. Here are the steps:**
