@@ -359,6 +359,15 @@ Sum = 30
 | 7    | `result = 30`  | Stores returned value        |
 | 8    | `cout`         | Displays the result          |
 
+
+<iframe
+  src="/cpp/simulations/cpp-function-call-simulation.html"
+  width="100%"
+  height="950"
+  style="border:0;"
+  title="C++ Function Simulation">
+</iframe>
+
 ## **10. Difference between cout and return**
 
 Students often confuse these two concepts.

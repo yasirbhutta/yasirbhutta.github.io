@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>C++ Pass by Reference Simulation</title>
+<style>
+:root{font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:#172033;background:#f5f7fb}
+*{box-sizing:border-box}body{margin:0;padding:22px}.wrap{max-width:880px;margin:auto}
+h1{font-size:clamp(1.4rem,4vw,2rem);margin:0 0 6px}.sub{color:#64748b;margin:0 0 18px}
+.panel{background:#fff;border:1px solid #dbe2ee;border-radius:14px;padding:15px;margin:13px 0;box-shadow:0 3px 12px #0f172a09}
+.heading{font-size:.77rem;font-weight:750;letter-spacing:.06em;color:#64748b;margin-bottom:10px}
+pre{margin:0;overflow:auto;font-size:13px;line-height:1.9;color:#26334b}
+.code-line{display:block;padding:0 8px;border-radius:5px}.selected{background:#e6efff;outline:1px solid #6b9cff}
+.flow{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center}.node{border:1px solid #cbd5e1;border-radius:11px;padding:12px;text-align:center;min-width:0}.active{border:2px solid #2563eb;background:#eff6ff}.muted{opacity:.48}.arrow{font-size:22px;color:#2563eb;text-align:center}
+.memory{background:#f1f5f9;border-radius:10px;padding:12px;text-align:center;min-width:0}.memory small{display:block;color:#64748b}.memory strong{font-size:1.5rem;display:block;margin-top:4px}.alias{font-size:.78rem;color:#2563eb;font-weight:700;margin-top:5px}
+.status{float:right;background:#eff6ff;color:#1d4ed8;padding:5px 10px;border-radius:20px;font-size:.8rem}
+.progress{height:7px;background:#e2e8f0;border-radius:10px;overflow:hidden;margin:10px 0 15px}.bar{height:100%;background:#2563eb;width:0;transition:width .25s}
+.explain{min-height:65px;line-height:1.55}.controls{display:flex;flex-wrap:wrap;gap:8px}
+button{border:1px solid #cbd5e1;border-radius:9px;padding:10px 14px;background:white;font-weight:650;cursor:pointer}button.primary{background:#2563eb;color:white;border-color:#2563eb}button:disabled{opacity:.35;cursor:not-allowed}
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:10px}.tag{font-size:.75rem;font-weight:700;padding:4px 8px;border-radius:20px;background:#f1f5f9;display:inline-block}
+@media(max-width:580px){body{padding:13px}.flow{grid-template-columns:1fr;gap:5px}.arrow{transform:rotate(90deg)}.compare{grid-template-columns:1fr}pre{font-size:12px}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<h1>C++ Parameters by Reference</h1>
+<p class="sub">See how a function uses a reference to modify the original variable.</p>
+
+<section class="panel">
+<div class="heading">C++ PROGRAM</div>
+<pre><span class="code-line" data-line="0">void updateValue(int &amp;num)</span><span class="code-line" data-line="1">{</span><span class="code-line" data-line="2">    num = 100;</span><span class="code-line" data-line="3">}</span><span class="code-line" data-line="4"></span><span class="code-line" data-line="5">int main()</span><span class="code-line" data-line="6">{</span><span class="code-line" data-line="7">    int number = 10;</span><span class="code-line" data-line="8">    updateValue(number);</span><span class="code-line" data-line="9">    cout &lt;&lt; number;</span><span class="code-line" data-line="10">    return 0;</span><span class="code-line" data-line="11">}</span></pre>
+</section>
+
+<section class="panel">
+<div class="heading">STEP-BY-STEP EXECUTION <span class="status" id="status">Ready</span></div>
+<div id="stepno">Step 0 / 6</div><div class="progress"><div class="bar" id="progress"></div></div>
+<div class="flow">
+<div class="node active" id="caller"><small>CALLER FUNCTION</small><br><strong>main()</strong><br><small>Original variable: number</small></div>
+<div class="arrow" id="arrow">→</div>
+<div class="node muted" id="callee"><small>CALLED FUNCTION</small><br><strong>updateValue(int &amp;num)</strong><br><small id="functionstate">Waiting for call</small></div>
+</div>
+<div style="margin-top:14px" class="compare">
+<div class="memory" id="original"><span class="tag">main() memory</span><small>Original variable: number</small><strong id="number">10</strong></div>
+<div class="memory" id="reference"><span class="tag">Function view</span><small>Reference parameter: num</small><strong id="num">—</strong><div class="alias" id="alias">Not connected</div></div>
+</div>
+<div class="memory" style="margin-top:10px"><small>Program output</small><strong id="output">—</strong></div>
+</section>
+
+<section class="panel">
+<div class="heading">WHAT IS HAPPENING?</div>
+<div class="explain" id="explanation">Select Next Step to begin. Watch how num becomes an alias for number.</div>
+</section>
+<div class="controls">
+<button id="prev" disabled>← Previous</button><button id="next" class="primary">Next Step →</button><button id="play">▶ Play</button><button id="reset">↺ Reset</button>
+</div>
+<section class="panel">
+<div class="heading">KEY DIFFERENCE: PASS BY VALUE VS PASS BY REFERENCE</div>
+<div class="compare">
+<div><span class="tag">Pass by Value</span><p style="font-size:.9rem">A copy is passed to the function. Changing the copy does not change the original variable.</p></div>
+<div><span class="tag">Pass by Reference</span><p style="font-size:.9rem">An alias refers to the original variable. Changing it also changes the original variable.</p></div>
+</div>
+</section>
+<p class="sub" style="font-size:.84rem">Tip: Use Next Step to inspect each operation, or Play to run the simulation automatically.</p>
+</main>
+<script>
+(()=>{
+const $=id=>document.getElementById(id);let step=0,timer=null;
+const steps=[
+{line:5,status:"Program started",value:10,ref:null,out:"—",desc:"Execution starts in main(). The variable number is declared and initialized with the value 10."},
+{line:7,status:"Variable created",value:10,ref:null,out:"—",desc:"number is stored in main() memory. Its current value is 10."},
+{line:8,status:"Function called",value:10,ref:null,out:"—",desc:"main() calls updateValue(number). The variable is passed to the function."},
+{line:0,status:"Reference connected",value:10,ref:10,out:"—",desc:"The parameter int &num is a reference. num becomes another name (alias) for the original variable number. No separate copy is created."},
+{line:2,status:"Original changed",value:100,ref:100,out:"—",desc:"The statement num = 100 changes the value through the reference. Because num refers to number, the original variable also becomes 100."},
+{line:9,status:"Output displayed",value:100,ref:100,out:100,desc:"The function finishes and control returns to main(). Printing number displays 100 because the original variable was modified."},
+{line:10,status:"Completed",value:100,ref:100,out:100,desc:"main() returns 0. The program ends. The final value of number is 100."}
+];
+function stop(){if(timer){clearInterval(timer);timer=null}$("play").textContent="▶ Play"}
+function render(){
+const d=steps[step];$("stepno").textContent=`Step ${step} / 6`;$("progress").style.width=(step/6*100)+"%";$("status").textContent=d.status;
+document.querySelectorAll(".code-line").forEach(el=>el.classList.toggle("selected",Number(el.dataset.line)===d.line));
+$("caller").classList.toggle("active",step<3||step>=5);$("caller").classList.toggle("muted",step>=3&&step<5);
+$("callee").classList.toggle("active",step>=3&&step<=4);$("callee").classList.toggle("muted",step<3||step>4);
+$("arrow").textContent=step>=3&&step<=4?"↔ Reference alias":"→";
+$("functionstate").textContent=step>=3&&step<=4?"Using original variable":step>4?"Function returned":"Waiting for call";
+$("number").textContent=d.value;$("num").textContent=d.ref===null?"—":d.ref;
+$("alias").textContent=d.ref===null?"Not connected":"num ↔ number (same variable)";
+$("output").textContent=d.out;$("explanation").textContent=d.desc;
+$("prev").disabled=step===0;$("next").disabled=step===6;
+}
+$("next").onclick=()=>{stop();if(step<6)step++;render()};
+$("prev").onclick=()=>{stop();if(step>0)step--;render()};
+$("reset").onclick=()=>{stop();step=0;render()};
+$("play").onclick=()=>{if(timer){stop();return}if(step===6)step=0;$("play").textContent="Ⅱ Pause";render();timer=setInterval(()=>{if(step<6){step++;render()}else stop()},2100)};
+render();
+})();
+</script>
+</body>
+</html>

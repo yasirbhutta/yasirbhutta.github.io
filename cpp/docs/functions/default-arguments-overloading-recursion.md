@@ -1,4 +1,11 @@
-# **Lecture 4: Advanced Functions in C++**
+---
+layout: page
+title: "Advanced C++ Functions: Default Arguments, Overloading and Recursion"
+description: "Learn advanced C++ functions with beginner-friendly examples. Understand default arguments, function overloading, recursion, base cases, recursive function calls, and the differences between recursion and iteration."
+keywords: C++ advanced functions, default arguments C++, function overloading C++, C++ recursion, recursive functions, base case, recursion vs iteration, C++ function examples, C++ functions tutorial
+---
+
+# **Lecture 4: Advanced C++ Functions**
 
 **Topics:** Default Arguments, Function Overloading and Recursion
 

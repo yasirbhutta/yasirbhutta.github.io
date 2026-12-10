@@ -9,7 +9,7 @@ keywords: C++ function exercises, C++ coding exercises, C++ function parameters,
 
 **Select the best answer.**
 
-**1. In&#x20;**`void display(int num)`**, what is **`num`**?**
+**1. In **`void display(int num)`**, what is **`num`**?**
 
 - A) Argument
 - B) Parameter
@@ -246,3 +246,106 @@ int main()
 - B) A function calling another program
 - C) A variable calling a function
 - D) A function without parameters
+
+**Q1. What is the purpose of a function prototype?**
+
+A. To execute a function
+
+B. To inform the compiler about a function
+
+C. To declare a variable
+
+D. To stop program execution
+
+**Q2. Which statement is a valid function prototype?**
+
+A. int add(int a, int b)
+
+B. int add(int, int);
+
+C. add(int, int);
+
+D. void add(int, int)
+
+**Q3. Where is a local variable declared?**
+
+A. Outside all functions
+
+B. Inside a function or block
+
+C. Only in header files
+
+D. Only in main()
+
+**Q4. What is a global variable?**
+
+A. A variable declared inside a loop
+
+B. A variable declared inside a function
+
+C. A variable declared outside all functions
+
+D. A function parameter
+
+**Q5. What is passed in pass by value?**
+
+A. Original variable itself
+
+B. A copy of the argument
+
+C. A global variable
+
+D. A function prototype
+
+**Q6. Which parameter uses pass by reference?**
+
+A. int x
+
+B. float x
+
+C. int &x
+
+D. void x
+
+**Q7. What happens when a pass-by-value parameter is modified?**
+
+A. Original variable always changes
+
+B. Only the parameter copy changes
+
+C. Program stops
+
+D. Function is deleted
+
+**Q8. What happens when a pass-by-reference parameter is modified?**
+
+A. Only a copy changes
+
+B. Original variable changes
+
+C. No variable changes
+
+D. The function returns void
+
+**Q9. What is the output after calling update(a) if a is 10 and update takes int &x and adds 5?**
+
+A. 10
+
+B. 5
+
+C. 15
+
+D. 0
+
+**Q10. Which concept is used to swap original variables inside a function?**
+
+A. Pass by value
+
+B. Pass by reference
+
+C. Function prototype only
+
+D. Local variable only
+
+Submit Answers
+

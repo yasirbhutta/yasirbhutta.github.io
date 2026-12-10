@@ -81,3 +81,147 @@ Area = 50
 Enter a number: -5
 The number is Negative.
 ```
+
+# **Part 5: Programming Exercises**
+
+Try these exercises to strengthen your understanding.
+
+## **Beginner Level**
+
+**Problem Statement 1: Function Prototype**
+
+Write a C++ program that calculates the square of a number using a function prototype.
+
+Tasks:
+
+1. Declare a function named `square()`.
+2. Define the function after `main()`.
+3. Accept an integer from the user.
+4. Return and display its square.
+
+Requirements:
+
+- Use an integer return type.
+- Use one integer parameter.
+- Use a function prototype.
+
+**Problem Statement 2: Local and Global Variables**
+
+Write a C++ program that demonstrates the use of local and global variables.
+
+Tasks:
+
+1. Declare a global variable named `number`.
+2. Create a function named `display()`.
+3. Declare a local variable inside `display()`.
+4. Display both variables where they are accessible.
+
+Requirements:
+
+- Use one global variable.
+- Use one local variable.
+
+**Problem Statement 3: Pass by Value**
+
+Write a function named `increase()` that receives an integer and increases its value by 10.
+
+Tasks:
+
+1. Declare an integer variable in `main()`.
+2. Pass it to `increase()`.
+3. Modify the parameter inside the function.
+4. Display the original variable after the function call.
+
+Requirements:
+
+- Use pass by value.
+- Use `void` return type.
+
+## **Intermediate Level**
+
+**Problem Statement 4: Pass by Reference**
+
+Write a function named `increase()` that receives an integer by reference and increases its value by 10.
+
+Tasks:
+
+1. Declare an integer variable in `main()`.
+2. Pass it to `increase()`.
+3. Modify its value inside the function.
+4. Display the updated variable.
+
+Requirements:
+
+- Use pass by reference.
+- Use the reference operator `&`.
+
+**Problem Statement 5: Swap Two Numbers**
+
+Write a function named `swapNumbers()` that exchanges the values of two integer variables.
+
+Tasks:
+
+1. Input two integers.
+2. Pass both variables to the function.
+3. Exchange their values.
+4. Display the updated values in `main()`.
+
+Requirements:
+
+- Use pass by reference.
+- Use a temporary variable.
+
+**Problem Statement 6: Calculate Total Marks**
+
+Write a function named `calculateTotal()` that receives marks of three subjects and returns their total.
+
+Tasks:
+
+1. Input marks of three subjects.
+2. Pass them to the function.
+3. Calculate the total.
+4. Display the returned result.
+
+Requirements:
+
+- Use three integer parameters.
+- Use an integer return type.
+- Declare a function prototype.
+
+## **Advanced Level**
+
+**Problem Statement 7: Update Student Marks**
+
+Write a function named `updateMarks()` that receives marks by reference and increases them by 5.
+
+Tasks:
+
+1. Input student marks.
+2. Pass the marks to the function.
+3. Update the marks inside the function.
+4. Display the updated marks in `main()`.
+
+Requirements:
+
+- Use pass by reference.
+- Use a `void` function.
+
+**Problem Statement 8: Compare Pass by Value and Pass by Reference**
+
+Develop a program with two separate functions:
+
+- `changeByValue()`
+- `changeByReference()`
+
+Tasks:
+
+1. Declare an integer variable in `main()`.
+2. Pass it to both functions.
+3. Modify the parameter in each function.
+4. Display the variable after each function call.
+5. Compare the results.
+
+Requirements:
+
+- Use both parameter-passing techniques.
+- Explain why the results are different.

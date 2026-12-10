@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>C++ Function Call Simulation</title>
+<style>
+:root{font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:#172033;background:#f5f7fb}
+*{box-sizing:border-box}body{margin:0;padding:24px}.wrap{max-width:850px;margin:auto}
+h1{font-size:clamp(1.4rem,4vw,2rem);margin:0 0 6px}.sub{color:#64748b;margin:0 0 20px}
+.panel{background:white;border:1px solid #dbe2ee;border-radius:14px;padding:16px;margin:14px 0;box-shadow:0 3px 12px #0f172a0a}
+.heading{font-size:.78rem;font-weight:750;letter-spacing:.06em;color:#64748b;margin-bottom:10px}
+pre{margin:0;overflow:auto;font-size:14px;line-height:1.9;color:#26334b}
+.code-line{display:block;padding:0 8px;border-radius:5px}.selected{background:#e6efff;outline:1px solid #6b9cff}
+.flow{display:grid;gap:8px;max-width:520px;margin:auto}.node{border:1px solid #cbd5e1;border-radius:10px;padding:12px;text-align:center}.active{border:2px solid #2563eb;background:#eff6ff}.muted{opacity:.45}.arrow{text-align:center;color:#64748b;font-size:20px}
+.memories{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.memory{background:#f1f5f9;border-radius:9px;padding:10px;text-align:center;min-width:0}.memory small{display:block;color:#64748b}.memory strong{display:block;font-size:1.3rem;margin-top:4px}
+.results{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+.explain{min-height:65px;line-height:1.55}.controls{display:flex;flex-wrap:wrap;gap:8px}
+button{border:1px solid #cbd5e1;border-radius:9px;padding:10px 15px;background:white;font-weight:650;cursor:pointer}
+button.primary{background:#2563eb;color:white;border-color:#2563eb}button:disabled{opacity:.35;cursor:not-allowed}
+.progress{height:7px;background:#e2e8f0;border-radius:10px;overflow:hidden;margin:10px 0 16px}.bar{height:100%;width:0;background:#2563eb;transition:width .25s}
+.status{float:right;font-size:.8rem;background:#eff6ff;color:#1d4ed8;padding:5px 10px;border-radius:20px}
+@media(max-width:520px){body{padding:14px}.memories{grid-template-columns:repeat(3,minmax(0,1fr))}.memory{padding:8px}.memory strong{font-size:1.1rem}pre{font-size:12px}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<h1>C++ Function Call Simulation</h1>
+<p class="sub">An interactive, step-by-step explanation of how a function receives arguments and returns a value.</p>
+<section class="panel">
+<div class="heading">C++ PROGRAM</div>
+<pre id="source"><span class="code-line" data-line="0">int add(int a, int b)</span><span class="code-line" data-line="1">{</span><span class="code-line" data-line="2">    int sum = a + b;</span><span class="code-line" data-line="3">    return sum;</span><span class="code-line" data-line="4">}</span><span class="code-line" data-line="5"></span><span class="code-line" data-line="6">int main()</span><span class="code-line" data-line="7">{</span><span class="code-line" data-line="8">    int result = add(10, 20);</span><span class="code-line" data-line="9">    cout &lt;&lt; result;</span><span class="code-line" data-line="10">    return 0;</span><span class="code-line" data-line="11">}</span></pre>
+</section>
+<section class="panel">
+<div class="heading">EXECUTION FLOW <span class="status" id="status">Ready</span></div>
+<div id="stepno">Step 0 / 7</div><div class="progress"><div class="bar" id="progress"></div></div>
+<div class="flow">
+<div class="node active" id="mainnode"><small>CALLER FUNCTION</small><br><strong>main()</strong><br><small>Program starts here</small></div>
+<div class="arrow" id="callarrow">↓</div>
+<div class="node muted" id="funcnode"><small>CALLED FUNCTION</small><br><strong>add(a, b)</strong><br><small id="funcstate">Waiting for function call</small></div>
+<div class="arrow" id="returnarrow">↓</div>
+<div class="node muted" id="returnnode"><small>RETURN TO CALLER</small><br><strong>main()</strong><br><small>Result will be received</small></div>
+</div>
+</section>
+<section class="panel">
+<div class="heading">FUNCTION MEMORY</div>
+<div class="memories">
+<div class="memory"><small>Parameter a</small><strong id="a">—</strong></div>
+<div class="memory"><small>Parameter b</small><strong id="b">—</strong></div>
+<div class="memory"><small>Local variable sum</small><strong id="sum">—</strong></div>
+</div>
+<div class="results">
+<div class="memory"><small>main() variable: result</small><strong id="result">—</strong></div>
+<div class="memory"><small>Program output</small><strong id="output">—</strong></div>
+</div>
+</section>
+<section class="panel">
+<div class="heading">WHAT IS HAPPENING?</div>
+<div class="explain" id="explanation">Select Next Step to start. Watch how control moves between main() and add().</div>
+</section>
+<div class="controls">
+<button id="prev" disabled>← Previous</button><button id="next" class="primary">Next Step →</button><button id="play">▶ Play</button><button id="reset">↺ Reset</button>
+</div>
+<p class="sub" style="font-size:.85rem;margin-top:14px">Tip: Select Next Step to study each operation, or Play to run the animation automatically.</p>
+</main>
+<script>
+(()=>{
+const $=id=>document.getElementById(id);let step=0,timer=null;
+const steps=[
+{line:6,status:"Program started",desc:"Execution begins in main(). The main() function is the starting point of this program."},
+{line:8,status:"Function called",desc:"main() calls add(10, 20). The values 10 and 20 are arguments passed to the function."},
+{line:0,status:"Parameters received",desc:"Control moves to add(). The parameters a and b receive the argument values: a = 10 and b = 20."},
+{line:2,status:"Calculation",desc:"The statement int sum = a + b adds 10 and 20, then stores 30 in the local variable sum."},
+{line:3,status:"Returning value",desc:"return sum sends the value 30 back to the calling function, main()."},
+{line:8,status:"Value received",desc:"Control returns to main(). The returned value 30 is assigned to the variable result."},
+{line:9,status:"Output displayed",desc:"cout displays the value of result. The program output is 30."},
+{line:10,status:"Completed",desc:"main() returns 0. The program finishes successfully."}
+];
+function stop(){if(timer){clearInterval(timer);timer=null}$("play").textContent="▶ Play"}
+function render(){
+const d=steps[step];$("stepno").textContent=`Step ${step} / 7`;$("progress").style.width=(step/7*100)+"%";$("status").textContent=d.status;
+document.querySelectorAll(".code-line").forEach(el=>el.classList.toggle("selected",Number(el.dataset.line)===d.line));
+$("mainnode").classList.toggle("active",step===0||step>=5);$("mainnode").classList.toggle("muted",step>0&&step<5);
+$("funcnode").classList.toggle("active",step>=2&&step<=4);$("funcnode").classList.toggle("muted",step<2||step>4);
+$("returnnode").classList.toggle("active",step>=5);$("returnnode").classList.toggle("muted",step<5);
+$("funcstate").textContent=step>=2&&step<=4?"Executing function":step>4?"Function completed":"Waiting for function call";
+$("callarrow").textContent=step>=1&&step<=4?"↓ Calling function":"↓";$("returnarrow").textContent=step>=5?"↓ Returning control":"↓";
+$("a").textContent=step>=2?"10":"—";$("b").textContent=step>=2?"20":"—";$("sum").textContent=step>=3?"30":"—";
+$("result").textContent=step>=5?"30":"—";$("output").textContent=step>=6?"30":"—";$("explanation").textContent=d.desc;
+$("prev").disabled=step===0;$("next").disabled=step===7;
+}
+$("next").onclick=()=>{stop();if(step<7)step++;render()};
+$("prev").onclick=()=>{stop();if(step>0)step--;render()};
+$("reset").onclick=()=>{stop();step=0;render()};
+$("play").onclick=()=>{if(timer){stop();return}if(step===7)step=0;$("play").textContent="Ⅱ Pause";render();timer=setInterval(()=>{if(step<7){step++;render()}else stop()},1900)};
+render();
+})();
+</script>
+</body>
+</html>

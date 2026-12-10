@@ -15,3 +15,21 @@ keywords: C++ function review questions, C++ parameters and arguments, C++ retur
 8. Can a function return a Boolean value?
 9. What happens after a function returns a value?
 10. What is the difference between `cout` and `return`?
+
+# **Part 7: Assessment**
+
+## **21. Short Questions**
+
+1. What is a function prototype?
+2. Why do we use function prototypes?
+3. Differentiate between declaration and definition.
+4. What is variable scope?
+5. What is a local variable?
+6. What is a global variable?
+7. Differentiate between scope and lifetime.
+8. What is parameter passing?
+9. Explain pass by value.
+10. Explain pass by reference.
+11. What is the purpose of the `&` operator in a reference parameter?
+12. Why does pass by value not modify the original variable?
+13. What is the difference between pass by value and pass by reference?

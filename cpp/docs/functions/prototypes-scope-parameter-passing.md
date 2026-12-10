@@ -506,6 +506,14 @@ Same variable
 
 Both names refer to the same object in memory.
 
+<iframe
+  src="/cpp/simulations/cpp-parameters-by-reference-simulation.html"
+  width="100%"
+  height="950"
+  style="border: none;"
+  title="C++ Pass by Reference Simulation">
+</iframe>
+
 ## **16. Difference Between Pass by Value and Pass by Reference**
 
 | Pass by value                                    | Pass by reference                                   |
