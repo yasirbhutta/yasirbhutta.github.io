@@ -1,4 +1,9 @@
-# Indexes in PostgreSQL
+---
+layout: page
+title: "Indexes in PostgreSQL"
+description: Learn how to create, call, and manage PostgreSQL user-defined functions using PL/pgSQL, including parameters, return values, and practical SQL examples.
+keywords: PostgreSQL user-defined functions, CREATE FUNCTION, PL/pgSQL functions, PostgreSQL function parameters, function return types, call PostgreSQL function, SQL functions, PostgreSQL tutorial
+---
 
 ## 1. Introduction
 
@@ -6,9 +11,9 @@ An Index is a database object that helps PostgreSQL find records more quickly.
 
 When a table contains thousands or millions of records, searching every row can take time. An index helps PostgreSQL locate the required records without checking every row in the table.
 
-Real-life example:
+**Real-life example:**
 
-Imagine a textbook with 500 pages. You want to find a topic called "Database Indexing."
+Imagine a textbook with 500 pages. You want to find a topic called **"Database Indexing."**
 
 - Without an index, you may need to check every page.
 - With an index, you can look up the topic in the book's index and go directly to the relevant page.
@@ -21,7 +26,7 @@ Consider the `customer` table in the DVD Rental database.
 
 Suppose we want to find a customer using their email address.
 
-```
+```sql
 SELECT *
 FROM customer
 WHERE email = 'MARY.SMITH@EXAMPLE.COM';
@@ -37,14 +42,14 @@ Use the `CREATE INDEX` command to create an index.
 
 Syntax:
 
-```
+```sql
 CREATE INDEX index_name
 ON table_name (column_name);
 ```
 
 Example: Create an index on the `email` column of the `customer` table.
 
-```
+```sql
 CREATE INDEX idx_customer_email
 ON customer (email);
 ```
@@ -60,7 +65,7 @@ Explanation:
 
 After creating the index, execute the following query:
 
-```
+```sql
 SELECT *
 FROM customer
 WHERE email = 'MARY.SMITH@EXAMPLE.COM';
@@ -76,14 +81,14 @@ We can create an index using more than one column. This is called a Composite In
 
 Example: Create an index on `first_name` and `last_name`.
 
-```
+```sql
 CREATE INDEX idx_customer_name
 ON customer (first_name, last_name);
 ```
 
 This index can help queries that filter using:
 
-```
+```sql
 SELECT *
 FROM customer
 WHERE first_name = 'MARY';
@@ -91,7 +96,7 @@ WHERE first_name = 'MARY';
 
 It can also help queries that filter using both columns:
 
-```
+```sql
 SELECT *
 FROM customer
 WHERE first_name = 'MARY'
@@ -106,7 +111,7 @@ A Unique Index ensures that duplicate values are not allowed in the indexed colu
 
 For example, email addresses should generally be unique for customers.
 
-```
+```sql
 CREATE UNIQUE INDEX idx_customer_email_unique
 ON customer (email);
 ```
@@ -129,14 +134,14 @@ Indexes can also help with queries that sort records.
 
 For example:
 
-```
+```sql
 CREATE INDEX idx_film_title
 ON film (title);
 ```
 
 Now execute:
 
-```
+```sql
 SELECT *
 FROM film
 ORDER BY title;
@@ -161,14 +166,14 @@ B-tree is the default index type and is suitable for most ordinary database sear
 
 ### Example: Create a B-tree Index
 
-```
+```sql
 CREATE INDEX idx_payment_amount
 ON payment USING BTREE (amount);
 ```
 
 The following command also creates a B-tree index because it is the default:
 
-```
+```sql
 CREATE INDEX idx_payment_amount
 ON payment (amount);
 ```
@@ -179,7 +184,7 @@ PostgreSQL provides the `EXPLAIN` command to show how a query is planned and exe
 
 For example:
 
-```
+```sql
 EXPLAIN
 SELECT *
 FROM customer
@@ -194,7 +199,7 @@ The output may contain:
 
 To execute the query and see actual execution time and row counts, use:
 
-```
+```sql
 EXPLAIN ANALYZE
 SELECT *
 FROM customer
@@ -207,7 +212,7 @@ Important: `EXPLAIN ANALYZE` actually executes the query. It is useful for under
 
 Use the following command in the PostgreSQL `psql` terminal:
 
-```
+```bash
 \d customer
 ```
 
@@ -215,7 +220,7 @@ It displays table information, including indexes.
 
 You can also query PostgreSQL's system catalog:
 
-```
+```sql
 SELECT
     indexname,
     indexdef
@@ -229,13 +234,13 @@ Use `DROP INDEX` to delete an index.
 
 Syntax:
 
-```
+```sql
 DROP INDEX index_name;
 ```
 
 Example:
 
-```
+```sql
 DROP INDEX idx_customer_name;
 ```
 

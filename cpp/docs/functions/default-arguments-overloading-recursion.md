@@ -46,7 +46,7 @@ Suppose a university charges Rs. 500 as an application processing fee. If no fee
 
 ### **3.2 Example Without Default Arguments**
 
-```
+```cpp
 #include <iostream>
 using namespace std;
 
@@ -78,7 +78,7 @@ Here, we must provide both arguments when calling the function.
 
 ### **3.3 Example With Default Arguments**
 
-```
+```cpp
 #include <iostream>
 using namespace std;
 
@@ -137,7 +137,7 @@ The second example is incorrect because a parameter without a default value foll
 
 ### **3.5 Default Arguments with Function Prototype**
 
-```
+```cpp
 #include <iostream>
 using namespace std;
 
@@ -186,7 +186,7 @@ We can use the same function name `add()` for all these operations.
 
 ### **4.2 Example: Different Number of Parameters**
 
-```
+```cpp
 #include <iostream>
 using namespace std;
 
