@@ -5,10 +5,6 @@ description: "Learn advanced C++ functions with beginner-friendly examples. Unde
 keywords: C++ advanced functions, default arguments C++, function overloading C++, C++ recursion, recursive functions, base case, recursion vs iteration, C++ function examples, C++ functions tutorial
 ---
 
-# **Lecture 4: Advanced C++ Functions**
-
-**Topics:** Default Arguments, Function Overloading and Recursion
-
 ## **1. Learning Outcomes**
 
 After this lecture, students will be able to:

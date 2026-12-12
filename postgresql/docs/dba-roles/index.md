@@ -449,7 +449,7 @@ The following table summarizes the major responsibilities of a Database Administ
 
 ## **5. Types of Database Administrators**
 
-In large organizations, database administration responsibilities may be divided among different specialists. In smaller organizations, one DBA may perform several of these roles [1].
+In large organizations, database administration responsibilities may be divided among different specialists. In smaller organizations, one DBA may perform several of these roles ([Oracle][1]).
 
 ### **5.1 System DBA**
 
