@@ -672,6 +672,13 @@ In modern organizations, DBAs help maintain reliable information systems and sup
 
 **Remember:** A DBA is not simply responsible for storing data. A DBA is responsible for ensuring that data is secure, reliable, available, and efficiently managed.
 
+## 📘 **Related Topics**
+
+- [Incremental Backup in PostgreSQL](/postgresql/backup-restore/incremental-backup.md)
+- [RPO and RTO in PostgreSQL Database Recovery](/postgresql/backup-restore/postgresql-pitr.md)
+- [PostgreSQL Transaction Log vs. Write-Ahead Log (WAL)](/postgresql/backup-restore/transaction-log.md)
+- [Understanding RPO and RTO in Database Recovery](/postgresql//backup-restore/postgresql-rpo-rto.md)
+
 ## References and Bibliography
 
 The following references are official technical documentation and recommended learning resources for students.
