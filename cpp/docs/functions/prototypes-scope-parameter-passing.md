@@ -506,6 +506,8 @@ Same variable
 
 Both names refer to the same object in memory.
 
+▶️ [Click here to explore the C++ Parameters By Simulation]( /simulations/content/cpp/cpp-parameters-by-reference-simulation.html)
+
 <iframe
   src="/cpp/simulations/cpp-parameters-by-reference-simulation.html"
   width="100%"

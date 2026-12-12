@@ -359,6 +359,7 @@ Sum = 30
 | 7    | `result = 30`  | Stores returned value        |
 | 8    | `cout`         | Displays the result          |
 
+▶️ [Click here to explore the C++ Function Call Simulation]( /simulations/content/cpp/cpp-function-call-simulation.html)
 
 <iframe
   src="/cpp/simulations/cpp-function-call-simulation.html"
