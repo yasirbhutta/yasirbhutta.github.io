@@ -1,33 +1,87 @@
-# Sequences in PostgreSQL
+---
+layout: page
+title: PostgreSQL Sequence
+description: Beginner-friendly explanation of why stored procedures are better than using individual SELECT, INSERT, UPDATE, and DELETE statements in PostgreSQL.
+keywords: PostgreSQL stored procedures, advantages of stored procedures, PL/pgSQL benefits, dvdrental, SQL procedures
+---
 
-## 1. Introduction
+## **1. What is a Sequence in PostgreSQL?**
 
-A Sequence is a database object in PostgreSQL that generates a series of numeric values automatically.
+A **Sequence** in PostgreSQL is a database object that automatically generates a series of numeric values, usually in ascending or descending order.
 
-Sequences are commonly used to generate unique identification numbers for table records.
+It is commonly used to generate unique ID numbers for table records.
 
-For example, consider a university database containing student records.
+For example, when we insert new students into a university database, we may want PostgreSQL to generate their IDs automatically.
 
-| student_id | student_name |
+Instead of manually entering:
+
+| Student ID | Student Name |
 | ---------- | ------------ |
 | 1          | Ali          |
 | 2          | Ahmed        |
-| 3          | Sara         |
+| 3          | Usman        |
 | 4          | Ayesha       |
-| 5          | Usman        |
 
-Instead of manually entering a student ID for every new student, we can use a Sequence to generate these numbers automatically.
+We can use a sequence to generate these numbers automatically.
 
-## 2. Why Do We Need Sequences?
+**Simple definition:**
 
-Sequences are useful when:
+A sequence is an object in PostgreSQL that generates numeric values automatically, typically for primary keys.
 
-1. We need automatically generated identification numbers.
-2. We want unique numbers for new records.
-3. We want to avoid manually assigning IDs.
-4. We need an automatic numbering system for transactions, orders, and other records.
+## **2. Why Do We Use Sequences?**
 
-PostgreSQL sequences are independent database objects. They can be used by multiple tables or columns if required.
+Consider a student table with thousands of records.
+
+If we manually assign student IDs, we may face problems:
+
+- Duplicate IDs.
+- Incorrect numbering.
+- Extra work when inserting new records.
+- Difficulty maintaining unique identifiers.
+
+A sequence solves these problems.
+
+**Main uses:**
+
+1. Automatically generate unique IDs.
+2. Avoid manually entering numeric identifiers.
+3. Generate numbers for student IDs, employee IDs, order IDs, etc.
+4. Support automatic numbering when inserting records.
+5. Allow multiple database operations to obtain values from the same sequence safely.
+
+## **3. How Does a Sequence Work?**
+
+Suppose we create a sequence starting from 1.
+
+Every time we request its next value, PostgreSQL generates the next number.
+
+![Sequence working process](/images/content/postgresql/sequence-working-process.png)
+
+## **4. Syntax to Create a Sequence**
+
+**Basic syntax:**
+
+```sql
+CREATE SEQUENCE sequence_name
+START WITH start_value
+INCREMENT BY increment_value
+MINVALUE minimum_value
+MAXVALUE maximum_value
+CACHE cache_value;
+```
+
+**Explanation of parameters:**
+
+| Parameter       | Meaning                                                  |
+| --------------- | -------------------------------------------------------- |
+| `sequence_name` | Name of the sequence                                     |
+| `START WITH`    | First generated value                                    |
+| `INCREMENT BY`  | Difference between consecutive values                    |
+| `MINVALUE`      | Minimum allowed value                                    |
+| `MAXVALUE`      | Maximum allowed value                                    |
+| `CACHE`         | Number of sequence values preallocated for faster access |
+
+You do not need to specify every parameter. PostgreSQL provides defaults for optional settings.
 
 ## 3. Create a Sequence
 
@@ -35,13 +89,13 @@ Use the `CREATE SEQUENCE` command.
 
 Syntax:
 
-```
+```sql
 CREATE SEQUENCE sequence_name;
 ```
 
 Example:
 
-```
+```sql
 CREATE SEQUENCE student_id_seq;
 ```
 
@@ -55,7 +109,7 @@ The `NEXTVAL()` function generates the next value from a sequence.
 
 Example:
 
-```
+```sql
 SELECT NEXTVAL('student_id_seq');
 ```
 
@@ -69,7 +123,7 @@ Expected result:
 
 Execute the same command again:
 
-```
+```sql
 SELECT NEXTVAL('student_id_seq');
 ```
 
@@ -83,7 +137,7 @@ Expected result:
 
 Execute it again:
 
-```
+```sql
 SELECT NEXTVAL('student_id_seq');
 ```
 
@@ -105,7 +159,7 @@ The `CURRVAL()` function returns the most recently generated value of a sequence
 
 Example:
 
-```
+```sql
 SELECT CURRVAL('student_id_seq');
 ```
 
@@ -125,7 +179,7 @@ We can specify the starting value and increment when creating a sequence.
 
 Syntax:
 
-```
+```sql
 CREATE SEQUENCE sequence_name
 START WITH starting_value
 INCREMENT BY increment_value;
@@ -133,7 +187,7 @@ INCREMENT BY increment_value;
 
 Example:
 
-```
+```sql
 CREATE SEQUENCE student_id_seq2
 START WITH 100
 INCREMENT BY 5;
@@ -141,7 +195,7 @@ INCREMENT BY 5;
 
 Generate values:
 
-```
+```sql
 SELECT NEXTVAL('student_id_seq2');
 ```
 
@@ -155,11 +209,11 @@ Expected values from successive calls:
 | 4    | 115             |
 | 5    | 120             |
 
-## 7. Create a Sequence with Minimum and Maximum Values
+## 6. Create a Sequence with Minimum and Maximum Values
 
 We can also specify the minimum and maximum values.
 
-```
+```sql
 CREATE SEQUENCE invoice_seq
 START WITH 1
 INCREMENT BY 1
@@ -171,121 +225,130 @@ This sequence generates numbers from 1 to 1000.
 
 After reaching the maximum value, PostgreSQL reports an error when another value is requested, because cycling is disabled by default.
 
-## 8. Use a Sequence with a Table
+## **7. Important Sequence Functions**
 
-Now let's create a student table and use a sequence to generate student IDs.
+PostgreSQL provides three important sequence functions.
 
-### Step 1: Create a table
+| Function    | Purpose                                                             |
+| ----------- | ------------------------------------------------------------------- |
+| `nextval()` | Generates the next value                                            |
+| `currval()` | Returns the latest value obtained by this session from the sequence |
+| `setval()`  | Sets the current sequence value                                     |
 
+### **A. nextval()**
+
+Generates the next number.
+
+```sql
+SELECT nextval('student_id_seq');
 ```
+
+### **B. currval()**
+
+Returns the most recently generated value in the current session.
+
+```sql
+SELECT currval('student_id_seq');
+```
+
+Note: You must call `nextval()` first in the current session.
+
+### **C. setval()**
+
+Changes the sequence value.
+
+```sql
+SELECT setval('student_id_seq', 100);
+```
+
+The next call to `nextval()` will return 101.
+
+## **8. Connecting a Sequence with a Table**
+
+Now let's understand the real-world use of sequences.
+
+### **Step 1: Create a Student Table**
+
+```sql
 CREATE TABLE students (
     student_id INTEGER PRIMARY KEY,
     student_name VARCHAR(100),
-    email VARCHAR(100)
+    department VARCHAR(100)
 );
 ```
 
-### Step 2: Create a sequence
+### **Step 2: Create a Sequence**
 
-```
-CREATE SEQUENCE students_id_seq
+```sql
+CREATE SEQUENCE student_id_seq
 START WITH 1
 INCREMENT BY 1;
 ```
 
-### Step 3: Insert records using NEXTVAL
+### **Step 3: Insert Data Using the Sequence**
 
-```
-INSERT INTO students (
-    student_id,
-    student_name,
-    email
-)
+```sql
+INSERT INTO students
 VALUES (
-    NEXTVAL('students_id_seq'),
+    nextval('student_id_seq'),
     'Ali',
-    'ali@example.com'
+    'Computer Science'
 );
 ```
 
-Insert another record:
+Insert another student:
 
-```
-INSERT INTO students (
-    student_id,
-    student_name,
-    email
-)
+```sql
+INSERT INTO students
 VALUES (
-    NEXTVAL('students_id_seq'),
+    nextval('student_id_seq'),
     'Ahmed',
-    'ahmed@example.com'
+    'Information Technology'
 );
 ```
 
-### Step 4: Retrieve records
+### **Step 4: Display Records**
 
+```sql
+SELECT * FROM students;
 ```
-SELECT *
-FROM students;
-```
 
-Expected result:
+Expected output:
 
-| student_id | student_name | email              |
-| ---------- | ------------ | ------------------ |
-| 1          | Ali          | ali\@example.com   |
-| 2          | Ahmed        | ahmed\@example.com |
+| student_id | student_name | department             |
+| ---------- | ------------ | ---------------------- |
+| 1          | Ali          | Computer Science       |
+| 2          | Ahmed        | Information Technology |
 
-The sequence automatically generates a new ID for each inserted record.
+Notice that we did not manually enter the student IDs. PostgreSQL generated them using the sequence.
 
-## 9. Use SERIAL with a Table
+## **9. Better Approach: SERIAL and IDENTITY**
 
-PostgreSQL provides the `SERIAL` data type as a convenient way to create an integer column that uses an automatically generated sequence.
+PostgreSQL also provides simpler ways to generate automatic IDs.
 
-Instead of creating a sequence separately, we can write:
+Instead of creating a sequence separately, we can use `SERIAL` or `IDENTITY`.
 
-```
-CREATE TABLE departments (
-    department_id SERIAL PRIMARY KEY,
-    department_name VARCHAR(100)
+**Method 1: SERIAL**
+
+```sql
+CREATE TABLE students (
+    student_id SERIAL PRIMARY KEY,
+    student_name VARCHAR(100),
+    department VARCHAR(100)
 );
 ```
 
-Now insert records without specifying `department_id`.
+PostgreSQL automatically creates and uses a sequence behind the scenes.
 
-```
-INSERT INTO departments (department_name)
-VALUES ('Computer Science');
-```
+**Method 2: GENERATED AS IDENTITY**
 
-Insert another record:
-
-```
-INSERT INTO departments (department_name)
-VALUES ('Information Technology');
-```
-
-Retrieve the records:
-
-```
-SELECT *
-FROM departments;
-```
-
-PostgreSQL automatically generates the department IDs.
-
-Important: `SERIAL` is PostgreSQL-specific shorthand. It creates an integer column with a sequence-backed default; it is not a true SQL data type.
-
-## 10. Use IDENTITY Columns
-
-PostgreSQL also supports identity columns, which provide a standard SQL approach to automatic number generation.
+PostgreSQL also supports identity columns, which provide a standard SQL approach to automatic number generation. This is the modern, SQL-standard approach and is generally preferred for new tables.
 
 There are two identity options.
 
 ### A. GENERATED ALWAYS AS IDENTITY
 
-```
+```sql
 CREATE TABLE teachers (
     teacher_id INTEGER GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
     teacher_name VARCHAR(100)
@@ -294,7 +357,7 @@ CREATE TABLE teachers (
 
 Insert records:
 
-```
+```sql
 INSERT INTO teachers (teacher_name)
 VALUES ('Muhammad Ali');
 ```
@@ -305,7 +368,7 @@ With `GENERATED ALWAYS`, PostgreSQL normally does not allow manually supplying a
 
 ### B. GENERATED BY DEFAULT AS IDENTITY
 
-```
+```sql
 CREATE TABLE courses (
     course_id INTEGER GENERATED BY DEFAULT AS IDENTITY PRIMARY KEY,
     course_name VARCHAR(100)
@@ -314,14 +377,14 @@ CREATE TABLE courses (
 
 Insert a record without specifying the ID:
 
-```
+```sql
 INSERT INTO courses (course_name)
 VALUES ('Database Systems');
 ```
 
 We can also manually supply an ID:
 
-```
+```sql
 INSERT INTO courses (course_id, course_name)
 VALUES (100, 'Programming Fundamentals');
 ```
@@ -334,7 +397,7 @@ Difference:
 | Normally rejects manually supplied IDs | Allows manually supplied IDs   |
 | Can override using special SQL syntax  | Manual value takes precedence  |
 
-## 11. SERIAL vs. IDENTITY vs. SEQUENCE
+## 10. SERIAL vs. IDENTITY vs. SEQUENCE
 
 | Feature                                  | SEQUENCE                    | SERIAL           | IDENTITY        |
 | ---------------------------------------- | --------------------------- | ---------------- | --------------- |
@@ -346,13 +409,13 @@ Difference:
 
 Teaching tip: For beginners, first explain Sequence, then demonstrate `SERIAL`, and finally introduce `IDENTITY`.
 
-## 12. Alter a Sequence
+## 11. Alter a Sequence
 
 We can modify an existing sequence using `ALTER SEQUENCE`.
 
 For example:
 
-```
+```sql
 ALTER SEQUENCE student_id_seq
 INCREMENT BY 2;
 ```
@@ -361,7 +424,7 @@ Now the sequence increases by 2 instead of 1.
 
 We can also restart a sequence:
 
-```
+```sql
 ALTER SEQUENCE student_id_seq
 RESTART WITH 100;
 ```
@@ -370,99 +433,55 @@ The next call to `NEXTVAL()` will generate 100.
 
 Caution: Restarting a sequence that is being used by an existing table can generate duplicate IDs if the new values overlap with existing records.
 
-## 13. Delete a Sequence
+## 12. Delete a Sequence
 
 Use `DROP SEQUENCE` to delete a sequence.
 
-```
+```sql
 DROP SEQUENCE student_id_seq;
 ```
 
 To avoid an error if the sequence does not exist:
 
-```
+```sql
 DROP SEQUENCE IF EXISTS student_id_seq;
 ```
 
-## 14. Important Sequence Functions
 
-| Function    | Purpose                                                 |
-| ----------- | ------------------------------------------------------- |
-| `NEXTVAL()` | Generates the next sequence value                       |
-| `CURRVAL()` | Returns the last generated value in the current session |
-| `SETVAL()`  | Sets the current sequence value                         |
+## **13. Important Points About Sequences**
 
-Example of `SETVAL()`:
+1. A sequence is a separate database object.
+2. A sequence does not automatically guarantee gap-free numbering.
+3. If a transaction is rolled back, its generated sequence number is not returned.
+4. Sequences can be shared by multiple tables.
+5. Sequence values are generated safely when multiple users insert records concurrently.
+6. Deleting a record does not automatically reuse its ID.
 
-```
-SELECT SETVAL('student_id_seq', 100);
-```
+**Example of a gap:**
 
-The next call to `NEXTVAL()` normally returns 101.
+Suppose PostgreSQL generates:
 
-To make the next call return 100:
+`1, 2, 3, 4, 5`
 
-```
-SELECT SETVAL('student_id_seq', 100, false);
-```
+If record number 3 is deleted, the remaining IDs will be:
 
-## 15. Important Points About Sequences
+`1, 2, 4, 5`
 
-1. Sequences generate numeric values.
-2. Sequence values are not automatically rolled back when a transaction fails.
-3. Gaps in sequence numbers are normal.
-4. A sequence does not automatically guarantee uniqueness unless the generated value is protected by a `PRIMARY KEY` or `UNIQUE` constraint.
-5. Multiple sessions can safely generate values from the same sequence.
-6. Sequence values are not necessarily consecutive.
+PostgreSQL does not automatically reuse 3.
 
-## 16. Practice Exercises
+## **14. Quick Revision**
 
-Complete the following exercises in PostgreSQL.
+| Command           | Purpose                        |
+| ----------------- | ------------------------------ |
+| `CREATE SEQUENCE` | Create a sequence              |
+| `nextval()`       | Generate next value            |
+| `currval()`       | Get latest session value       |
+| `setval()`        | Set sequence value             |
+| `DROP SEQUENCE`   | Delete a sequence              |
+| `SERIAL`          | Automatically generate IDs     |
+| `IDENTITY`        | Modern automatic ID generation |
 
-Exercise 1: Create a sequence named `employee_id_seq`.
+**The most important concept to remember:**
 
-Exercise 2: Generate five values using `NEXTVAL()`.
-
-Exercise 3: Use `CURRVAL()` to retrieve the last generated value.
-
-Exercise 4: Create a sequence starting from 500 and increasing by 10.
-
-Exercise 5: Create a table named `employees` and use a sequence to generate employee IDs.
-
-Exercise 6: Create a table named `students_serial` using the `SERIAL` data type.
-
-Exercise 7: Create a table named `students_identity` using `GENERATED ALWAYS AS IDENTITY`.
-
-Exercise 8: Create a table using `GENERATED BY DEFAULT AS IDENTITY`.
-
-Exercise 9: Change the increment value of an existing sequence.
-
-Exercise 10: Restart a sequence from 1000.
-
-## 17. Review Questions
-
-1. What is a Sequence in PostgreSQL?
-2. Why do we use sequences?
-3. What is the purpose of `NEXTVAL()`?
-4. What is the difference between `NEXTVAL()` and `CURRVAL()`?
-5. What is the purpose of `SETVAL()`?
-6. What is the difference between `SERIAL` and `IDENTITY`?
-7. What is the difference between `GENERATED ALWAYS` and `GENERATED BY DEFAULT`?
-8. Why can gaps appear in sequence numbers?
-9. Which command modifies an existing sequence?
-10. Which command deletes a sequence?
-
-## 18. Quick Revision
-
-| Task                 | SQL Command                    |
-| -------------------- | ------------------------------ |
-| Create sequence      | `CREATE SEQUENCE`              |
-| Generate next value  | `NEXTVAL()`                    |
-| Get current value    | `CURRVAL()`                    |
-| Set sequence value   | `SETVAL()`                     |
-| Modify sequence      | `ALTER SEQUENCE`               |
-| Restart sequence     | `RESTART WITH`                 |
-| Delete sequence      | `DROP SEQUENCE`                |
-| Automatic integer ID | `SERIAL`                       |
-| Identity column      | `GENERATED ALWAYS AS IDENTITY` |
+A sequence is like an automatic number generator. PostgreSQL uses it to generate values such as student IDs, employee IDs, and order IDs without requiring users to enter them manually.
 

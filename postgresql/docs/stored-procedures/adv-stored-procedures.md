@@ -3,11 +3,6 @@ layout: page
 title: Advantages of Using Stored Procedures in PostgreSQL
 description: Beginner-friendly explanation of why stored procedures are better than using individual SELECT, INSERT, UPDATE, and DELETE statements in PostgreSQL.
 keywords: PostgreSQL stored procedures, advantages of stored procedures, PL/pgSQL benefits, dvdrental, SQL procedures
-toc: toc/postgresql.html
-topic: postgresql
-breadcrumb: 
-- title: PostgreSQL
-  url: /postgresql/
 ---
 
 ## 1️⃣ **Encapsulation of Logic**

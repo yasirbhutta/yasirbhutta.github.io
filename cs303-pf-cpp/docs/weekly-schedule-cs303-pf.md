@@ -73,13 +73,16 @@ keywords: CS-303, Programming Fundamentals, C++, weekly teaching schedule, C++ p
 
 ### Week 14
 
-* **Lecture 1:** 
+* **Lecture 1:** Functions
 * **Lecture 2:**
 
 
 ### Week 15
 
-* **Lecture 1:** 
-* **Lecture 2:** 
+* **Lecture 1:** Understand memory, addresses, and pointer declaration
+* **Lecture 2:** Dereferencing, modification, and null pointers 
+* **Lecture 2:** Pointers with functions
+
+
 
 
