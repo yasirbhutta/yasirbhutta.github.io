@@ -5,9 +5,11 @@ description: "Discover OpenAI Skydive, a new ChatGPT feature that lets you contr
 keywords: ChatGPT Skydive, OpenAI Skydive, ChatGPT computer control, AI computer use, ChatGPT voice control, ChatGPT desktop app, OpenAI new features, AI automation
 ---
 
-# OpenAI Introduces Skydive in ChatGPT: Control Your Computer with Voice and Text
+<!-- # OpenAI Introduces Skydive in ChatGPT: Control Your Computer with Voice and Text -->
 
 **Published: 15 December 2026**
+
+![ChatGPT Skydive: Explore AI-powered computer control using natural language instructions](/images/content/ai/chatgpt-skydrive.png)
 
 OpenAI has introduced **Skydive**, a new computer-control feature in ChatGPT that allows users to interact with their computers using natural language instructions. Instead of manually clicking buttons, navigating menus, and typing commands, users can simply tell ChatGPT what they want to accomplish through voice or text.
 
@@ -29,8 +31,6 @@ Users can communicate with Skydive in two ways:
 Users can switch between voice and text during the same session. They can also interrupt the process, provide additional instructions, or take control of the computer whenever needed.
 
 According to OpenAI, Skydive operates at speeds more than 10 times faster than its existing computer-use capabilities.
-
-![ChatGPT Skydive: Explore AI-powered computer control using natural language instructions](/images/content/ai/chatgpt-skydrive.png)
 
 ## Key Features of ChatGPT Skydive
 
