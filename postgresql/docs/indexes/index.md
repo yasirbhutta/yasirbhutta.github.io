@@ -1,8 +1,8 @@
 ---
 layout: page
 title: "Indexes in PostgreSQL"
-description: Learn how to create, call, and manage PostgreSQL user-defined functions using PL/pgSQL, including parameters, return values, and practical SQL examples.
-keywords: PostgreSQL user-defined functions, CREATE FUNCTION, PL/pgSQL functions, PostgreSQL function parameters, function return types, call PostgreSQL function, SQL functions, PostgreSQL tutorial
+description: Learn how PostgreSQL indexes improve query performance, including primary key and unique indexes, single-column and composite indexes, partial and expression indexes, and EXPLAIN analysis.
+keywords: PostgreSQL indexes, CREATE INDEX, DROP INDEX, primary key index, unique index, composite index, partial index, expression index, EXPLAIN, query performance
 ---
 
 ## 1. Introduction

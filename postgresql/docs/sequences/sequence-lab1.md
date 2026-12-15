@@ -1,6 +1,9 @@
-# **10. Practical Lab: Working with PostgreSQL Sequences**
-
-**Lab Title:** Creating and Using Sequences in PostgreSQL
+---
+layout: page
+title: "PostgreSQL Sequence Lab: CREATE SEQUENCE and NEXTVAL Practice"
+description: Hands-on PostgreSQL sequence lab covering CREATE SEQUENCE, NEXTVAL, CURRVAL, SETVAL, sequence reset, and connecting sequences to table primary keys with practical SQL exercises.
+keywords: PostgreSQL sequence lab, CREATE SEQUENCE, NEXTVAL, CURRVAL, SETVAL, sequence reset, table primary key, PostgreSQL practical exercise, pgAdmin 4
+---
 
 **Objective:** By completing this lab, students will learn to create sequences, generate values, connect sequences with tables, and use sequence functions.
 

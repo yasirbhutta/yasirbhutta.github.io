@@ -1,4 +1,9 @@
-# PostgreSQL Lab: Indexes and Query Performance
+---
+layout: page
+title: "PostgreSQL Indexes Lab | Hands-On Query Performance Practice"
+description: Practice creating and managing PostgreSQL indexes, analyzing query execution plans, and comparing query performance with EXPLAIN and EXPLAIN ANALYZE using the DVD Rental database.
+keywords: PostgreSQL indexes lab, CREATE INDEX, composite index, unique index, partial index, expression index, EXPLAIN ANALYZE, query performance, DVD Rental database
+---
 
 ## Lab Overview
 

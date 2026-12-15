@@ -1,14 +1,9 @@
-# **C++ Programming Fundamentals – Laboratory Manual**
-
-## **Lab: Pointers in C++**
-
-CS-303
-
-Practical Lab
-
-**Topic:** Pointers in C++
-
-**Course:** Programming Fundamentals
+---
+layout: page
+title: "Lab: Pointers in C++"
+description: "Learn C++ for loops with beginner-friendly examples, syntax, and practical exercises. Understand counting, repetition, and common loop patterns used in beginner programming."
+keywords: C++ for loop, for loop in C++, C++ loops for beginners, C++ tutorial, C++ programming basics, beginner C++ exercises, loop syntax in C++, counting loops in C++, C++ repetition structure, programming fundamentals
+---
 
 **Lab Duration:** 2–3 Hours
 

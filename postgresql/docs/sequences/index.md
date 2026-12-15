@@ -1,8 +1,8 @@
 ---
 layout: page
-title: PostgreSQL Sequence
-description: Beginner-friendly explanation of why stored procedures are better than using individual SELECT, INSERT, UPDATE, and DELETE statements in PostgreSQL.
-keywords: PostgreSQL stored procedures, advantages of stored procedures, PL/pgSQL benefits, dvdrental, SQL procedures
+title: "PostgreSQL Sequences: CREATE, NEXTVAL, CURRVAL, and SETVAL"
+description: Learn how PostgreSQL sequences generate unique numeric values, including creating sequences and using NEXTVAL, CURRVAL, SETVAL, LASTVAL, and sequence options.
+keywords: PostgreSQL sequence, CREATE SEQUENCE, NEXTVAL, CURRVAL, SETVAL, LASTVAL, serial, identity, auto increment, dvdrental
 ---
 
 ## **1. What is a Sequence in PostgreSQL?**
