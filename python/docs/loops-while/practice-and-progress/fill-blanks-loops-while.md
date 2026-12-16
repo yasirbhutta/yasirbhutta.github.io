@@ -17,3 +17,85 @@ breadcrumb:
 url: /python/docs/loops-while/
 ---
 
+
+## Fill Blanks
+
+### 1. A `while` loop in Python continues to execute as long as the specified ______ remains True.
+
+**ID:** `while-loop-001`
+
+A `while` loop in Python continues to execute as long as the specified ______ remains True.
+
+<details>
+<summary>Show answer</summary>
+
+condition
+
+The while loop repeats its block of code while the condition evaluates to True.
+</details>
+
+**Difficulty:** easy
+
+### 2. To prevent an infinite loop, you must ensure the loop's condition eventually becomes ______.
+
+**ID:** `while-loop-002`
+
+To prevent an infinite loop, you must ensure the loop's condition eventually becomes ______.
+
+<details>
+<summary>Show answer</summary>
+
+False
+
+If the condition never becomes False, the loop will run indefinitely.
+</details>
+
+**Difficulty:** easy
+
+### 3. A while loop can have an ______ clause that executes when the loop condition becomes False.
+
+**ID:** `while-loop-005`
+
+A while loop can have an ______ clause that executes when the loop condition becomes False.
+
+<details>
+<summary>Show answer</summary>
+
+else
+
+The else clause in a while loop runs when the condition becomes False, unless the loop was exited with break.
+</details>
+
+**Difficulty:** hard
+
+### 4. The expression `while True:` creates a loop that will run ______ unless interrupted.
+
+**ID:** `while-loop-006`
+
+The expression `while True:` creates a loop that will run ______ unless interrupted.
+
+<details>
+<summary>Show answer</summary>
+
+forever
+
+Since the condition is always True, the loop will run indefinitely until a break statement or external interruption occurs.
+</details>
+
+**Difficulty:** easy
+
+### 5. In a while loop, the condition is checked ______ each iteration.
+
+**ID:** `while-loop-007`
+
+In a while loop, the condition is checked ______ each iteration.
+
+<details>
+<summary>Show answer</summary>
+
+before
+
+The loop condition is evaluated at the start of each iteration; if False, the loop exits.
+</details>
+
+**Difficulty:** medium

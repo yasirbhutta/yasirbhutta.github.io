@@ -14,4 +14,144 @@ next: /python/docs/oop-inheritance/practice-and-progress/mcqs-oop-inheritance.ht
 ---
 
 
+## Fill Blanks
 
+### 1. In Python, inheritance allows a new class to reuse code from an existing ________ class.
+
+**ID:** `py-inh-002`
+
+In Python, inheritance allows a new class to reuse code from an existing ________ class.
+
+<details>
+<summary>Show answer</summary>
+
+parent
+</details>
+
+### 2. A class that inherits from another class is called a ________ class.
+
+**ID:** `py-inh-003`
+
+A class that inherits from another class is called a ________ class.
+
+<details>
+<summary>Show answer</summary>
+
+child
+</details>
+
+### 3. To define a child class that inherits from a parent class, you include the parent class name in ________.
+
+**ID:** `py-inh-004`
+
+To define a child class that inherits from a parent class, you include the parent class name in ________.
+
+<details>
+<summary>Show answer</summary>
+
+parentheses
+</details>
+
+### 4. The `super()` function is used to call methods from the ________ class.
+
+**ID:** `py-inh-005`
+
+The `super()` function is used to call methods from the ________ class.
+
+<details>
+<summary>Show answer</summary>
+
+parent
+</details>
+
+### 5. In method overriding, a child class provides its own version of a method that exists in the ________ class.
+
+**ID:** `py-inh-006`
+
+In method overriding, a child class provides its own version of a method that exists in the ________ class.
+
+<details>
+<summary>Show answer</summary>
+
+parent
+</details>
+
+### 6. When a child class does not override a method, it inherits the method from its ________ class.
+
+**ID:** `py-inh-007`
+
+When a child class does not override a method, it inherits the method from its ________ class.
+
+<details>
+<summary>Show answer</summary>
+
+parent
+</details>
+
+### 7. In multilevel inheritance, a class inherits from a child class, which in turn inherits from a ________ class.
+
+**ID:** `py-inh-008`
+
+In multilevel inheritance, a class inherits from a child class, which in turn inherits from a ________ class.
+
+<details>
+<summary>Show answer</summary>
+
+parent
+</details>
+
+## Example-Based Fill in the Blanks
+
+### Example 1: In the above code, the `Student` class ________ from the `Person` class.
+
+**ID:** `py-inh-ex-001`
+
+```python
+class Person:
+    def __init__(self, name):
+        self.name = name
+
+    def introduce(self):
+        print(f"Hi, I'm {self.name}")
+
+class Student(Person):
+    def study(self):
+        print(f"{self.name} is studying.")
+```
+
+<details>
+<summary>Show answer</summary>
+
+inherits
+</details>
+
+### Example 2: The `Car` class uses the `super()` function to call the constructor of the ________ class.
+
+**ID:** `py-inh-ex-002`
+
+```python
+class Vehicle:
+    def __init__(self, brand):
+        self.brand = brand
+
+    def drive(self):
+        print("The vehicle is moving.")
+
+class Car(Vehicle):
+    def __init__(self, brand, model):
+        super().__init__(brand)
+        self.model = model
+
+    def drive(self):
+        print(f"The {self.brand} {self.model} is driving.")
+```
+
+<details>
+<summary>Show answer</summary>
+
+Vehicle
+</details>
+
+## Related Resources
+
+- [Learn Inheritance in Python](https://yasirbhutta.github.io/python/docs/oop-inheritance.html)

@@ -10,10 +10,89 @@ next: /python/docs/lambda/practice-and-progress/mcqs-lambda.html
 mini_project: false
 ---
 
-{% assign topic = "lambda" %}
-{% assign topics = site.data.python.true-false.topics %}
-{% assign selected_topic = topics | where: "topic", topic | first %}
-{% assign questions = selected_topic.questions %}
-<!-- {% assign examples = selected_topic.examples %} -->
-{% assign resources = selected_topic.resources %}
-{% include pap/true-false-loop.html questions=questions resources=resources topic=topic %}
+
+## True False
+
+### 1. A lambda function in Python can have multiple expressions separated by commas.
+
+**ID:** `py-tf-001`
+
+A lambda function in Python can have multiple expressions separated by commas.
+
+<details>
+<summary>Show answer</summary>
+
+False
+
+A lambda function can only have one single expression. It cannot contain multiple independent expressions.
+</details>
+
+**Difficulty:** easy
+
+### 2. The `lambda` keyword is used to create anonymous functions in Python.
+
+**ID:** `py-tf-002`
+
+The `lambda` keyword is used to create anonymous functions in Python.
+
+<details>
+<summary>Show answer</summary>
+
+True
+
+Lambda functions are anonymous, meaning they are not necessarily bound to a name, and are created using the `lambda` keyword.
+</details>
+
+**Difficulty:** easy
+
+### 3. Lambda functions must always be assigned to a variable before being used.
+
+**ID:** `py-tf-003`
+
+Lambda functions must always be assigned to a variable before being used.
+
+<details>
+<summary>Show answer</summary>
+
+False
+
+Lambda functions can be used immediately without being assigned to a variable, for example by invoking them directly.
+</details>
+
+**Difficulty:** easy
+
+### 4. In Python, you can pass lambda functions as arguments to higher-order functions like `map()` and `filter()`.
+
+**ID:** `py-tf-004`
+
+In Python, you can pass lambda functions as arguments to higher-order functions like `map()` and `filter()`.
+
+<details>
+<summary>Show answer</summary>
+
+True
+
+Higher-order functions accept other functions as arguments, and lambda functions are often used for this purpose.
+</details>
+
+**Difficulty:** medium
+
+### 5. The result of a lambda function must always be a numeric value.
+
+**ID:** `py-tf-005`
+
+The result of a lambda function must always be a numeric value.
+
+<details>
+<summary>Show answer</summary>
+
+False
+
+A lambda function can return any type of result — numeric, string, list, or even an object, depending on its
+</details>
+
+**Difficulty:** medium
+
+## Related Resources
+
+- [Understanding Python Lambda Functions: A Comprehensive Guide](https://yasirbhutta.github.io/python/docs/lambda/)

@@ -10,14 +10,6 @@ next: /php/docs/basics/practice-and-progress/mcqs-basics.html
 mini_project: false
 ---
 
-{% assign topic = "basics" %}
-{% assign topics = site.data.php.true-false.topics %}
-{% assign selected_topic = topics | where: "topic", topic | first %}
-{% assign questions = selected_topic.questions %}
-<!-- {% assign examples = selected_topic.examples %} -->
-{% assign resources = selected_topic.resources %}
-{% include pap/true-false-loop.html questions=questions resources=resources topic=topic %}
-
 
 ### 🔍 **True / False Questions**
 
@@ -37,3 +29,85 @@ mini_project: false
    ✅ **True**
 
 ---
+
+## True False from Course Data
+
+### 1. A PHP script can be embedded within an HTML document.
+
+**ID:** `php-b-001`
+
+A PHP script can be embedded within an HTML document.
+
+<details>
+<summary>Show answer</summary>
+
+True
+
+PHP scripts can be embedded within an HTML file, allowing dynamic content to be generated and displayed on web pages.
+</details>
+
+**Difficulty:** easy
+
+### 2. In PHP, variables are case-insensitive.
+
+**ID:** `php-b-002`
+
+In PHP, variables are case-insensitive.
+
+<details>
+<summary>Show answer</summary>
+
+False
+
+In PHP, variable names are case-sensitive. For example, `$Variable` and `$variable` would be treated as two different variables.
+</details>
+
+**Difficulty:** easy
+
+### 3. The `phpinfo()` function is used to display the current status of a PHP script.
+
+**ID:** `php-b-003`
+
+The `phpinfo()` function is used to display the current status of a PHP script.
+
+<details>
+<summary>Show answer</summary>
+
+True
+
+The `phpinfo()` function outputs information about PHP's configuration, loaded modules, and environment settings, which is useful for debugging and configuration checks.
+</details>
+
+**Difficulty:** medium
+
+### 4. The `echo` statement in PHP is used to terminate a script.
+
+**ID:** `php-b-004`
+
+The `echo` statement in PHP is used to terminate a script.
+
+<details>
+<summary>Show answer</summary>
+
+False
+
+The `echo` statement in PHP is used to output data to the browser, not to terminate a script. To terminate a script, the `exit()` or `die()` functions are used.
+</details>
+
+**Difficulty:** medium
+
+### 5. A PHP script must always have a `.php` extension.
+
+**ID:** `php-b-005`
+
+A PHP script must always have a `.php` extension.
+
+<details>
+<summary>Show answer</summary>
+
+True
+
+PHP scripts must have a `.php` extension in order to be processed by the PHP engine. Files with this extension are interpreted as PHP scripts by the server.
+</details>
+
+**Difficulty:** hard

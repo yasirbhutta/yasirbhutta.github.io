@@ -11,12 +11,6 @@ prev: /python/docs/oop-polymorphism/practice-and-progress/true-false-oop-polymor
 next: /python/docs/oop-polymorphism/practice-and-progress/find-fix-mistakes-oop-polymorphism.html
 ---
 
-{% assign topic_name = "oop-polymorphism" %}
-{% assign topics = site.data.python.mcqs.topics %}
-{% assign selected_topic = topics | where: "topic", topic_name | first %}
-{% assign mcqs = selected_topic.questions %}
-{% assign resources = selected_topic.resources %}
-{% include pap/mcqs-loop.html mcqs=mcqs resources=resources %}
 
 ## More ...
 
@@ -326,3 +320,51 @@ travel(Car())
 
 [1]: https://www.geeksforgeeks.org/python/polymorphism-in-python/?utm_source=chatgpt.com "Polymorphism in Python - GeeksforGeeks"
 [2]: https://yasirbhutta.github.io/python/docs/oop-polymorphism/?utm_source=chatgpt.com "Python Polymorphism Explained – Types & Examples (OOP Guide) | Learn with Yasir"
+
+## Mcqs from Course Data
+
+### 1. What is polymorphism in Python?
+
+**ID:** `py011`
+
+What is polymorphism in Python?
+
+- **A.** Inheritance of attributes from a class
+- **B.** The ability of different classes to provide different implementations of the same method
+- **C.** The process of creating objects from a class
+- **D.** None of the above
+
+<details>
+<summary>Show answer</summary>
+
+The ability of different classes to provide different implementations of the same method
+
+Polymorphism allows methods to be defined in multiple classes with different implementations.
+</details>
+
+**Difficulty:** medium
+
+### 2. Which function is used to determine the type of an object in Python?
+
+**ID:** `py012`
+
+Which function is used to determine the type of an object in Python?
+
+- **A.** type()
+- **B.** isinstance()
+- **C.** object()
+- **D.** None of the above
+
+<details>
+<summary>Show answer</summary>
+
+type()
+
+The `type()` function is used to determine the type of an object in Python.
+</details>
+
+**Difficulty:** medium
+
+## Related Resources
+
+- [Learn Polymorphism in Python](https://yasirbhutta.github.io/python/docs/oop-polymorphism.html)

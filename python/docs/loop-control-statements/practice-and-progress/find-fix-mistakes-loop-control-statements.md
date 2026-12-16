@@ -16,3 +16,68 @@ breadcrumb:
 - title: loop-control-statements
 url: /python/docs/loop-control-statements/
 ---
+
+
+## Find Fix Mistakes
+
+### 1. Fix the loop that should exit when the user enters 'quit'.
+
+**ID:** `while-fix-006`
+
+Fix the loop that should exit when the user enters 'quit'.
+
+```python
+while True:
+    user_input = input("Enter something (or 'quit' to exit): ")
+    if user_input = 'quit':
+        break
+```
+
+**Issue to find:** Using assignment operator (=) instead of equality operator (==).
+
+**Hint:** Check the comparison operator in the if statement.
+
+<details>
+<summary>Show answer</summary>
+
+```python
+while True:
+    user_input = input("Enter something (or 'quit' to exit): ")
+    if user_input == 'quit':
+        break
+```
+</details>
+
+**Difficulty:** medium
+
+### 2. Fix the logic error in this loop that skips elements.
+
+**ID:** `for-fix-003`
+
+Fix the logic error in this loop that skips elements.
+
+```python
+numbers = [10, 20, 30, 40, 50]
+for i in range(len(numbers)):
+    if i % 2 == 0:
+        continue
+    print(numbers[i])
+```
+
+**Issue to find:** Condition is reversed - prints odd-indexed elements when it should print even-indexed.
+
+**Hint:** The code is printing elements at odd indices, not even ones.
+
+<details>
+<summary>Show answer</summary>
+
+```python
+numbers = [10, 20, 30, 40, 50]
+for i in range(len(numbers)):
+    if i % 2 != 0:
+        continue
+    print(numbers[i])
+```
+</details>
+
+**Difficulty:** medium

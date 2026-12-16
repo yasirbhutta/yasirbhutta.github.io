@@ -10,10 +10,117 @@ prev: /python/docs/oop-polymorphism.html
 next: /python/docs/oop-polymorphism/practice-and-progress/mcqs-oop-polymorphism.html
 ---
 
-{% assign topic = "oop-polymorphism" %}
-{% assign topics = site.data.python.true-false.topics %}
-{% assign selected_topic = topics | where: "topic", topic | first %}
-{% assign questions = selected_topic.questions %}
-<!-- {% assign examples = selected_topic.examples %} -->
-{% assign resources = selected_topic.resources %}
-{% include pap/true-false-loop.html questions=questions resources=resources topic=topic %}
+
+## True False
+
+### 1. In Python, polymorphism is only possible through inheritance.
+
+**ID:** `py-tf-001`
+
+In Python, polymorphism is only possible through inheritance.
+
+<details>
+<summary>Show answer</summary>
+
+False
+
+Polymorphism in Python can be achieved through both inheritance (method overriding) and duck typing (shared interfaces), not just inheritance.
+</details>
+
+**Difficulty:** easy
+
+### 2. Polymorphism allows objects of different classes to be treated as objects of a common superclass.
+
+**ID:** `py-tf-002`
+
+Polymorphism allows objects of different classes to be treated as objects of a common superclass.
+
+<details>
+<summary>Show answer</summary>
+
+True
+
+Polymorphism enables treating different class instances through a common interface, allowing for flexible and reusable code.
+</details>
+
+**Difficulty:** easy
+
+### 3. The built-in len() function in Python is an example of polymorphism.
+
+**ID:** `py-tf-003`
+
+The built-in len() function in Python is an example of polymorphism.
+
+<details>
+<summary>Show answer</summary>
+
+True
+
+The len() function works with different types (strings, lists, tuples, etc.) because they all implement the __len__() method, demonstrating polymorphism.
+</details>
+
+**Difficulty:** easy
+
+### 4. Method overloading is a common way to achieve polymorphism in Python.
+
+**ID:** `py-tf-004`
+
+Method overloading is a common way to achieve polymorphism in Python.
+
+<details>
+<summary>Show answer</summary>
+
+False
+
+Python doesn't support method overloading (multiple methods with same name but different parameters) in the traditional sense. Polymorphism is typically achieved through method overriding or duck typing.
+</details>
+
+**Difficulty:** medium
+
+### 5. Duck typing is a form of polymorphism where the suitability of an object is determined by the presence of certain methods and properties.
+
+**ID:** `py-tf-005`
+
+Duck typing is a form of polymorphism where the suitability of an object is determined by the presence of certain methods and properties.
+
+<details>
+<summary>Show answer</summary>
+
+True
+
+Duck typing ("if it walks like a duck and quacks like a duck...") is a Pythonic approach to polymorphism that focuses on an object's behavior rather than its type.
+</details>
+
+**Difficulty:** medium
+
+### 6. Python's abstract base classes (ABCs) prevent polymorphism from occurring.
+
+**ID:** `py-tf-006`
+
+Python's abstract base classes (ABCs) prevent polymorphism from occurring.
+
+<details>
+<summary>Show answer</summary>
+
+False
+
+ABCs actually facilitate polymorphism by enforcing a common interface that subclasses must implement, while still allowing different implementations.
+</details>
+
+**Difficulty:** hard
+
+### 7. The + operator in Python behaves differently with strings and numbers, demonstrating polymorphism.
+
+**ID:** `py-tf-007`
+
+The + operator in Python behaves differently with strings and numbers, demonstrating polymorphism.
+
+<details>
+<summary>Show answer</summary>
+
+True
+
+The + operator performs concatenation with strings and addition with numbers, showing operator overloading which is a form of polymorphism.
+</details>
+
+**Difficulty:** easy

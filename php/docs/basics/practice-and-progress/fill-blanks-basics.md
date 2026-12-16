@@ -11,14 +11,6 @@ next: /php/docs/basics/practice-and-progress/mcqs-basics.html
 mini_project: false
 ---
 
-{% assign topic = "basics" %}
-{% assign topics = site.data.php.fill-blanks.topics %}
-{% assign selected_topic = topics | where: "topic", topic | first %}
-{% assign questions = selected_topic.questions %}
-{% assign examples = selected_topic.examples %}
-{% assign resources = selected_topic.resources %}
-{% include pap/fill-blanks-loop.html questions=questions examples=examples resources=resources topic=topic %}
-
 
 ### ✍️ **Fill in the Blanks**
 
@@ -39,4 +31,85 @@ mini_project: false
 
 ---
 
+## Fill Blanks from Course Data
 
+### 1. In PHP, a ________ is a file that contains one or more scripts.
+
+**ID:** `php-co-001`
+
+In PHP, a ________ is a file that contains one or more scripts.
+
+<details>
+<summary>Show answer</summary>
+
+script
+
+A script is a PHP file that contains code to be executed on the server, often generating dynamic content for web pages.
+</details>
+
+**Difficulty:** easy
+
+### 2. The ________ statement in PHP is used to output data to the browser.
+
+**ID:** `php-co-002`
+
+The ________ statement in PHP is used to output data to the browser.
+
+<details>
+<summary>Show answer</summary>
+
+echo
+
+The echo statement is used to output one or more strings to the browser, displaying content on the web page.
+</details>
+
+**Difficulty:** easy
+
+### 3. In PHP, a ________ is used to store data like text, numbers, or arrays.
+
+**ID:** `php-co-003`
+
+In PHP, a ________ is used to store data like text, numbers, or arrays.
+
+<details>
+<summary>Show answer</summary>
+
+variable
+
+A variable in PHP is used to store data, and its value can change during the execution of the script.
+</details>
+
+**Difficulty:** easy
+
+### 4. The ________ function in PHP outputs information about PHP's configuration.
+
+**ID:** `php-co-004`
+
+The ________ function in PHP outputs information about PHP's configuration.
+
+<details>
+<summary>Show answer</summary>
+
+phpinfo
+
+The phpinfo() function outputs a large amount of information about the current state of PHP, including loaded extensions and configuration settings.
+</details>
+
+**Difficulty:** easy
+
+### 5. To start a new line within the same PHP statement, you can use ________.
+
+**ID:** `php-co-005`
+
+To start a new line within the same PHP statement, you can use ________.
+
+<details>
+<summary>Show answer</summary>
+
+newline character
+
+In PHP, you can use the newline character (
+) to start a new line within the same statement, improving readability.
+</details>
+
+**Difficulty:** medium

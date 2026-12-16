@@ -17,8 +17,63 @@ breadcrumb:
 url: /python/docs/variables/
 ---
 
-{% assign topic = "variables" %}
-{% assign topics = site.data.python.rq.topics %}
-{% assign selected_topic = topics | where: "topic", topic | first %}
-{% assign questions = selected_topic.questions %}
-{% include pap/rq-loop.html questions=questions topic=topic %}
+
+## Review Questions
+
+### 1. What is a variable in computer programming?
+
+**ID:** `var-review-001`
+
+What is a variable in computer programming?
+
+<details>
+<summary>Show answer</summary>
+
+A variable is a named storage location in a computer's memory that is used to hold data or values. It allows programmers to store and manipulate data within a program.
+</details>
+
+**Example**
+
+["integer: `age = 25`", "string: `name = 'Alice'`", "float: `price = 19.99`", "boolean: `is_active = True`"]
+
+**Related resources**
+
+- [Python Variables](https://yasirbhutta.github.io/python/docs/variables/variables-basics.html#1-what-are-variables)
+
+### 2. What is the purpose of using variables in programming?
+
+**ID:** `var-review-002`
+
+What is the purpose of using variables in programming?
+
+<details>
+<summary>Show answer</summary>
+
+Variables provide a way to store and manage data that can be used and manipulated throughout a program. They make programs more flexible and allow for dynamic data storage.
+</details>
+
+**Related resources**
+
+- [Why Use Variables](https://yasirbhutta.github.io/python/docs/variables/variables-basics.html)
+
+### 3. What is the difference between declaring and initializing a variable?
+
+**ID:** `var-review-003`
+
+What is the difference between declaring and initializing a variable?
+
+<details>
+<summary>Show answer</summary>
+
+Declaring a variable involves specifying its name, while initializing means giving it an initial value. In Python, declaration and initialization happen simultaneously. Python is dynamically typed, so explicit type declaration isn't required.
+</details>
+
+**Example**
+
+- **code:** # Declaration and initialization in Python:
+count = 10  # Integer
+message = "Hello"  # String
+
+**Related resources**
+
+- [Variable Declaration](https://yasirbhutta.github.io/python/docs/variables/variables-basics.html)

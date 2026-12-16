@@ -1,18 +1,56 @@
 ---
 layout: page
-title: "Python Loop Control Exercises – Practice with Code"
+title: Python Loop Control Exercises – Practice with Code
 description: Strengthen your Python skills with hands-on loop control exercises. Practice using break, continue, and else to improve logic and flow control.
 keywords: Python loop exercises, loop control practice, break continue else Python, Python programming exercises, Python coding practice, control flow Python, loop control statements, Python hands-on tasks
-author: "Muhammad Yasir Bhutta"
+author: Muhammad Yasir Bhutta
 toc: toc/python.html
-topic: "loop-control-statements"
-course: "python"
+topic: loop-control-statements
+course: python
 prev: "/python/docs/loop-control-statements/practice-and-progress/find-fix-mistakes-loop-control-statements.html"
 next: "/python/docs/loop-control-statements/practice-and-progress/mini-projects-loop-control-statements.html"
 show_practice_progress: true
-show_mini_project: null
+show_mini_project:
 show_toc: true
-breadcrumb: 
+breadcrumb:
 - title: For Loop
-url: /python/docs/loop-control-statements/
+url: "/python/docs/loop-control-statements/"
 ---
+
+## Coding Exercises
+
+Complete these exercises to practise the loop control statements topic. Follow each task's requirements and match the expected output.
+
+### 1. Infinite Loop with Break
+
+**Exercise ID:** `py-ce-while-008`
+
+Create a loop that runs infinitely until the user types "stop".
+
+**Requirements**
+
+- Use while True
+- Break on 'stop' input
+- Case insensitive check
+
+**Input**
+
+```text
+hello
+world
+STOP
+```
+
+**Expected output**
+
+```text
+(program exits)
+```
+
+**Hint**
+
+Use lower() or upper() for case insensitivity
+
+**Difficulty:** medium
+
+**Further reading:** [📺 Watch the solution now!](https://www.youtube.com/watch?v=33n-lb1Ujp4)

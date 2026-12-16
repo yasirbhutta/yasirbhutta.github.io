@@ -16,3 +16,38 @@ breadcrumb:
 - title: loop-control-statements
 url: /python/docs/loop-control-statements/
 ---
+
+
+## True False
+
+### 1. The `break` statement in a `while` loop skips the current iteration and continues to the next one.
+
+**ID:** `while-tf-003`
+
+The `break` statement in a `while` loop skips the current iteration and continues to the next one.
+
+<details>
+<summary>Show answer</summary>
+
+False
+
+`break` exits the entire loop, whereas `continue` skips to the next iteration.
+</details>
+
+**Difficulty:** medium
+
+### 2. The continue statement skips the current iteration and moves to the next item in the sequence.
+
+**ID:** `for-tf-005`
+
+The continue statement skips the current iteration and moves to the next item in the sequence.
+
+<details>
+<summary>Show answer</summary>
+
+True
+
+The continue statement immediately jumps to the next iteration of the loop, skipping any remaining code in the current iteration.
+</details>
+
+**Difficulty:** medium

@@ -12,12 +12,6 @@ next: /php/docs/basics/practice-and-progress/find-fix-mistakes-basics.html
 mini_project: false
 ---
 
-{% assign topic_name = "basics" %}
-{% assign topics = site.data.php.mcqs.topics %}
-{% assign selected_topic = topics | where: "topic", topic_name | first %}
-{% assign mcqs = selected_topic.questions %}
-{% assign resources = selected_topic.resources %}
-{% include pap/mcqs-loop.html mcqs=mcqs resources=resources %}
 
 Which component in XAMPP is used to serve web pages?
 A. MySQL
@@ -117,3 +111,83 @@ D. CSS (client) and MySQL (client)
 * E → 2 (Client-side) *(styling, not scripting)*
 
 ---
+
+## Mcqs from Course Data
+
+### 1. What is the output of the following PHP code?
+
+**ID:** `php-b-001`
+
+What is the output of the following PHP code?
+
+```php
+<?php
+    echo "Hello ";
+    echo "World!";
+?>
+```
+
+- **A.** Hello World!
+- **B.** Hello World
+- **C.** World Hello
+- **D.** Error
+
+<details>
+<summary>Show answer</summary>
+
+Hello World!
+
+The `echo` statement is used to output the text. In this case, "Hello" and "World!" are printed sequentially without any issues.
+</details>
+
+**Difficulty:** easy
+
+### 2. What is the output of the following PHP code?
+
+**ID:** `php-b-002`
+
+What is the output of the following PHP code?
+
+```php
+<?php
+    $x = 5;
+    $y = 10;
+    echo $x + $y;
+?>
+```
+
+- **A.** 15
+- **B.** 510
+- **C.** 5 + 10
+- **D.** Error
+
+<details>
+<summary>Show answer</summary>
+
+15
+
+The `+` operator is used to add two numbers. In this case, the sum of `$x` and `$y` (5 + 10) results in 15.
+</details>
+
+**Difficulty:** medium
+
+### 3. What is the output of the following PHP code?
+
+**ID:** `php-b-003`
+
+What is the output of the following PHP code?
+
+```php
+<?php
+    $a = 10;
+    $b = 5;
+    $a = $a / $b;
+    echo $a;
+?>
+```
+
+- **A.** 2
+- **B.** 5
+- **C.** 10
+
+**Difficulty:** medium

@@ -16,3 +16,12 @@ breadcrumb:
 - title: Functions
 url: /ms-excel/docs/functions.html
 ---
+
+
+## Review Questions
+
+### 1. Write an HTML page to create a form with input fields for Name and Email, along with a Submit button. Also,  write the PHP code to read and display the submitted Name and Email values when the user clicks the Submit button.
+
+**ID:** `php-rq-001`
+
+Write an HTML page to create a form with input fields for Name and Email, along with a Submit button. Also,  write the PHP code to read and display the submitted Name and Email values when the user clicks the Submit button.

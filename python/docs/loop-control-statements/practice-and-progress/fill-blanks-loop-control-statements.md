@@ -16,3 +16,70 @@ breadcrumb:
 - title: loop-control-statements
 url: /python/docs/loop-control-statements/
 ---
+
+
+## Fill Blanks
+
+### 1. The ______ statement can be used to immediately exit a while loop before the condition becomes False.
+
+**ID:** `while-loop-003`
+
+The ______ statement can be used to immediately exit a while loop before the condition becomes False.
+
+<details>
+<summary>Show answer</summary>
+
+break
+
+The break statement provides a way to exit the loop even when the condition is still True.
+</details>
+
+**Difficulty:** medium
+
+### 2. The ______ statement skips the rest of the current iteration and moves to the next evaluation of the condition.
+
+**ID:** `while-loop-004`
+
+The ______ statement skips the rest of the current iteration and moves to the next evaluation of the condition.
+
+<details>
+<summary>Show answer</summary>
+
+continue
+
+Continue jumps to the next iteration without executing the remaining code in the current iteration.
+</details>
+
+**Difficulty:** medium
+
+### 3. To exit a `for` loop prematurely, you can use the ______ statement.
+
+**ID:** `for-loop-006`
+
+To exit a `for` loop prematurely, you can use the ______ statement.
+
+<details>
+<summary>Show answer</summary>
+
+break
+
+The break statement immediately terminates the loop and continues with the code after the loop.
+</details>
+
+**Difficulty:** easy
+
+### 4. To skip the current iteration and move to the next one in a `for` loop, you use the ______ statement.
+
+**ID:** `for-loop-007`
+
+To skip the current iteration and move to the next one in a `for` loop, you use the ______ statement.
+
+<details>
+<summary>Show answer</summary>
+
+continue
+
+The continue statement skips the rest of the current iteration and moves to the next item in the sequence.
+</details>
+
+**Difficulty:** medium
