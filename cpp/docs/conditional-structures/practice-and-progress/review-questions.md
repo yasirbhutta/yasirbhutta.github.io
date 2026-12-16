@@ -1,8 +1,8 @@
 ---
 layout: page
 title: "C++ Review Questions - Conditional Structures"
-description: "Review C++ operators and conditional statements with questions on arithmetic, assignment, relational, and logical operators, if-else logic, and nested conditions."
-keywords: C++ review questions, C++ operators questions, C++ conditional statements questions, C++ if else questions, arithmetic operators in C++, assignment operators in C++, relational operators in C++, logical operators in C++, nested if statements, C++ programming fundamentals
+description: "Review C++ conditional statements with questions about if, if-else, else-if ladders, nested conditions, and decision logic."
+keywords: C++ conditional statements questions, C++ if else review, nested if questions, else-if ladder, C++ decision making practice
 ---
 
 

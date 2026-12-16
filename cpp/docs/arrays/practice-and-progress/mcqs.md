@@ -1,8 +1,8 @@
 ---
 layout: page
-title: "Multiple Choice Questions (MCQs) C++"
-description: "Practice C++ functions with coding exercises on parameters, arguments, return values, and void functions. Solve beginner and intermediate problems involving names, calculations, minimum values, areas, and number checks."
-keywords: C++ function exercises, C++ coding exercises, C++ function parameters, C++ arguments, C++ return values, void functions, C++ beginner exercises, C++ programming practice, C++ function problems
+title: "C++ Two-Dimensional Arrays: Multiple-Choice Quiz"
+description: "Check your understanding of C++ two-dimensional arrays, indexing, rows and columns, and nested loops with this multiple-choice quiz."
+keywords: C++ two-dimensional arrays quiz, C++ 2D array questions, C++ array indexing, nested loops quiz, C++ arrays MCQ
 ---
 
 # **12. Quick Knowledge Check**

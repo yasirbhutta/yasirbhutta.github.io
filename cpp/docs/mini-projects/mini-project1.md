@@ -1,3 +1,10 @@
+---
+layout: page
+title: "C++ Student Management System Mini-Project"
+description: "Plan and build a beginner C++ student management program using functions, arrays, loops, and basic record searching."
+keywords: C++ student management system, C++ mini project, arrays and functions C++, beginner programming project, student records program
+---
+
 # **Lecture 6: Function-Based Problem Solving – Student Management System**
 
 **Course:** CS-303 Programming Fundamentals\

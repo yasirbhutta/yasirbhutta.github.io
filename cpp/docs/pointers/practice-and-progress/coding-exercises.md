@@ -1,3 +1,10 @@
+---
+layout: page
+title: "C++ Pointer Coding Exercises"
+description: "Practice C++ pointers with beginner, intermediate, and advanced exercises on dereferencing, functions, arrays, pointer arithmetic, and dynamic allocation."
+keywords: C++ pointer exercises, C++ pointer programming practice, pointer arithmetic exercises, dynamic memory exercises, beginner C++ projects
+---
+
 # **Chapter 15: Practice Exercises**
 
 These exercises are designed to assess understanding rather than memorization.

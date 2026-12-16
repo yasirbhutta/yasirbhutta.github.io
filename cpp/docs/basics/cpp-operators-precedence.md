@@ -7,7 +7,7 @@ keywords: C++ operator precedence, operators in C++, arithmetic operator precede
 
 ## 1. What is Operator Precedence?
 
-**Operator precedence** tells C++ **which operator should be performed first** when an expression contains more than one operator.
+**Operator precedence** determines how operators are grouped when an expression contains more than one operator. Associativity resolves grouping when operators have the same precedence. These rules do not, in general, specify the order in which operands are evaluated.
 
 ### Example
 
@@ -33,7 +33,7 @@ So:
 
 Remember:
 
-> **Higher precedence → performed first**
+> **Higher-precedence operators bind more tightly when C++ groups an expression.** Parentheses can make the intended grouping explicit.
 
 For example:
 
@@ -53,26 +53,26 @@ For example:
 
 ## 3. Common Operator Precedence in C++
 
-For beginners, remember this order:
+This is a short list of common operator groups, from higher to lower precedence. It is not a complete precedence table.
 
-| Priority | Operators               | Meaning                           |   |            |
-| -------- | ----------------------- | --------------------------------- | - | ---------- |
-| 1        | `()`                    | Parentheses                       |   |            |
-| 2        | `++` `--`               | Increment / Decrement             |   |            |
-| 3        | `*` `/` `%`             | Multiplication, Division, Modulus |   |            |
-| 4        | `+` `-`                 | Addition, Subtraction             |   |            |
-| 5        | `<` `<=` `>` `>=`       | Relational                        |   |            |
-| 6        | `==` `!=`               | Equality                          |   |            |
-| 7        | `&&`                    | Logical AND                       |   |            |
-| 8        | `                       |                                   | ` | Logical OR |
-| 9        | `=` `+=` `-=` `*=` `/=` | Assignment                        |   |            |
+| Precedence group | Operators | Meaning |
+| ---------------- | --------- | ------- |
+| Postfix | `x++`, `x--`, `f()`, `a[i]` | Postfix increment/decrement, call, and subscript |
+| Unary | `++x`, `--x`, `!x`, `-x`, `*p`, `&x` | Prefix increment/decrement and other unary operations |
+| Multiplicative | `*`, `/`, `%` | Multiplication, division, and remainder |
+| Additive | `+`, `-` | Addition and subtraction |
+| Relational | `<`, `<=`, `>`, `>=` | Relational comparisons |
+| Equality | `==`, `!=` | Equality comparisons |
+| Logical AND | `&&` | Logical AND |
+| Logical OR | `||` | Logical OR |
+| Assignment | `=`, `+=`, `-=`, `*=`, `/=` | Assignment |
 
 ### Easy way to remember
 
 ```text
-()
+postfix: x++ x-- f() a[i]
 ↓
-++ --
+unary: ++x --x !x -x *p &x
 ↓
 * / %
 ↓
@@ -91,7 +91,7 @@ For beginners, remember this order:
 
 ---
 
-## 4. Parentheses Have the Highest Priority
+## 4. Use Parentheses to Make Grouping Clear
 
 Use parentheses `()` when you want something to be calculated first.
 
@@ -147,7 +147,7 @@ These operators have the same precedence.
 int x = 20 / 5 * 2;
 ```
 
-When operators have the **same precedence**, C++ generally evaluates them **from left to right**.
+These operators are left-associative, so the expression is grouped from left to right. This describes grouping, not a general rule for operand evaluation order.
 
 ```text
 20 / 5 = 4
@@ -180,7 +180,7 @@ Then:
 
 ## 6. `+` and `-`
 
-`+` and `-` have the same precedence and are evaluated from **left to right**.
+`+` and `-` have the same precedence and are left-associative, so they are grouped from **left to right**.
 
 ```cpp
 int x = 10 - 3 + 2;
@@ -258,9 +258,9 @@ result = 21
 
 ---
 
-# 9. Important Rule: Left-to-Right
+# 9. Associativity and Grouping
 
-When two operators have the **same precedence**, they are generally evaluated from **left to right**.
+When operators with the same precedence are left-associative, they are grouped from left to right. This determines the expression's grouping; it does not generally guarantee the order in which operands are evaluated.
 
 Example:
 
@@ -287,7 +287,7 @@ Not:
 
 ---
 
-# 10. Best Practic
+# 10. Best Practice
 
 When an expression becomes difficult to understand, **use parentheses**.
 
@@ -309,13 +309,13 @@ Parentheses make the order clear and reduce mistakes.
 
 ## Quick Revision
 
-### Remember this order:
+### Remember these common groups:
 
-**Parentheses → Increment/Decrement → Multiply/Divide/Modulus → Add/Subtract → Relational → Equality → AND → OR → Assignment**
+**Postfix → Unary → Multiply/Divide/Remainder → Add/Subtract → Relational → Equality → AND → OR → Assignment**
 
 ```text
-()
-++ --
+postfix: x++ x-- f() a[i]
+unary: ++x --x !x -x *p &x
 * / %
 + -
 < <= > >=
@@ -365,11 +365,11 @@ int main() {
 
 ### **Explanation:**
 
-1. **Operator Precedence** determines the **order in which operators are evaluated** in an expression.
-2. **Higher precedence operators** are evaluated **first**.
+1. **Operator precedence** determines how operators are grouped in an expression.
+2. Higher-precedence operators bind more tightly than lower-precedence operators.
 
    * Example: `*` and `/` have higher precedence than `+` and `-`.
-3. **Parentheses `()`** can be used to **override the default precedence**.
+3. Parentheses can be used to make the desired grouping explicit.
 4. **Example:**
 
    * `a + b * c` → multiplication happens first: `5 * 2 = 10`, then `a + 10 = 20`

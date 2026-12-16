@@ -1,8 +1,8 @@
 ---
 layout: page
 title: "Multiple Choice Questions (MCQs) C++"
-description: "Practice C++ functions with coding exercises on parameters, arguments, return values, and void functions. Solve beginner and intermediate problems involving names, calculations, minimum values, areas, and number checks."
-keywords: C++ function exercises, C++ coding exercises, C++ function parameters, C++ arguments, C++ return values, void functions, C++ beginner exercises, C++ programming practice, C++ function problems
+description: "Test your understanding of C++ functions, including parameters, arguments, return values, and void functions, with multiple-choice questions."
+keywords: C++ functions quiz, C++ function MCQs, C++ parameters and arguments, C++ return values, void functions, C++ programming questions
 ---
 
 ## **Multiple Choice Questions (MCQs)**

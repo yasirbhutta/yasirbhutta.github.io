@@ -1,8 +1,8 @@
 ---
 layout: page
 title: "C++ for Loop Code Explanations"
-description: "Explore solved C++ while loop exercises, including a multiplication table, algorithm analysis, dry run, complete code, code explanation, and sample output."
-keywords: C++ while loop solutions, C++ while loop examples, while loop exercises, C++ multiplication table, LOOP-COD-006, C++ loop programming, counter loop C++
+description: "Understand a C++ nested for loop program that prints a rectangle, with a dry run, complete code, line-by-line explanation, and sample output."
+keywords: C++ for loop explanation, nested for loops, C++ rectangle pattern, C++ loop code, C++ examples
 ---
 
 # Contents

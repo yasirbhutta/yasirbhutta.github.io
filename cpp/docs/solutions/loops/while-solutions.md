@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "C++ while Loop Solutions and Examples"
-description: "Explore solved C++ while loop exercises, including a multiplication table, algorithm analysis, dry run, complete code, code explanation, and sample output."
+description: "Study a solved C++ while loop exercise for printing a multiplication table, with an algorithm, dry run, complete code, explanation, and sample output."
 keywords: C++ while loop solutions, C++ while loop examples, while loop exercises, C++ multiplication table, LOOP-COD-006, C++ loop programming, counter loop C++
 ---
 

@@ -1,3 +1,10 @@
+---
+layout: page
+title: "C++ Pointer Review Questions"
+description: "Review C++ pointers with questions about addresses, dereferencing, null pointers, pointer arithmetic, arrays, and dynamic memory."
+keywords: C++ pointer questions, C++ pointers review, dereferencing, null pointer questions, pointer arithmetic, dynamic memory C++
+---
+
 ## **Conceptual Questions**
 
 1. What is a pointer in C++?

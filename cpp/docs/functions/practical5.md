@@ -1,3 +1,10 @@
+---
+layout: page
+title: "Practical C++ Function Examples: Modular Programs and Problem Solving"
+description: "Apply C++ functions in modular programs, including student results, calculators, function overloading, and recursion."
+keywords: practical C++ functions, modular programming C++, C++ function examples, function overloading, recursion example, C++ student result program
+---
+
 # **Lecture 5: Practical Applications of C++ Functions**
 
 **Course:** CS-303 Programming Fundamentals\

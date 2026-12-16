@@ -1,4 +1,11 @@
-For your CS-303 Programming Fundamentals course, I recommend adopting a Progressive Solution-Based Teaching Strategy.
+---
+layout: page
+title: "C++ Worked-Solution Teaching Template"
+description: "Use a repeatable structure for C++ worked solutions, from problem analysis and algorithms to dry runs, code, testing, and practice."
+keywords: C++ solution template, teaching C++ problem solving, C++ worked examples, programming dry run, C++ lesson planning
+---
+
+For the CS-303 Programming Fundamentals course, use a progressive solution-based teaching strategy.
 
 The objective should not be to give students the complete code immediately. Instead, guide them from understanding the problem to developing the solution independently.
 
@@ -54,8 +61,6 @@ Ask students:
 - How many stars are printed in the first row?
 - How many stars are printed in the second row?
 - What changes from one row to the next?
-
-[Python Nested Loops - Scaler Topics](https://images.openai.com/static-rsc-4/oIYipu33RdIWT-opF3q6xzKpyO-a0B9qF9mkhwm89308uLlgM1PU8dMQKMNOBDYyvg3wdqx2UObvB7lX0KEB9k9T6jx-1ekd2zuQbHRAeGKTU4dFxFDAuIE1oPLcy0UVue7fBOKX8n1CJcn-0NcQj5NEN8qIesdEQJcTQQrwh3g?purpose=inline)
 
 ### Step 2: Analyze the logic
 

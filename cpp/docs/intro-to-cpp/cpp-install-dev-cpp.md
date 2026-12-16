@@ -1,20 +1,20 @@
 ---
 layout: page
-title: How to Install Dev C++ and Configure the Compiler on Windows 11
-description: Learn c++ programming from scratch with our free, beginner-friendly tutorials. Access open-source content, download PDF lessons, and start coding today!.
-keywords: "c++ tutorial for beginners, learn c++ programming, free c++ lessons, c++ pdf tutorials, open-source c++ guide, c++ coding for beginners, c++ exercises and projects, c++ programming basics, downloadable c++ resources, c++ step-by-step guide"
+title: How to Install Embarcadero Dev-C++ on Windows 11
+description: Install Embarcadero Dev-C++ on Windows, configure its GCC-based compiler, and build a Hello World program.
+keywords: install Dev-C++, Embarcadero Dev-C++, C++ IDE Windows, configure GCC Windows, compile C++ program, beginner C++ setup
 ---
 
-I can guide you step by step on **installing Dev C++ on Windows 11** and configuring the compiler so you can run C++ programs smoothly. Let's go through it carefully.
+This guide explains how to install **Embarcadero Dev-C++ on Windows 11**, check its compiler configuration, and build a small C++ program. Installer options and bundled compiler versions can vary by release.
 
 ---
 
 ## **Step 1: Download Dev C++**
 
-1. Go to the official Dev C++ website: [https://sourceforge.net/projects/orwelldevcpp/](https://sourceforge.net/projects/orwelldevcpp/)
-2. Click **Download**. You’ll get an `.exe` installer (usually named something like `Dev-Cpp-2022.exe`).
+1. Open the [Embarcadero Dev-C++ releases](https://github.com/Embarcadero/Dev-Cpp/releases) page.
+2. Choose a Windows installer from a release and download it.
 
-> ⚠️ Make sure to download the **latest version**, which comes with the GCC compiler built-in. This avoids separate compiler configuration.
+> Use the publisher's release page to check the available version and installer details. Do not assume every package includes the same compiler components.
 
 ---
 
@@ -24,7 +24,7 @@ I can guide you step by step on **installing Dev C++ on Windows 11** and configu
 2. Follow the installation wizard:
 
    * Click **Next** on welcome screen.
-   * Choose installation location (default is fine, e.g., `C:\Program Files\Dev-Cpp`).
+   * Choose an installation location.
    * Click **Next** and **Install**.
 3. Wait for the installation to complete and click **Finish**.
 
@@ -39,12 +39,12 @@ I can guide you step by step on **installing Dev C++ on Windows 11** and configu
 
 ## **Step 4: Configure the Compiler (if needed)**
 
-Newer Dev C++ versions usually include MinGW GCC compiler. But if your installation doesn’t detect the compiler:
+If the IDE does not detect its GCC-based compiler after installation:
 
 1. Go to **Tools → Compiler Options → Compiler Settings → Executables**.
 2. Check the **Compiler's installation directory** path:
 
-   * Default: `C:\Program Files\Dev-Cpp\MinGW64` (or similar).
+   * Check the compiler directory selected during installation; its location depends on the release and installer options.
 3. Make sure the following executables exist in `bin` folder inside the compiler directory:
 
    * `gcc.exe`

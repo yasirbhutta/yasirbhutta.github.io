@@ -1,8 +1,8 @@
 ---
 layout: page
-title: "C++ Array Length — How to Finding the Length of an Array"
-description: "Learn how to determine an array's length in C++ using sizeof, std::size, and template helpers. Clear examples, common pitfalls, and best practices for safe array sizing."
-keywords: C++ array length, array size C++, sizeof array, std::size, compute array length, C++ arrays tutorial, array length example, array size pitfalls
+title: "How to Find the Length of a C++ Array"
+description: "Learn how to find the number of elements in a built-in C++ array using sizeof and std::size. See examples and understand why these techniques do not work on array parameters."
+keywords: C++ array length, C++ array size, sizeof array C++, std::size C++, built-in arrays, C++ array examples
 ---
 
 ## What is the length of an array?
@@ -21,7 +21,9 @@ int marks[5] = {60, 70, 80, 90, 100};
 
 ---
 
-## Method 1: Finding array length using `sizeof` (Most Common in C++)
+## Method 1: Find a Built-In Array's Length with `sizeof`
+
+This formula works when `array` is a built-in array in the current scope, where its full array type is available. It does not work after an array is passed to a function as a parameter.
 
 ### Formula
 
@@ -87,7 +89,24 @@ Number of vowels: 5
 
 ---
 
-## Method 2: Length of a String (Character Array)
+## Method 2: Use `std::size` (C++17 and Later)
+
+The `std::size` function returns the number of elements in a built-in array. Include `<iterator>` and compile as C++17 or later.
+
+```cpp
+#include <iostream>
+#include <iterator>
+
+int main() {
+    int numbers[] = {10, 20, 30, 40, 50};
+    std::cout << "Length of array: " << std::size(numbers);
+    return 0;
+}
+```
+
+This also requires the built-in array type to be available. If an array is passed to a function, pass its length separately or use a container such as `std::array` or `std::vector`.
+
+## Method 3: Find the Length of a Null-Terminated Character String
 
 ### Using `strlen()` (for strings only)
 
@@ -115,7 +134,7 @@ Length of name: 5
 
 ---
 
-## Method 3: Using Loop (Manual Counting – Learning Purpose)
+## Method 4: Count Elements with a Loop
 
 ```cpp
 #include <iostream>
@@ -157,15 +176,15 @@ void show(int arr[]) {
 
 ## Summary Table
 
-| Method                           | Used For      | Beginner Friendly |
-| -------------------------------- | ------------- | ----------------- |
-| `sizeof(array)/sizeof(array[0])` | Any array     | ✅ Best            |
-| `strlen()`                       | Strings only  | ✅                 |
-| Loop counting                    | Practice only | ⚠️                |
+| Method                            | Used for                                      |
+| --------------------------------- | --------------------------------------------- |
+| `sizeof(array)/sizeof(array[0])`  | Built-in arrays in the scope where declared   |
+| `std::size(array)`                | Built-in arrays in C++17 and later            |
+| `strlen()`                        | Null-terminated character strings             |
+| Loop counting                     | Cases where the element count is already known |
 
 ---
 
 ## 📘 **Related Topics**
 
 - [C++ One-Dimensional Arrays — Syntax & Examples](cpp-arrays.md)
-- 

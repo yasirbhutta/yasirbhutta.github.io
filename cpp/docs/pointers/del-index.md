@@ -1,3 +1,10 @@
+---
+layout: page
+title: "C++ Pointers: Addresses, Declaration, and Dereferencing"
+description: "Learn pointer basics in C++, including memory addresses, pointer variables, the address-of operator, and dereferencing."
+keywords: C++ pointers, pointer basics C++, memory addresses, address-of operator C++, dereferencing pointers, C++ pointer examples
+---
+
 # **Lecture 7: Introduction to Pointers in C++**
 
 **Course:** CS-303 Programming Fundamentals\

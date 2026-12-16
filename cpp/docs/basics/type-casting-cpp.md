@@ -1,8 +1,8 @@
 ---
 layout: page
-title: " C++ Type Casting — Implicit and Explicit Type Conversion"
-description: "Learn type casting in C++ with simple explanations and examples. Understand implicit and explicit casting, conversion between int and float, and how C++ handles data type conversion in programs."
-keywords: type casting in C++, C++ type conversion, implicit casting in C++, explicit casting in C++, int to float conversion, float to int conversion, C++ data types, casting operators in C++, C++ tutorial, C++ programming examples, beginner C++, conversion in C++, type conversion examples, C++ casting explained
+title: "C++ Type Conversion: Implicit and Explicit Casting"
+description: "Learn how C++ converts values implicitly and explicitly, with examples of numeric and character conversions and their limitations."
+keywords: C++ type conversion, C++ type casting, implicit conversion in C++, explicit conversion in C++, static_cast, numeric conversion, char conversion, C++ data types, beginner C++ tutorial
 ---
 
 ## 1. What is Type Conversion?
@@ -50,9 +50,9 @@ C++ automatically converts `int` to `double`.
 
 | From    | To       | Example       |
 | ------- | -------- | ------------- |
-| `char`  | `int`    | `'A' → 65`    |
-| `char`  | `float`  | `'A' → 65.0`  |
-| `char`  | `double` | `'A' → 65.0`  |
+| `char`  | `int`    | `'A' → 65` on ASCII-compatible systems |
+| `char`  | `float`  | Character's numeric code converted to `float` |
+| `char`  | `double` | Character's numeric code converted to `double` |
 | `bool`  | `int`    | `true → 1`    |
 | `bool`  | `float`  | `true → 1.0`  |
 | `bool`  | `double` | `true → 1.0`  |
@@ -76,7 +76,7 @@ C++ automatically performs the conversion.
 
 # 3. `char` to `int`
 
-When a `char` is converted to an `int`, its **ASCII value** is obtained.
+When a `char` is converted to an `int`, the result is its numeric value in the implementation's execution character set. On ASCII-compatible systems, the code for `'A'` is 65; C++ does not require every implementation to use ASCII.
 
 ```cpp
 char ch = 'A';
@@ -91,7 +91,7 @@ Output:
 65
 ```
 
-Because:
+On ASCII-compatible systems:
 
 ```text
 'A' = 65
@@ -118,15 +118,15 @@ Output:
 A
 ```
 
-Here, `65` is the ASCII value of `A`.
+On ASCII-compatible systems, `65` represents `A`. The numeric value associated with a character depends on the execution character set.
 
 ### Important Point
 
 `int → char` **can be an implicit conversion**.
 
-However, the integer should represent a meaningful character code.
+The converted value is meaningful only if it corresponds to a character in the implementation's execution character set. Avoid conversions that lose information or produce a value that cannot be represented.
 
-For ASCII:
+For ASCII-compatible systems:
 
 ```text
 65–90   → A–Z
@@ -157,10 +157,12 @@ But an arbitrary value such as `500` should not be expected to produce a meaning
 
 ### Basic Syntax
 
-One common beginner-friendly syntax is:
+Use a named C++ cast such as `static_cast` for explicit conversions. C-style casts such as `(int)value` also exist, but can perform several kinds of conversions and are harder to review.
+
+The syntax for `static_cast` is:
 
 ```cpp
-(data_type)value
+static_cast<data_type>(value)
 ```
 
 ### Example
@@ -168,7 +170,7 @@ One common beginner-friendly syntax is:
 ```cpp
 double num = 10.75;
 
-int result = (int)num;
+int result = static_cast<int>(num);
 
 cout << result;
 ```
@@ -191,7 +193,7 @@ For example:
 
 ```cpp
 double num = 25.75;
-int result = (int)num;
+int result = static_cast<int>(num);
 ```
 
 The result is:
@@ -213,12 +215,8 @@ This is called **loss of information**.
 | `double` | `int`   | `10.75 → 10`    |
 | `float`  | `int`   | `10.75 → 10`    |
 | `double` | `float` | `10.75 → 10.75` |
-| `float`  | `char`  | `65.5 → 'A'`*   |
-| `double` | `char`  | `65.5 → 'A'`*   |
-| `int`    | `char`  | `65 → 'A'`      |
+| `int`    | `char`  | `65 → 'A'` on ASCII-compatible systems |
 | `int`    | `bool`  | `5 → true`      |
-
-* The numeric value is first converted to an appropriate integer value before the character conversion.
 
 ---
 
@@ -229,7 +227,7 @@ Although `int → char` can happen implicitly, we can also perform it explicitly
 ```cpp
 int num = 65;
 
-char ch = (char)num;
+char ch = static_cast<char>(num);
 
 cout << ch;
 ```
@@ -240,7 +238,7 @@ Output:
 A
 ```
 
-Here, `(char)` tells C++:
+Here, `static_cast<char>` tells C++:
 
 > Convert this integer value to `char`.
 
@@ -251,7 +249,7 @@ Here, `(char)` tells C++:
 ```cpp
 double num = 15.89;
 
-int result = (int)num;
+int result = static_cast<int>(num);
 
 cout << result;
 ```
@@ -262,7 +260,7 @@ Output:
 15
 ```
 
-The fractional part `.89` is discarded.
+The fractional part is discarded, which truncates toward zero. For example, converting `-3.9` to `int` produces `-3`, not `-4`.
 
 ---
 
@@ -271,7 +269,7 @@ The fractional part `.89` is discarded.
 ```cpp
 float num = 12.75f;
 
-int result = (int)num;
+int result = static_cast<int>(num);
 
 cout << result;
 ```
@@ -289,7 +287,7 @@ Output:
 ```cpp
 double num = 25.75;
 
-float result = (float)num;
+float result = static_cast<float>(num);
 
 cout << result;
 ```
@@ -356,7 +354,7 @@ non-zero → true
 | ---------------------------------------- | ----------------- | ----------------- |
 | Who performs conversion?                 | C++ automatically | Programmer        |
 | Casting instruction required?            | No                | Yes               |
-| Example                                  | `double d = num;` | `int n = (int)d;` |
+| Example                                  | `double d = num;` | `int n = static_cast<int>(d);` |
 | Programmer controls conversion?          | No                | Yes               |
 | Useful for avoiding unwanted conversion? | Limited           | Yes               |
 
@@ -383,7 +381,7 @@ int → double
 
 ```cpp
 double num = 10.75;
-int result = (int)num;
+int result = static_cast<int>(num);
 ```
 
 The programmer manually converts:
@@ -421,7 +419,7 @@ This is an implicit conversion.
 
 ```cpp
 int num = 65;
-char ch = num;
+char ch = static_cast<char>(num);
 ```
 
 Result:
@@ -457,13 +455,13 @@ Therefore, C++ performs **integer division**:
 We can explicitly convert `5` from `int` to `float`:
 
 ```cpp
-cout << (float)5 / 2;
+cout << static_cast<float>(5) / 2;
 ```
 
 Here:
 
 ```cpp
-(float)5
+static_cast<float>(5)
 ```
 
 means:
@@ -492,21 +490,21 @@ Since one value is a `float`, C++ performs **floating-point division**.
 
 ```cpp
 cout << 5 / 2;
-cout << (float)5 / 2;
+cout << static_cast<float>(5) / 2;
 ```
 
 **Results:**
 
 ```text
 5 / 2          → 2
-(float)5 / 2  → 2.5
+static_cast<float>(5) / 2  → 2.5
 ```
 
 ### Key Point
 
 > **Explicit type casting allows us to control the data type used in an expression.**
 
-In this example, `(float)` changes integer division into floating-point division.
+In this example, `static_cast<float>` changes integer division into floating-point division.
 
 ### Another Example
 
@@ -514,7 +512,7 @@ In this example, `(float)` changes integer division into floating-point division
 int a = 5;
 int b = 2;
 
-cout << (float)a / b;
+cout << static_cast<float>(a) / b;
 ```
 
 Output:
@@ -561,9 +559,9 @@ When converting a floating-point value to an integer, the fractional part is dis
 1. **Implicit conversion** is performed automatically by C++.
 2. **Explicit conversion** is performed manually by the programmer.
 3. `float → double` is normally **implicit**.
-4. `char → int` can be implicit and gives the character's numeric code.
+4. `char → int` can be implicit and gives the character's numeric value in the execution character set.
 5. `int → char` can also be implicit.
-6. `65 → 'A'` because `65` is the ASCII value of `A`.
+6. `65 → 'A'` on ASCII-compatible systems; C++ does not require ASCII.
 7. `double → int` can lose the decimal/fractional part.
 8. `0 → false` and a non-zero value → `true`.
 9. A conversion can be possible **both implicitly and explicitly**.
@@ -585,5 +583,5 @@ Programmer tells C++ to perform the conversion.
 
 Example:
 double d = 10.75;
-int num = (int)d;
+int num = static_cast<int>(d);
 ```

@@ -1,4 +1,11 @@
-Let me explain the `TOPIC-TYPE-NUMBER` system with examples from your C++ Programming Fundamentals course.
+---
+layout: page
+title: "C++ Exercise ID and File-Naming Template"
+description: "Use a consistent topic, activity, and number format to identify C++ exercises and connect them with their solutions."
+keywords: C++ exercise naming, C++ coding exercise IDs, programming assignment file naming, C++ course organization, exercise solution tracking
+---
+
+The `TOPIC-TYPE-NUMBER` system gives each C++ Programming Fundamentals exercise a unique, permanent identifier.
 
 The main idea is to give every coding exercise a unique, permanent identification number so that you can add new exercises anytime without renumbering existing exercises.
 
