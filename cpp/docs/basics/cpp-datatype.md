@@ -632,3 +632,7 @@ cout → Output
 Learn these concepts in this order:
 
 Data → Variable → Data Type → Value → Memory → "cout" → "cin" → Practical Program → Practice
+
+## 📘 **Related Topics**
+
+- [C++ Variables, Memory Addresses, Values, and Compiler Symbol Tables](variables-memory-symbol-table.md)

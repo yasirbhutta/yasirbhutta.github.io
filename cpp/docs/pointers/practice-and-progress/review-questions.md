@@ -9,4 +9,4 @@
 7. What is the relationship between arrays and pointers?
 8. What happens when we increment an integer pointer?
 9. What is dynamic memory allocation?
-10. What is the difference between `delete` and `delete[]`?
+
