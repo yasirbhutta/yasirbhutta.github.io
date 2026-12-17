@@ -1,217 +1,128 @@
 ---
 layout: page
-title: Setup and Activation of Meta Business Agent on WhatsApp
-description: Learn how to set up and activate Meta Business Agent in WhatsApp Business, add business information, review AI responses, and troubleshoot common setup issues.
-keywords: "setup Meta Business Agent, activate WhatsApp AI agent, enable Meta Business Agent, WhatsApp Business AI setup, configure AI customer support, Meta Business Agent requirements, WhatsApp business automation, train WhatsApp AI agent, AI agent response settings, Meta Business Agent troubleshooting"
+title: How to Set Up and Activate Meta Business Agent on WhatsApp
+description: Learn how to set up Meta Business Agent in WhatsApp Business, add accurate business information, choose how AI replies, and review customer conversations.
+keywords: Meta Business Agent setup, activate Meta Business Agent, WhatsApp Business AI, WhatsApp AI replies, train Meta Business Agent, Meta Business Agent availability
 ---
 
-## **Learning Objectives**
+## Learning Objectives
 
-After completing this lesson, you will be able to:
+After this lesson, you will be able to:
 
-1. Understand the requirements for setting up Meta Business Agent.
-2. Find and enable the feature in WhatsApp Business.
-3. Provide business information to the AI agent.
-4. Understand how to review and control AI responses.
-5. Identify common setup and activation issues.
+1. Check whether Meta Business Agent is available to your business.
+2. Follow the basic setup steps in WhatsApp Business.
+3. Add and update information the agent can use when answering customers.
+4. Choose when the agent can reply and take over a conversation yourself.
+5. Troubleshoot common setup problems.
 
-## **1. Requirements Before Setup**
+## Before You Begin
 
-Before enabling Meta Business Agent, make sure you have:
+You need access to the WhatsApp Business account you want to use. Keep the WhatsApp Business app installed on your primary mobile device. Meta’s current setup instructions may also ask you to scan a QR code from WhatsApp Business on your phone.
 
-- A registered phone number in the **WhatsApp Business app**.
-- Access to your WhatsApp Business account.
-- An updated WhatsApp Business app.
-- A complete business profile.
-- Accurate information about your products or services.
-- Your business website or product catalog, if available.
+**Availability varies.** Meta Business Agent is being rolled out gradually and may be available only to selected businesses in certain countries. Supported languages also vary; WhatsApp says the agent’s language is determined by the business phone number. If you do not see the AI agent option, it may not be available to your business yet. You can use the waitlist link in Meta’s Help Center, but joining the waitlist does not guarantee access.
 
-**Important:** Meta Business Agent is available only to eligible businesses in selected markets. Some features may not be available to every account.&#x20;
+## Set Up Meta Business Agent
 
-![image](https://www.google.com/s2/favicons?domain=https://business-auth.facebook.com\&sz=32)
+The names of tabs or buttons can change as WhatsApp Business is updated. Follow the instructions shown in your account.
 
-## **2. How to Enable Meta Business Agent**
+1. Open WhatsApp Business and go to the **Tools** tab.
+2. Select **AI agent**. If you are using WhatsApp Business on the web, scan the displayed QR code with your phone to continue setup in the mobile app.
+3. On your phone, select **Continue**, then **Accept**, if those prompts appear.
+4. Complete any remaining on-screen steps. Meta may ask you to authenticate your account or sign in again after setup.
+5. Once setup is complete, open **Tools** and select **Your AI agent** to review the available controls.
 
-Follow these steps to set up the AI agent.
+If **AI agent** does not appear in Tools, check the availability guidance above and Meta’s [official setup instructions](https://faq.whatsapp.com/1153795669452207/).
 
-![How To Use WhatsApp For Business on Your Ecommerce Store (2024) - Shopify Ireland](https://images.openai.com/static-rsc-4/h_xXypT_nIqsgAEOOrJeE3GOU3-eqiYs0ghdaHtG2PE8qOgbwfXKj9_g6qjCzDPN29reGKTVRA9kRPUbe99net7Qvl1J5Ek8QisSlTRPO7iswAvJHCSUt7rNnaKn_rEUaqCpNePKmsByeFLwyquxeX-oueWba0aEdWsLy2QS0jc?purpose=inline)
+## Add Accurate Business Information
 
-**Step 1: Open WhatsApp Business**
+The agent uses information about your business to answer customer questions. Add information that is correct, clear, and kept up to date. In **Tools > Your AI agent**, look for options such as **Share business information**, **Recommend bestsellers**, **Share purchasing information**, or **Knowledge**. Exact labels may vary.
 
-Open the WhatsApp Business app on your mobile phone.
+You can provide information such as:
 
-![Vende más en tu negocio gracias a WhatsApp Business: así puedes publicar un catálogo de productos o servicios en tu perfil](https://images.openai.com/static-rsc-4/fj-PFRP8UjHMmI5_Bau5bqI9zvp9jg4omu8tZuGrhuqjc7oySsv2ZZDGKSW7gH4aE1mVaIkFbyrR1cXxRTAHJjJe7i1clT69KW4pGNgzhx4NXVCs7j5XhambijXvSooKtuN6-IqyBrApP6dbJuj2V3733nie634VL0WY7svXJaQ?purpose=inline)
+- A short description of your business and the products or services you offer.
+- Product names, prices, and details. Keep your WhatsApp catalog accurate as well.
+- How customers can place and pay for an order.
+- Delivery areas, costs, and estimated delivery times.
+- Return or exchange conditions.
+- Opening hours and contact details.
+- Example answers to common customer questions.
+- Relevant documents, images, and links, using the options available in your account.
 
-**Step 2: Open Business Tools**
+**Example: online clothing shop**
 
-Go to **Tools** and look for **Meta Business Agent**.
+| Information | Example |
+| --- | --- |
+| Products | Shirts, trousers, and jackets |
+| Delivery | Usually 3–5 working days; confirm the delivery area and charges before publishing this detail |
+| Payment | Cash on delivery and bank transfer, if these are payment methods the shop actually accepts |
+| Returns | State the real return period and any conditions |
+| Opening hours | Monday–Saturday, 9 a.m.–6 p.m. |
 
-![WhatsApp Business Features: A Complete Guide](https://images.openai.com/static-rsc-4/NLzneyBjvuohQNYyNYxOGGZiUIcJ1LG9MNxvdOe30TFt7DTo5YNUYxMeH5VBJthiqnUDlcENIa2FU-9qEJTSvySpCM6gJ9SMeXwBtr99CGXtWbtZfLRlibDRpHgw3jslEk1AKzcKiaWGumAovTqhA_pThFnD01W0RLPdzVyL24I?purpose=inline)
+These are sample details only. Replace them with your business’s actual policies. Do not add a promise, price, or policy unless your business can honor it.
 
-**Step 3: Start Setup**
+Meta’s Help Center explains that you can add example responses and files or links, then review, edit, or remove saved knowledge. Knowledge management is not available on WhatsApp Web; use the WhatsApp Business app on your primary device to manage it. See [How to teach Meta Business Agent](https://faq.whatsapp.com/1868464300583929/).
 
-Select Meta Business Agent and follow the on-screen instructions.
+## Choose How the Agent Replies
 
-![WhatsApp 비즈니스 계정 등록 - An Azure Communication Services article | Microsoft Learn](https://images.openai.com/static-rsc-4/IYjIsXBvrORxgEnso04t4BLHTScULqP64JgNFZ0Xix67I1R_-NclzzQ4AAoLFoW17dUZtGp7yVbCuYcJmsQ7hh16PxV5F1lAN_zXTDdiWranW2H5RqdzLCHHuvI4apPicZ3qGtDCgdd0wFZx77MU171skodq00kzzmMR472tNrA?purpose=inline)
+Review the reply settings before letting the agent answer customers. Depending on the options available to your account, you may be able to choose which new one-to-one chats it can respond to or keep it from replying while it continues learning. You can also enable it in individual chats.
 
-**Step 4: Authenticate Your Account**
+Some chats may show the agent in a learning mode. In that case, you can review a suggested answer and choose whether to turn on AI replies for that chat. The available settings depend on your account and app version.
 
-Complete the authentication process. If requested, link the relevant business account.
+**Take over when needed:** If you want to answer a customer yourself, open that chat and choose **Respond manually**. Check Meta’s [guide to agent behavior in chats](https://faq.whatsapp.com/810657551906035/) for current controls.
 
-![Connecting WhatsApp | Quantixone Docs](https://images.openai.com/static-rsc-4/LMOnYDP9jGHsSlCPSuBGceq8bDXi5bznysSTLLvUbj1OFF4JqdySzhYi8-Px7o_KZqWyzzpJV9Tlg3y3BESwXtT6kYkDy-3Zw9tHWPqRnzIbBN0XlF6yK-JvOgxhAeUWIXb_Yi7ZV8gbSKkag7rihy9Bs62LvUzpG7TF-Nqxg7k?purpose=inline)
+> **Important:** WhatsApp says greeting and away messages are disabled when Meta Business Agent is onboarded. Check the current Help Center guidance before relying on those automated messages.
 
-**Step 5: Confirm Setup**
+## Test and Monitor Responses
 
-Review the information and tap **Confirm** to continue.
+Before relying on AI replies, review the business information you added and check how the agent handles common questions. For example, verify that it gives the correct:
 
-These are the general steps published by Meta. The exact screens and options may vary by account and app version.&#x20;
+1. Product name and price.
+2. Opening hours.
+3. Delivery areas, charges, and estimated times.
+4. Accepted payment methods.
+5. Return or exchange conditions.
 
-## **3. Teach Your AI Agent About Your Business**
+For example, a customer might ask, “Do you deliver to Lahore, and how much does it cost?” Make sure the information you provide clearly states whether Lahore is covered and the actual delivery charge. Do not assume the agent will know details that you have not provided.
 
-After starting the setup, provide information that helps the agent understand your business.
+If an answer is wrong or incomplete, update the relevant business information or example response, then review the answer again. Continue checking responses after you change prices, products, or policies. AI-generated answers can be inaccurate, so have a person handle sensitive, unusual, or unclear requests.
 
-Meta identifies three main ways to teach your agent.
+## Common Setup Problems
 
-### **A. Use Previous Chats**
+| Problem | What to check |
+| --- | --- |
+| **AI agent is missing from Tools** | The feature may not be available to your business or country yet. Check Meta’s Help Center for availability and waitlist information. |
+| **QR code setup does not continue** | Scan it with the WhatsApp Business app on the phone associated with the account, then follow the prompts on your phone. |
+| **Authentication does not complete** | Follow the in-app verification steps and confirm that you can access the business account. |
+| **The agent gives outdated or incorrect information** | Update the related business knowledge, example response, product details, or catalog entry. |
+| **The agent does not reply in a chat** | Check whether it is present in that chat, whether AI replies are enabled there, and whether your reply settings include that chat. |
+| **The agent uses an unexpected language** | Supported languages vary, and the language is determined by the business phone number. Check current availability in the Help Center. |
 
-The agent may learn from previous customer conversations, depending on the available settings.
+## Practical Activity: Prepare a Sample Business
 
-**Example:** If customers frequently ask about delivery charges, previous conversations can help the agent understand these questions.
+Imagine that you run a small mobile accessories shop. In a notebook, prepare:
 
-### **B. Add Your Website and Product Catalog**
-
-You can provide your business website and maintain your WhatsApp product catalog.
-
-**Example:** An electronics store can use its website and catalog to help the agent answer questions about product names, prices and features.
-
-### **C. Add Business Information and Documents**
-
-Provide useful business information, such as:
-
-- Business introduction.
-- Products and services.
-- Pricing information.
-- Delivery and return policies.
-- Frequently asked questions (FAQs).
-- Business opening hours.
-- Documents and images containing relevant information.
-
-**Example: Information for an online clothing store**
-
-| Business information | Example                                               |
-| -------------------- | ----------------------------------------------------- |
-| Business name        | Fashion House                                         |
-| Products             | Shirts, trousers and jackets                          |
-| Delivery time        | 3–5 working days                                      |
-| Payment methods      | Cash on delivery and bank transfer                    |
-| Return policy        | Returns accepted within 7 days, subject to conditions |
-| Opening hours        | Monday–Saturday, 9 AM–6 PM                            |
-
-These are sample details for learning purposes.
-
-Providing accurate and updated information helps the agent give more useful responses.&#x20;
-
-## **4. Test Your AI Agent Before Activation**
-
-Before allowing the agent to respond to real customers, test its answers.
-
-Ask simple questions about your business and check whether the answers are correct.
-
-**Example test questions:**
-
-1. What products do you sell?
-2. What are your business hours?
-3. What payment methods do you accept?
-4. How long does delivery take?
-5. What is your return policy?
-
-### **Example of a Test Conversation**
-
-**Customer**
-
-What are your delivery charges?
-
-**Meta Business Agent**
-
-Our delivery charges depend on your location. Please share your city so I can help you with the details.
-
-Illustrative conversation, not an actual Meta response.
-
-If an answer is incorrect, update the business information or provide feedback to improve the response.
-
-## **5. Activate Your AI Agent**
-
-Once you are satisfied with the setup and test responses:
-
-1. Complete the remaining setup instructions.
-2. Review the available AI response settings.
-3. Choose the customers or chats the agent should handle.
-4. Set the hours during which it can respond, if this option is available.
-5. Activate the agent according to the instructions in the app.
-6. Monitor customer conversations after activation.
-
-Meta also provides controls to manage the agent's audience, schedule and individual chats.&#x20;
-
-[image](https://www.google.com/s2/favicons?domain=https://business.facebook.com\&sz=32)
-
-Meta for Business+1
-
-## **6. Manage Your Agent After Activation**
-
-You can continue managing your agent after it goes live.
-
-| Management task           | Purpose                                         |
-| ------------------------- | ----------------------------------------------- |
-| Review responses          | Check whether answers are correct.              |
-| Update business knowledge | Add new products, prices and policies.          |
-| Edit AI responses         | Correct responses that need improvement.        |
-| Manage chat settings      | Decide which conversations the agent handles.   |
-| Control working hours     | Set when the agent can respond, if available.   |
-| Take over conversations   | Handle customer queries personally when needed. |
-
-**Tip:** Regularly review your agent's responses, especially after changing product prices, delivery charges or business policies.
-
-## **7. Common Setup Problems**
-
-| Problem                               | Suggested action                                                    |
-| ------------------------------------- | ------------------------------------------------------------------- |
-| Meta Business Agent option is missing | Check account eligibility and feature availability.                 |
-| Account authentication fails          | Check your account access and follow the verification instructions. |
-| Website information is incorrect      | Review the website and update its content.                          |
-| Product details are outdated          | Update your WhatsApp catalog.                                       |
-| AI gives incorrect answers            | Correct the business information and provide feedback.              |
-| Agent does not respond                | Review activation, audience and schedule settings.                  |
-
-## **8. Practical Activity**
-
-**Activity: Set Up a Sample Business Agent**
-
-Imagine that you own a small online mobile accessories shop.
-
-Complete the following tasks in your notebook:
-
-1. Write a business name and introduction.
-2. List five products with their prices.
-3. Write your delivery policy.
-4. Write your return policy.
-5. Prepare five frequently asked customer questions.
-6. Identify three questions that should be transferred to a human team member.
-
-**Expected Learning Outcome:** You should understand what information a business needs to prepare before activating its AI agent.
-
-## **9. Key Points to Remember**
-
-- Meta Business Agent is configured through the WhatsApp Business app.
-- Your business phone number must already be registered in the app.
-- You can teach the agent using previous chats, website information, catalogs and documents.
-- Test responses before allowing the agent to handle customer conversations.
-- You can manage its settings and take over conversations.
-- Feature availability depends on business eligibility and market rollout.
-
-## References and Bibliography
-
-- [1] Meta Blueprint, “How to Set Up the WhatsApp Meta Business Agent.” [Online]. Available: [https://business.facebook.com/business/learn/setup-whatsapp-ai-agent](https://business.facebook.com/business/learn/setup-whatsapp-ai-agent). [Accessed: Dec. 5, 2026].
-
-- [2] Meta, “Meta Business Agent on WhatsApp.” [Online]. Available: [https://business-auth.facebook.com/business/m/ai/whatsapp](https://business-auth.facebook.com/business/m/ai/). [Accessed: Dec. 5, 2026].
-
-- [3] WhatsApp Business, “Focus on Growing Your Business with Meta Business Agent.” [Online]. Available: [https://whatsappbusiness.com/resources/resource-library/meta-business-agent-whatsapp/](https://whatsappbusiness.com/resources/resource-library/meta-business-agent-whatsapp/). [Accessed: Dec. 5, 2026].
+1. A short introduction to the shop.
+2. Five products with accurate prices and brief descriptions.
+3. Your real delivery and payment policies.
+4. Your return policy and business hours.
+5. Five common customer questions with clear answers.
+6. Three examples of questions that should be handled by a person.
+
+This activity helps you identify the information to prepare before enabling an AI agent. Use actual business policies if you set up an agent for a real shop.
+
+## Key Points
+
+- Meta Business Agent is an AI feature for helping businesses respond to customer conversations.
+- Setup and availability can vary by country, business, language, account, and app version.
+- The current setup flow starts from **Tools > AI agent**; some accounts may use a QR code and continue setup on a phone.
+- Add accurate business information and review what the agent has learned.
+- Check reply settings and know how to respond manually in a chat.
+- Review AI responses regularly, especially after business information changes.
+
+## Official References
+
+- WhatsApp Help Center, [How to set up Meta Business Agent](https://faq.whatsapp.com/1153795669452207/).
+- WhatsApp Help Center, [How to teach Meta Business Agent](https://faq.whatsapp.com/1868464300583929/).
+- WhatsApp Help Center, [About Meta Business Agent behaviors in chats](https://faq.whatsapp.com/810657551906035/).
+- WhatsApp Help Center, [Greeting and away messages are disabled when AI is onboarded](https://faq.whatsapp.com/1060682242241308/).
+- Meta Newsroom, [Introducing Business AI on WhatsApp for Small Businesses in India](https://about.fb.com/news/2026/05/introducing-business-ai-on-whatsapp-for-small-businesses-in-india/).
