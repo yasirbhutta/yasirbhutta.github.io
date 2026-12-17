@@ -26,7 +26,7 @@ You need access to the WhatsApp Business account you want to use. Keep the Whats
 The names of tabs or buttons can change as WhatsApp Business is updated. Follow the instructions shown in your account.
 
 1. Open WhatsApp Business and go to the **Tools** tab.
-2. Select **AI agent**. If you are using WhatsApp Business on the web, scan the displayed QR code with your phone to continue setup in the mobile app.
+2. Select **Meta Business Agent**. If you are using WhatsApp Business on the web, scan the displayed QR code with your phone to continue setup in the mobile app.
 3. On your phone, select **Continue**, then **Accept**, if those prompts appear.
 4. Complete any remaining on-screen steps. Meta may ask you to authenticate your account or sign in again after setup.
 5. Once setup is complete, open **Tools** and select **Your AI agent** to review the available controls.
