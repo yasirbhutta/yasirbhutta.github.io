@@ -28,53 +28,43 @@ Before enabling Meta Business Agent, make sure you have:
 
 **Important:** Meta Business Agent is available only to eligible businesses in selected markets. Some features may not be available to every account.&#x20;
 
-[image](https://www.google.com/s2/favicons?domain=https://business-auth.facebook.com\&sz=32)
-
-Facebook Business Auth+1
-
-
+![image](https://www.google.com/s2/favicons?domain=https://business-auth.facebook.com\&sz=32)
 
 ## **2. How to Enable Meta Business Agent**
 
 Follow these steps to set up the AI agent.
 
-[How To Use WhatsApp For Business on Your Ecommerce Store (2024) - Shopify Ireland](https://images.openai.com/static-rsc-4/h_xXypT_nIqsgAEOOrJeE3GOU3-eqiYs0ghdaHtG2PE8qOgbwfXKj9_g6qjCzDPN29reGKTVRA9kRPUbe99net7Qvl1J5Ek8QisSlTRPO7iswAvJHCSUt7rNnaKn_rEUaqCpNePKmsByeFLwyquxeX-oueWba0aEdWsLy2QS0jc?purpose=inline)
+![How To Use WhatsApp For Business on Your Ecommerce Store (2024) - Shopify Ireland](https://images.openai.com/static-rsc-4/h_xXypT_nIqsgAEOOrJeE3GOU3-eqiYs0ghdaHtG2PE8qOgbwfXKj9_g6qjCzDPN29reGKTVRA9kRPUbe99net7Qvl1J5Ek8QisSlTRPO7iswAvJHCSUt7rNnaKn_rEUaqCpNePKmsByeFLwyquxeX-oueWba0aEdWsLy2QS0jc?purpose=inline)
 
 **Step 1: Open WhatsApp Business**
 
 Open the WhatsApp Business app on your mobile phone.
 
-[Vende más en tu negocio gracias a WhatsApp Business: así puedes publicar un catálogo de productos o servicios en tu perfil](https://images.openai.com/static-rsc-4/fj-PFRP8UjHMmI5_Bau5bqI9zvp9jg4omu8tZuGrhuqjc7oySsv2ZZDGKSW7gH4aE1mVaIkFbyrR1cXxRTAHJjJe7i1clT69KW4pGNgzhx4NXVCs7j5XhambijXvSooKtuN6-IqyBrApP6dbJuj2V3733nie634VL0WY7svXJaQ?purpose=inline)
+![Vende más en tu negocio gracias a WhatsApp Business: así puedes publicar un catálogo de productos o servicios en tu perfil](https://images.openai.com/static-rsc-4/fj-PFRP8UjHMmI5_Bau5bqI9zvp9jg4omu8tZuGrhuqjc7oySsv2ZZDGKSW7gH4aE1mVaIkFbyrR1cXxRTAHJjJe7i1clT69KW4pGNgzhx4NXVCs7j5XhambijXvSooKtuN6-IqyBrApP6dbJuj2V3733nie634VL0WY7svXJaQ?purpose=inline)
 
 **Step 2: Open Business Tools**
 
 Go to **Tools** and look for **Meta Business Agent**.
 
-[WhatsApp Business Features: A Complete Guide](https://images.openai.com/static-rsc-4/NLzneyBjvuohQNYyNYxOGGZiUIcJ1LG9MNxvdOe30TFt7DTo5YNUYxMeH5VBJthiqnUDlcENIa2FU-9qEJTSvySpCM6gJ9SMeXwBtr99CGXtWbtZfLRlibDRpHgw3jslEk1AKzcKiaWGumAovTqhA_pThFnD01W0RLPdzVyL24I?purpose=inline)
+![WhatsApp Business Features: A Complete Guide](https://images.openai.com/static-rsc-4/NLzneyBjvuohQNYyNYxOGGZiUIcJ1LG9MNxvdOe30TFt7DTo5YNUYxMeH5VBJthiqnUDlcENIa2FU-9qEJTSvySpCM6gJ9SMeXwBtr99CGXtWbtZfLRlibDRpHgw3jslEk1AKzcKiaWGumAovTqhA_pThFnD01W0RLPdzVyL24I?purpose=inline)
 
 **Step 3: Start Setup**
 
 Select Meta Business Agent and follow the on-screen instructions.
 
-[WhatsApp 비즈니스 계정 등록 - An Azure Communication Services article | Microsoft Learn](https://images.openai.com/static-rsc-4/IYjIsXBvrORxgEnso04t4BLHTScULqP64JgNFZ0Xix67I1R_-NclzzQ4AAoLFoW17dUZtGp7yVbCuYcJmsQ7hh16PxV5F1lAN_zXTDdiWranW2H5RqdzLCHHuvI4apPicZ3qGtDCgdd0wFZx77MU171skodq00kzzmMR472tNrA?purpose=inline)
+![WhatsApp 비즈니스 계정 등록 - An Azure Communication Services article | Microsoft Learn](https://images.openai.com/static-rsc-4/IYjIsXBvrORxgEnso04t4BLHTScULqP64JgNFZ0Xix67I1R_-NclzzQ4AAoLFoW17dUZtGp7yVbCuYcJmsQ7hh16PxV5F1lAN_zXTDdiWranW2H5RqdzLCHHuvI4apPicZ3qGtDCgdd0wFZx77MU171skodq00kzzmMR472tNrA?purpose=inline)
 
 **Step 4: Authenticate Your Account**
 
 Complete the authentication process. If requested, link the relevant business account.
 
-[Connecting WhatsApp | Quantixone Docs](https://images.openai.com/static-rsc-4/LMOnYDP9jGHsSlCPSuBGceq8bDXi5bznysSTLLvUbj1OFF4JqdySzhYi8-Px7o_KZqWyzzpJV9Tlg3y3BESwXtT6kYkDy-3Zw9tHWPqRnzIbBN0XlF6yK-JvOgxhAeUWIXb_Yi7ZV8gbSKkag7rihy9Bs62LvUzpG7TF-Nqxg7k?purpose=inline)
+![Connecting WhatsApp | Quantixone Docs](https://images.openai.com/static-rsc-4/LMOnYDP9jGHsSlCPSuBGceq8bDXi5bznysSTLLvUbj1OFF4JqdySzhYi8-Px7o_KZqWyzzpJV9Tlg3y3BESwXtT6kYkDy-3Zw9tHWPqRnzIbBN0XlF6yK-JvOgxhAeUWIXb_Yi7ZV8gbSKkag7rihy9Bs62LvUzpG7TF-Nqxg7k?purpose=inline)
 
 **Step 5: Confirm Setup**
 
 Review the information and tap **Confirm** to continue.
 
 These are the general steps published by Meta. The exact screens and options may vary by account and app version.&#x20;
-
-[image](https://www.google.com/s2/favicons?domain=https://business-auth.facebook.com\&sz=32)
-
-Facebook Business Auth+1
-
-
 
 ## **3. Teach Your AI Agent About Your Business**
 
@@ -121,12 +111,6 @@ These are sample details for learning purposes.
 
 Providing accurate and updated information helps the agent give more useful responses.&#x20;
 
-[image](https://www.google.com/s2/favicons?domain=https://business.facebook.com\&sz=32)
-
-Meta for Business+1
-
-
-
 ## **4. Test Your AI Agent Before Activation**
 
 Before allowing the agent to respond to real customers, test its answers.
@@ -171,8 +155,6 @@ Meta also provides controls to manage the agent's audience, schedule and individ
 [image](https://www.google.com/s2/favicons?domain=https://business.facebook.com\&sz=32)
 
 Meta for Business+1
-
-
 
 ## **6. Manage Your Agent After Activation**
 
@@ -225,64 +207,6 @@ Complete the following tasks in your notebook:
 - Test responses before allowing the agent to handle customer conversations.
 - You can manage its settings and take over conversations.
 - Feature availability depends on business eligibility and market rollout.
-
-## **10. Review Questions**
-
-**Knowledge Check**
-
-0 / 5 answered
-
-**1. Where do you find Meta Business Agent in the WhatsApp Business app?**
-
-A. Chats
-
-B. Tools
-
-C. Status
-
-D. Calls
-
-**2. What should you do before activating the agent for customers?**
-
-A. Delete previous chats
-
-B. Test its responses
-
-C. Remove the product catalog
-
-D. Disable the business profile
-
-**3. Which information can be used to teach the agent?**
-
-A. Website and product catalog
-
-B. Business policies
-
-C. Documents and images
-
-D. All of the above
-
-**4. What should you do if the agent gives an incorrect answer?**
-
-A. Ignore it
-
-B. Correct the information and provide feedback
-
-C. Delete WhatsApp Business
-
-D. Block all customers
-
-**5. Can a business owner take over a conversation?**
-
-A. Yes
-
-B. No
-
-C. Only after deleting the agent
-
-D. Only after changing the phone number
-
-Submit Answers
 
 ## References and Bibliography
 
