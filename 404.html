@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found</title>
+  <script>
+    const redirectPaths = [
+      "/computer-basics/docs/storage-devices.pdf",
+      "/cs-301/docs/topics.html",
+      "/capcut/"
+    ];
+
+    if (redirectPaths.includes(window.location.pathname)) {
+      window.location.replace("https://www.yasirbhutta.com/computer-basics");
+    }
+  </script>
+</head>
+<body>
+  <h1>Page not found</h1>
+  <p>The page you requested could not be found.</p>
+  <p><a href="/">Return to the home page</a></p>
+</body>
+</html>
