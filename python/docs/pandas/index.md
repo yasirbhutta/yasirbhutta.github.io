@@ -2,21 +2,8 @@
 layout: page
 title: "Python Pandas Module Guide – Functions, Examples & Usage"
 description: Learn how to use the Pandas module in Python for data analysis. Explore functions, examples, and best practices for efficient data manipulation.
-keywords: Python Pandas, Pandas module, Pandas tutorial, Python data analysis, Pandas DataFrame, Python data manipulation, Pandas functions, Python library, Pandas examples
-author: Muhammad Yasir Bhutta
-course: python
-topic: pandas
-toc: toc/python.html
-prev: /python/docs/modules/numpy.html
-next: /python/docs/modules/scipy.html
-breadcrumb: 
-- title: Python
-url: /python/
+keywords: Python Pandas, Pandas module, Pandas tutorial, Python data analysis, Pandas DataFrame, Python data manipulation, 
 ---
-
-- [Download PDF](https://yasirbhutta.github.io/python/docs/modules/pandas.pdf)  
-- To access the updated handouts, please click on the following link:
-[https://yasirbhutta.github.io/python/docs/modules/pandas.html]([../yasirbhutta.github.io/index.md](https://yasirbhutta.github.io/python/docs/modules/pandas.html))
 
 ### 1. **Introduction to Pandas**
    - What is Pandas?
@@ -54,18 +41,6 @@ url: /python/
    - Grouping data (`groupby()`)
    - Aggregations (`mean()`, `sum()`, `count()`, etc.)
    - Merging and joining DataFrames (`merge()`, `concat()`)
-
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1602443888929206"
-     crossorigin="anonymous"></script>
-<ins class="adsbygoogle"
-     style="display:block; text-align:center;"
-     data-ad-layout="in-article"
-     data-ad-format="fluid"
-     data-ad-client="ca-pub-1602443888929206"
-     data-ad-slot="6296238623"></ins>
-<script>
-     (adsbygoogle = window.adsbygoogle || []).push({});
-</script>
 
 ### 6. **Reading and Writing Data**
    - Reading from:
@@ -361,18 +336,6 @@ This might display something like:
 
 ---
 
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1602443888929206"
-     crossorigin="anonymous"></script>
-<ins class="adsbygoogle"
-     style="display:block; text-align:center;"
-     data-ad-layout="in-article"
-     data-ad-format="fluid"
-     data-ad-client="ca-pub-1602443888929206"
-     data-ad-slot="6296238623"></ins>
-<script>
-     (adsbygoogle = window.adsbygoogle || []).push({});
-</script>
-
 ### **Selecting Rows Using `iloc` (Integer-location Based)**
 
 - **Select the First Row**:
@@ -550,7 +513,7 @@ Filtering rows allows you to extract data that meets certain criteria. Condition
 ## 📘 **Related Topics**
 
 * **How to Load CSV, Excel, JSON, SQL, and More into Pandas DataFrame – Complete Guide** – Learn how to load various data formats like CSV, Excel, JSON, SQL databases, HTML tables, APIs, Google Sheets, and more into a Pandas DataFrame using Python. Step-by-step guide with examples.
-  👉 [Learn more](https://yasirbhutta.github.io/python/docs/pandas/loading-handling-datasets-pandas.html)
+  👉 [Learn more](loading-handling-datasets-pandas.md)
 
 ## References and Bibliography
 

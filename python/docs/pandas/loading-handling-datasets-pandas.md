@@ -3,14 +3,6 @@ layout: page
 title: "How to Load CSV, Excel, JSON, SQL, and More into Pandas DataFrame – Complete Guide"
 description: Learn how to load various data formats like CSV, Excel, JSON, SQL databases, HTML tables, APIs, Google Sheets, and more into a Pandas DataFrame using Python. Step-by-step guide with examples.
 keywords: pandas python, load csv pandas, read excel pandas, json to dataframe, sql to pandas, html table pandas, api data pandas, google sheets pandas, zip file pandas, clipboard data pandas, sample datasets python, mysql to dataframe
-author: Muhammad Yasir Bhutta
-course: python
-toc: toc/python.html
-prev: "/python/docs/pandas/"
-next: "/python/"
-breadcrumb: 
-- title: Pandas
-url: /python/docs/pandas/
 ---
 
 ## Table of Contents
