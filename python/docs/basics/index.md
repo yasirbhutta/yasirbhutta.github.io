@@ -19,8 +19,8 @@ url: /python/
 1. [What is Python?](#-1-what-is-python)
 2. [Setting Up Python](#-2-setting-up-python)
 3. [Your First Python Program: "Hello, World!"](#-3-your-first-python-program-hello-world)
-4. [Comments](comments.md)
-5. [Indentation](indentation.md)
+4. [Comments](/python/basics/comments.md)
+5. [Indentation](/python/basics/indentation.md)
 
 ## 🔰 1. What is Python?
 
@@ -109,8 +109,8 @@ Hello, World!
 * `print()` is a built-in Python function that outputs text to the screen.
 * `"Hello, World!"` is a **string** (text inside double or single quotes).
 
-## 4. [Comments](comments.md)
-## 5. [Indentation](indentation.md)
+## 4. [Comments](/python/basics/comments)
+## 5. [Indentation](/python/basics/indentation)
    
 ---
 
