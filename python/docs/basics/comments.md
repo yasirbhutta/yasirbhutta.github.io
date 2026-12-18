@@ -1,15 +1,9 @@
 ---
 layout: page
-title: Python Comments
-description: Learn Python Comments
-keywords: Python basics, Python tutorials for beginners, Python examples, Python exercises, Python print function, python comments
-toc: toc/python.html
-topic: basics
-breadcrumb: 
-- title: Python
-url: /python/
+title: "Python Comments: How to Write Single Line and Multi Line Comments"
+description: "Learn how to write Python comments using the # symbol and triple quoted strings. See examples of single line and multi line comments and how comments make code easier to understand."
+keywords: Python comments, single line comments in Python, multi line comments in Python, Python comment syntax, Python basics, Python tutorials for beginners
 ---
-
 ## Comments
 
 - Comments are important for making code more readable and understandable, especially for other programmers who may need to read or modify the code.

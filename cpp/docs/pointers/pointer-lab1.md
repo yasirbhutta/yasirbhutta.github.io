@@ -46,7 +46,7 @@ Write a C++ program that declares three variables and displays their values and 
 
 **Program:**
 
-```
+```cpp
 
 #include <iostream>
 using namespace std;
@@ -101,7 +101,7 @@ Write a program that declares an integer variable, stores its address in a point
 
 **Program:**
 
-```
+```cpp
 
 #include <iostream>
 using namespace std;
@@ -147,7 +147,7 @@ int main()
 
 Write a program that accesses and displays a variable's value using the dereferencing operator.
 
-```
+```cpp
 
 #include <iostream>
 using namespace std;
@@ -196,7 +196,7 @@ int main()
 
 Write a program that changes the original marks variable through a pointer.
 
-```
+```cpp
 
 #include <iostream>
 using namespace std;
@@ -250,7 +250,7 @@ Because `ptr` points to `marks`, the original variable becomes 95.
 
 Write a function that receives a pointer to an integer and increases the employee's salary.
 
-```
+```cpp
 
 #include <iostream>
 using namespace std;
@@ -307,7 +307,7 @@ Updated Salary: 60000
 
 Write a function that swaps two integer values using pointers.
 
-```
+```cpp
 
 #include <iostream>
 using namespace std;
@@ -369,7 +369,7 @@ Y = 10
 
 Write a program that accesses and displays array elements using a pointer.
 
-```
+```cpp
 
 #include <iostream>
 using namespace std;
@@ -421,7 +421,7 @@ int main()
 
 Write a program that displays array elements in reverse order using a pointer.
 
-```
+```cpp
 
 #include <iostream>
 using namespace std;
@@ -471,7 +471,7 @@ int main()
 
 Write a program that demonstrates pointer increment and decrement.
 
-```
+```cpp
 
 #include <iostream>
 using namespace std;
@@ -526,7 +526,7 @@ Back to Second Element: 20
 
 Write a program that initializes a pointer with `nullptr`, checks its status, and then assigns it a valid address.
 
-```
+```cpp
 
 #include <iostream>
 using namespace std;
