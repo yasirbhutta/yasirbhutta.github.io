@@ -18,6 +18,7 @@ url: /python/docs/input-output/
 
 ## Table of Contents
 
-- [Python `print` Function](print.md)
-- [F-Strings in Python](f-string.md)
-- [Python `input()` Function](input.md)
+- [Python `print` Function](/python/input-output/print)
+- [F-Strings in Python](/python/input-output/f-string)
+- [Python `input()` Function](/python/input-output/input)
+

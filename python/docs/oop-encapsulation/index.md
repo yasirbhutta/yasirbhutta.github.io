@@ -101,7 +101,7 @@ account.withdraw(2000)  # ❌ Insufficient balance
 ### See also:
 
 - [Understanding Name Mangling in Python - Syntax and Purpose](../../posts/name-mangling-python.md)
-- [Python Comparison Chaining Explained (0 < amount < balance) with Examples](../operators/python-comparison-chaining-explained.md)
+- [Python Comparison Chaining Explained (0 < amount < balance) with Examples](/python/operators/python-comparison-chaining-explained)
   
 ---
 
@@ -112,11 +112,11 @@ Python doesn’t have strict private/public keywords, but we use **naming conven
 | Type      | Syntax      | Access                  |
 | --------- | ----------- | ----------------------- |
 | Public    | `self.name` | Accessible everywhere   |
-| [Protected](../oop/protected.md) | `_name`     | Suggests limited access |
+| [Protected](/python/oop/protected) | `_name`     | Suggests limited access |
 | Private   | `__name`    | Not directly accessible |
 
 **See also:**
-- [What Does Protected Access Level Mean in Python?](../oop/protected.md)
+- [What Does Protected Access Level Mean in Python?](/python/oop/protected)
   
 ---
 
@@ -184,4 +184,5 @@ thermo.set_celsius(-300)  # Shows warning message
 * **Abstraction and Interfaces** – Learn about abstraction in python
   👉 [Learn more](/python/docs/oop-abstraction/)
 * **Protected Access Level** – Learn about Protected Access Level in python
-  👉 [Learn more](../oop/protected.md)
+  👉 [Learn more](/python/oop/protected)
+

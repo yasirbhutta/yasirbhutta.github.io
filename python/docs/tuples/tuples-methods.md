@@ -19,7 +19,7 @@ url: /python/docs/tuples/
 
 # Tuple Methods
 
-Tuples are [immutable](../data-types/immutable-mutable.md) sequences in Python, which means they have fewer methods than lists since they can't be modified after creation. Here are the most important tuple methods and operations:
+Tuples are [immutable](/python/data-types/immutable-mutable) sequences in Python, which means they have fewer methods than lists since they can't be modified after creation. Here are the most important tuple methods and operations:
 
 ## Common Tuple Methods
 
@@ -65,5 +65,6 @@ len(tuple)
 my_tuple = (10, 20, 30)
 print(len(my_tuple))  # Output: 3
 ```
+
 
 

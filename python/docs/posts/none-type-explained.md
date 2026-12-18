@@ -150,7 +150,7 @@ def safe_append(item, target=None):
     target.append(item)
     return target
 ```
-for more details, see [Beware of Mutable Default Arguments in Python – A Common Mistake Explained!](mutable-default-arguments.md)
+for more details, see [Beware of Mutable Default Arguments in Python – A Common Mistake Explained!](/python/posts/mutable-default-arguments)
 
 ### 3. **Type Hints for Clarity**  
 Use `Optional` or `| None` (Python 3.10+) in type hints to indicate nullable values:  

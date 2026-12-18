@@ -10,7 +10,7 @@ Python is widely used in mathematics for calculations, data analysis, and visual
 
 ## 0. **Getting Started**
 
-- [Python Quick Guide](quick-guide.md)
+- [Python Quick Guide](/python/quick-guide)
 
 ## 1. **Basic Arithmetic and Algebra**
 
@@ -25,7 +25,7 @@ Python can perform basic arithmetic operations, making it ideal for solving alge
    exponent = 2 ** 3  # 2 to the power of 3
    ```
 
-[Learn more ...](mathematics/arithmetic-algebra.md)
+[Learn more ...](/python/mathematics/arithmetic-algebra)
 
 ### 2. **Using Variables and Expressions**
 
@@ -36,7 +36,7 @@ Python lets you define variables to represent unknown values, which is helpful w
    y = 5
    result = (x + y) * (x - y)
    ```
-[Learn more ...](mathematics/variables-expressions.md)
+[Learn more ...](/python/mathematics/variables-expressions)
 
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1602443888929206"
      crossorigin="anonymous"></script>
@@ -101,7 +101,7 @@ The `math` library offers functions for more advanced calculations like square r
    plt.grid(True)
    plt.show()
    ```
-[Learn more ...](data-visualization.md)
+[Learn more ...](/python/data-visualization)
 
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1602443888929206"
      crossorigin="anonymous"></script>

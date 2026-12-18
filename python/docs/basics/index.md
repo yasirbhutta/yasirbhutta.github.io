@@ -19,8 +19,8 @@ url: /python/
 1. [What is Python?](#-1-what-is-python)
 2. [Setting Up Python](#-2-setting-up-python)
 3. [Your First Python Program: "Hello, World!"](#-3-your-first-python-program-hello-world)
-4. [Comments](/python/basics/comments.md)
-5. [Indentation](/python/basics/indentation.md)
+4. [Comments](/python/basics/comments)
+5. [Indentation](/python/basics/indentation)
 
 ## 🔰 1. What is Python?
 
@@ -65,7 +65,7 @@ url: /python/
 * [Jupyter Notebook](https://jupyter.org/)
 * [PythonAnywhere](https://www.pythonanywhere.com/)
 
-📚 **Learn more...** 🔗 [Python Tools/IDE's or Editors](../tools.md) 🛠️  
+📚 **Learn more...** 🔗 [Python Tools/IDE's or Editors](/python/tools) 🛠️  
 
 ---
 
@@ -146,4 +146,5 @@ Hello, World!
 - [1] “Guido van Rossum,” Wikipedia, May 24, 2021. https://en.wikipedia.org/wiki/Guido_van_Rossum
 - [Indentation in Python - geeksforgeeks.org](https://www.geeksforgeeks.org/indentation-in-python/)
 - [Indentation in Python (With Examples) - askpython.com](https://www.askpython.com/python/python-indentation)
+
 

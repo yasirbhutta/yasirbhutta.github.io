@@ -8,9 +8,9 @@ toc: toc/python.html
 
 ## Table of Content
 
-- [Python zip() Function](zip.md)
-- [Python filter() Function](filter.md)
-- [Python map() Function](map.md)
+- [Python zip() Function](/python/built-in-functions/zip)
+- [Python filter() Function](/python/built-in-functions/filter)
+- [Python map() Function](/python/built-in-functions/map)
 
 **See also:**
 

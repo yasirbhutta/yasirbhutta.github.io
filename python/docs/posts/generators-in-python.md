@@ -6,7 +6,7 @@ keywords: python, generator, generators, data, memory
 ---
 # Python Generators: A Beginner's Guide to Memory-Efficient Iteration
 
-- [Python Generator Quiz - Test your knowledge](../quizzes/python-generators-quiz.md)
+- [Python Generator Quiz - Test your knowledge](/python/quizzes/python-generators-quiz)
 
 In the world of Python programming, efficiency often goes hand-in-hand with effective resource management. When dealing with large datasets or continuous streams of information, traditional methods of processing data might lead to memory bottlenecks and performance issues. This is where Python generators come into play, offering an elegant and memory-friendly approach to iteration. Think of generators as a factory assembly line . Instead of producing all the items at once and storing them in a massive warehouse (like a list), a generator creates each item only when it's needed, sending it down the line for immediate use. This just-in-time production significantly reduces memory consumption, especially when dealing with vast quantities of data .
 
@@ -248,7 +248,7 @@ def words_from_file(file_path):
             for word in line.strip().split():
 ```
 
-## [Python Generator Quiz - Test your knowledge](../quizzes/python-generators-quiz.md)
+## [Python Generator Quiz - Test your knowledge](/python/quizzes/python-generators-quiz)
 
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1602443888929206"
      crossorigin="anonymous"></script>
@@ -283,3 +283,4 @@ def words_from_file(file_path):
 16. Python \| Generator Expressions - GeeksforGeeks, https://www.geeksforgeeks.org/generator-expressions/ 
 17. Generators & Comprehension Expressions - Python Like You Mean It, https://www.pythonlikeyoumeanit.com/Module2_EssentialsOfPython/Generators_and_Comprehensions.html 
 18. PEP 289 – Generator Expressions - Python Enhancement Proposals, https://peps.python.org/pep-0289/ 19. Generator Expressions in Python: An Introduction – dbader.org - Dan Bader, https://dbader.org/blog/python-generator-expressions
+

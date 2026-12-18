@@ -26,4 +26,4 @@ This tutorial explains how to create empty and single value tuples in Python:
 ## 📘 **Related Topics**
 
 * **Tuples in Python** – Understand the basics of tuples in Python with clear explanations and practical examples.
-  - 👉 [Learn more](../docs/tuples/tuples-basics.md)
+  - 👉 [Learn more](/python/tuples/tuples-basics)

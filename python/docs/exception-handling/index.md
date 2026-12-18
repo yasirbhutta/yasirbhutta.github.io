@@ -8,5 +8,5 @@ toc: toc/python.html
 
 ## Table of Contents
 
-- [Exception Handling](exception-handling.md)
-- [Custom Exceptions](custom-exceptions.md)
+- [Exception Handling](/python/exception-handling/exception-handling)
+- [Custom Exceptions](/python/exception-handling/custom-exceptions)

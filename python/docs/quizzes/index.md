@@ -22,7 +22,7 @@ Welcome to the Python Quizzes section! Here, you can test your Python knowledge 
 10. [Python Functions Quiz](../docs/functions/practice-and-progress/quiz-functions.md)
 11. [Python String Quiz](../docs/strings/practice-and-progress/quiz-strings.md)
 12. [Python List Quiz](../docs/lists/practice-and-progress/quiz-lists.md)
-13. [Python Generator Quiz](python-generators-quiz.md)  
+13. [Python Generator Quiz](/python/quizzes/python-generators-quiz)  
    
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1602443888929206"
      crossorigin="anonymous"></script>
@@ -36,3 +36,4 @@ Welcome to the Python Quizzes section! Here, you can test your Python knowledge 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+

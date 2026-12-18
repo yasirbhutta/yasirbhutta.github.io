@@ -199,7 +199,7 @@ import os
 print(os.getcwd())
 ```
 
-Regarding file closure, when you use the `with` statement to open a file, Python automatically takes care of closing the file for you once the block of code under the `with` statement is executed. There is no need to explicitly close the file; it is done automatically when the block is exited. This is one of the benefits of using the with statement for file operations. for more details, see [Understanding Python’s os.getcwd(): Get Current Working Directory with Examples](../posts/getch-python-examples.md)
+Regarding file closure, when you use the `with` statement to open a file, Python automatically takes care of closing the file for you once the block of code under the `with` statement is executed. There is no need to explicitly close the file; it is done automatically when the block is exited. This is one of the benefits of using the with statement for file operations. for more details, see [Understanding Python’s os.getcwd(): Get Current Working Directory with Examples](/python/posts/getch-python-examples)
 
 ### Task 8: Understanding Syntax Errors in Python
 
@@ -291,5 +291,5 @@ print("Hello World!"
 ## 📘 **Related Topics**
 
 * **F-Strings in Python** – F-strings (formatted string literals) are a feature introduced in Python 3.6 that provide a concise and readable way to embed expressions inside string literals. 
-  👉 [Learn more](f-string.md)
-* [`input()` Function](input.md) 
+  👉 [Learn more](/python/input-output/f-string)
+* [`input()` Function](/python/input-output/input) 

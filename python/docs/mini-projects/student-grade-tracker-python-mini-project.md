@@ -55,7 +55,7 @@ This project uses **lists** and **tuples** to store and manage student records, 
 
 If you'd like to see the complete implementation, check out the solution file below:  
 
-📄 **[View Full Solution Code](solutions/student-grade-tracker-solution.md)**
+📄 **[View Full Solution Code](/python/mini-projects/solutions/student-grade-tracker-solution)**
 
 ### **Why Review the Solution?**  
 ✔ **Compare your approach** – Did you implement it differently?  

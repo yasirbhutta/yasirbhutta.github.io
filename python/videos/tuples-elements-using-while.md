@@ -29,4 +29,4 @@ The video covers the following topics:
 ## 📘 **Related Topics**
 
 * **Tuples in Python** – Understand the basics of tuples in Python with clear explanations and practical examples.
-  - 👉 [Learn more](../docs/tuples/tuples-basics.md)
+  - 👉 [Learn more](/python/tuples/tuples-basics)

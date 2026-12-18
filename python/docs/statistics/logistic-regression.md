@@ -154,5 +154,6 @@ print(model.predict_proba([[2.5]]))
 
 ## 📘 **Related Topics**
 
-- [Introduction to Confusion Matrix in Python /| Classification Evaluation](confusion-matrix.md)
-- [Introduction to Regression & Regression Models in Python /| Tutorial & Examples](regression-model.md)
+- [Introduction to Confusion Matrix in Python /| Classification Evaluation](/python/statistics/confusion-matrix)
+- [Introduction to Regression & Regression Models in Python /| Tutorial & Examples](/python/statistics/regression-model)
+

@@ -7,7 +7,7 @@ keywords: python tutorial for beginners, learn python programming, free python l
 
 ## 🧰 Tools Needed
 - **Python**: [Download](https://www.python.org)
-- **IDE**: VS Code, PyCharm, or Jupyter Notebook [Learn more ...](../docs/tools.md)
+- **IDE**: VS Code, PyCharm, or Jupyter Notebook [Learn more ...](/python/tools)
 - **Practice Platforms**: [Replit](https://replit.com), [HackerRank](https://www.hackerrank.com), [LeetCode](https://leetcode.com)
 - **Version Control**: Git + GitHub
 - **Documentation**: [Python Docs](https://docs.python.org/3/), 
@@ -15,18 +15,18 @@ keywords: python tutorial for beginners, learn python programming, free python l
 ---
 ## Getting Started
 
-- **Day 0**: [Python Quick Guide](../docs/quick-guide.md)
+- **Day 0**: [Python Quick Guide](/python/quick-guide)
 
 ---
   
 ## 📅 Week 1: Python Basics
 
 - **Day 1**: [Python Introduction, Setup, Hello World](../docs/basics/)
-- **Day 2**: [Variables](../docs/variables/) 🧠, [Dynamic Typing](../docs/variables/dynamic-typing.md) 🪄, [Data Types](../docs/data-types/) 🧩 → [*The Dynamic User Profile*](../docs/variables/practice-and-progress/mini-projects-variables.md) 👤🛠️
-- **Day 3**: [Input/Output](../docs/input-output/), [Type Casting](../docs/data-types/type-casting.md)
+- **Day 2**: [Variables](../docs/variables/) 🧠, [Dynamic Typing](/python/variables/dynamic-typing) 🪄, [Data Types](../docs/data-types/) 🧩 → [*The Dynamic User Profile*](/python/variables/practice-and-progress/mini-projects-variables) 👤🛠️
+- **Day 3**: [Input/Output](../docs/input-output/), [Type Casting](/python/data-types/type-casting)
 - **Day 4**: [Operators](../docs/operators/) (Arithmetic, Assignment, Logical, Comparison)
-- **Day 5**: [Strings](../docs/strings/strings-manip.md) and [Common String Methods](../docs/strings/strings-formatting.md)
-- **Day 6**: [Lists](../docs/lists/index.md) & [Tuples](../docs/tuples/index.md)
+- **Day 5**: [Strings](/python/strings/strings-manip) and [Common String Methods](/python/strings/strings-formatting)
+- **Day 6**: [Lists](/python/lists) & [Tuples](/python/tuples)
 - **Day 7**: [Practice Exercises](../exercises/) + [Quizzes](../quizzes/)
 
 **🔧 Mini Project**: ✂️ [String Manipulation Tool](../mini-projects/index.md#string-manipulation-tool), 🎓 [Student Grade Tracker](../mini-projects/student-grade-tracker-python-mini-project.md), ➕ [More ...](../mini-projects/)
@@ -35,8 +35,8 @@ keywords: python tutorial for beginners, learn python programming, free python l
 
 ## 📅 Week 2: Control Flow & Data Structures
 
-- **Day 8**: [if, elif, else](../docs/if-elif-else/if-elif-else.md)
-- **Day 9**: [Nested Conditions](../docs/if-elif-else/nested-conditions.md), [Truthy/Falsy](../docs/if-elif-else/truthy-falsy-values.md)
+- **Day 8**: [if, elif, else](/python/if-elif-else/if-elif-else)
+- **Day 9**: [Nested Conditions](/python/if-elif-else/nested-conditions), [Truthy/Falsy](/python/if-elif-else/truthy-falsy-values)
 - **Day 10**: [for](../docs/loops-for/) and [while](../docs/loops-while/) Loops
 - **Day 11**: [break, continue, pass](../docs/loop-control-statements/), [The else Clauses on Loops](../docs/else-clauses-on-loops/)
 - **Day 12**: [Sets](../docs/sets/) and [Dictionaries](../docs/dictionaries/)
@@ -51,8 +51,8 @@ keywords: python tutorial for beginners, learn python programming, free python l
 
 - **Day 15**: [Defining Functions](../docs/functions/)
 - **Day 16**: [Parameters, Return Values](../docs/functions/)
-- **Day 17**: [Scope](../docs/local-global/), [*args, **kwargs](../docs/functions-adv-concepts/agrs-kwargs.md)
-- **Day 18**: Built-in Functions, [lambda](../docs/lambda/), [map](../docs/built-in-functions/map.md), [filter](../docs/built-in-functions/filter.md)
+- **Day 17**: [Scope](../docs/local-global/), [*args, **kwargs](/python/functions-adv-concepts/agrs-kwargs)
+- **Day 18**: Built-in Functions, [lambda](../docs/lambda/), [map](/python/built-in-functions/map), [filter](/python/built-in-functions/filter)
 - **Day 19**: Modules: [math](../docs/math-module/), [random](../docs/random-module/), [datetime](../docs/datetime-module/)
 - **Day 20-21**: Practice + [Create Your Own Module](../docs/functions-in-modules/)
 
@@ -76,10 +76,10 @@ keywords: python tutorial for beginners, learn python programming, free python l
 
 ## 📅 Week 4: File & Error Handling
 
-- **Day 22**: [Reading and Writing Files](../docs/files-handling/reading-writing-files.md)
-- **Day 23**: [File Modes](../docs/files-handling/file-modes.md), [CSV Handling](../docs/files-handling/csv-handling.md)
-- **Day 24**: [Exception Handling](../docs/exception-handling/exception-handling.md) (`try`, `except`)
-- **Day 25**: [Custom Exceptions](../docs/exception-handling/custom-exceptions.md)
+- **Day 22**: [Reading and Writing Files](/python/files-handling/reading-writing-files)
+- **Day 23**: [File Modes](/python/files-handling/file-modes), [CSV Handling](/python/files-handling/csv-handling)
+- **Day 24**: [Exception Handling](/python/exception-handling/exception-handling) (`try`, `except`)
+- **Day 25**: [Custom Exceptions](/python/exception-handling/custom-exceptions)
 - **Day 26**: Review & Practice
 - **Day 27-28**: Exercises + Mini Project
 
@@ -103,7 +103,7 @@ keywords: python tutorial for beginners, learn python programming, free python l
 ## 📅 Week 6: Modules, APIs, Final Project
 
 - **Day 36**: Explore Built-in Modules: `os`, `json`
-- **Day 37**: [Installing & Using External Libraries (`pip`)](../docs/modules/installing-using-external-libraries.md)
+- **Day 37**: [Installing & Using External Libraries (`pip`)](/python/modules/installing-using-external-libraries)
 - **Day 38**: HTTP Requests using `requests`
 - **Day 39-41**: Build a CLI To-Do List App
 - **Day 42**: Plan Final Project

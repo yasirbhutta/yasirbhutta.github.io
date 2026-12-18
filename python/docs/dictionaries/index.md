@@ -18,5 +18,5 @@ url: /python/
 ---
 ## Table of Contents
 
-- [Basics](dict-basics.md)
-- [Dictionaries: Methods](dict-methods.md)
+- [Basics](/python/dictionaries/dict-basics)
+- [Dictionaries: Methods](/python/dictionaries/dict-methods)

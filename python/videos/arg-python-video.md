@@ -22,6 +22,7 @@ url: /python/docs/functions
 
 ## 📘 **Related Topics**
 
-- [*args and **kwargs in Python – Beginner’s Guide with Examples and Coding Tasks](../docs/functions-adv-concepts/agrs-kwargs.md)
+- [*args and **kwargs in Python – Beginner’s Guide with Examples and Coding Tasks](/python/functions-adv-concepts/agrs-kwargs)
+
 
 

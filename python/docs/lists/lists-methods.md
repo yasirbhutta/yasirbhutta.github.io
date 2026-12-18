@@ -20,7 +20,7 @@ url: /python/docs/lists/
 
 - [Common List Methods](#common-list-methods)
 - More Methods ...
-  - [List Index() Method](index-method.md)
+  - [List Index() Method](/python/lists/index-method)
 
 ## Common List Methods
 
@@ -106,7 +106,7 @@ print(fruits)  # Output: ['Apple', 'Mango', 'banana', 'orange']
 
 ```
 
-For more details on sorting, see [Sorting Techniques in Python - Sorting How To](../sorting.md)
+For more details on sorting, see [Sorting Techniques in Python - Sorting How To](/python/sorting)
 
 ## Example: Real-World Uses of Python List Common Methods: Managing Tasks & Organizing Data
 
@@ -213,7 +213,7 @@ except IndexError:
 
 ## More Methods
 
-### [Index() Method - To find the position of the first occurrence](index-method.md)
+### [Index() Method - To find the position of the first occurrence](/python/lists/index-method)
 
 ## Further reading
 - [Python Nested List](https://www.youtube.com/watch?v=BOIn5oW868A&list=PLKYRx0Ibk7Vi-CC7ik98qT0VKK0F7ikja&index=111)
@@ -223,4 +223,5 @@ except IndexError:
 ## References
 
 - [1] Python Software Foundation, *The Python Tutorial: Data Structures*. \[Online]. Available: [https://docs.python.org/3/tutorial/datastructures.html](https://docs.python.org/3/tutorial/datastructures.html). \[Accessed: May 5, 2025].
+
 

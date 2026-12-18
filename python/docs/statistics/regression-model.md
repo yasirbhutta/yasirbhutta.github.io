@@ -218,6 +218,6 @@ print(model.predict([[6]]))
 
 ## 📘 **Related Topics**
 
-- [Logistic Regression in Python /| Learn Logistic Regression with Examples](logistic-regression.md)
-- [Introduction to Confusion Matrix in Python /| Classification Evaluation](confusion-matrix.md)
+- [Logistic Regression in Python /| Learn Logistic Regression with Examples](/python/statistics/logistic-regression)
+- [Introduction to Confusion Matrix in Python /| Classification Evaluation](/python/statistics/confusion-matrix)
   

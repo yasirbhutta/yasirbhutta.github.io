@@ -101,8 +101,8 @@ print("Sum:", sum(numbers))  # Output: Sum: 150
 
 ## 🧠 Practice & Progress
 
-- [📝 Multiple-Choice Questions (MCQs)](practice-and-progress/mcqs-built-in-functions.md)
+- [📝 Multiple-Choice Questions (MCQs)](/python/built-in-functions/practice-and-progress/mcqs-built-in-functions)
 
 ## 📘 **Related Topics**
 
-- [Python Built-in Functions](index.md)
+- [Python Built-in Functions](/python/built-in-functions)

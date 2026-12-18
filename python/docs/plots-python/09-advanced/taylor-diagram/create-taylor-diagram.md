@@ -300,7 +300,7 @@ plt.show()
 
 ---
 
-## Example: [Taylor Diagram of Model Predictions — Quarter Circle View with Correlation Labels](01-example-taylor-diagram.md)
+## Example: [Taylor Diagram of Model Predictions — Quarter Circle View with Correlation Labels](/python/plots-python/09-advanced/taylor-diagram/01-example-taylor-diagram)
 
 #### 📌 Summary:
 
@@ -323,6 +323,6 @@ This code reads observed and model data from Excel and uses a **Taylor diagram**
 ## 📘 **Related Topics**
 
 * **Taylor Diagram in Python | Matplotlib Guide with Examples** – Learn what a Taylor Diagram is and how to create one using Python's Matplotlib. This beginner-friendly guide explains standard deviation, correlation, and variability with clear examples.
-  👉 [Learn more](what-taylor-diagram.md)
+  👉 [Learn more](/python/plots-python/09-advanced/taylor-diagram/what-taylor-diagram)
 * **Understanding Variability in Taylor Diagram | Python Matplotlib Tutorial** – Explore the concept of variability in a Taylor Diagram using Python and Matplotlib. Learn how variability helps interpret model performance with practical visualization examples.
-  👉 [Learn more](variability-taylor-diagram.md)
+  👉 [Learn more](/python/plots-python/09-advanced/taylor-diagram/variability-taylor-diagram)

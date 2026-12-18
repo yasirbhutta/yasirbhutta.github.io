@@ -22,7 +22,7 @@ toc: toc/python.html
 - **Project Title:** Movie Ratings Analysis and Insights for a Streaming Service
 - **Domain:** Data Analysis / Entertainment Industry
 - **Objective:** Gain insights from movie ratings to guide content decisions for a streaming platform.
-- **Project Details:** [Click here to learn more](projects/python-project1.md)
+- **Project Details:** [Click here to learn more](/python/projects/python-project1)
 
 ---
 
@@ -31,7 +31,7 @@ toc: toc/python.html
 - **Project Name:** Customer Sales Analysis for a Retail Company
 - **Domain:** Data Analysis / Business Intelligence
 - **Objective:** **Objective:**  Analyze customer sales data to uncover trends and insights that guide business strategies. Utilize Pandas, NumPy, and Matplotlib to create a report on sales performance, customer behavior, and product popularity.
-- **Project Details:** [Click here to learn more](projects/python-project2.md)
+- **Project Details:** [Click here to learn more](/python/projects/python-project2)
 
 ---
 
@@ -40,7 +40,7 @@ toc: toc/python.html
 - **Project Name:** IoT Sensor Data Analysis and Anomaly Detection using Machine Learning
 - **Domain:** Internet of Things (IoT) / Data Analytics / Machine Learning
 - **Objective:** This project aims to analyze sensor data from IoT devices and detect anomalies that could indicate unusual patterns, such as equipment malfunction or abnormal environmental conditions. By applying machine learning techniques, we can develop a system that identifies deviations in sensor readings and alerts users to potential issues.
-- **Project Details:** [Click here to learn more](projects/python-project3.md)
+- **Project Details:** [Click here to learn more](/python/projects/python-project3)
 
 ---
 
@@ -49,7 +49,7 @@ toc: toc/python.html
 - **Project Name:** Network Intrusion Detection System using Machine Learning
 - **Domain:** Computer Networks / Cybersecurity / Machine Learning
 - **Objective:** The objective of this project is to build a Network Intrusion Detection System (NIDS) that uses machine learning to detect and classify network intrusions. This system can help in identifying malicious activities in network traffic by analyzing patterns and behaviors. By using a dataset containing both normal and abnormal network traffic, we aim to develop a model that can classify traffic as either benign or malicious.
-- **Project Details:** [Click here to learn more](projects/python-project4.md)
+- **Project Details:** [Click here to learn more](/python/projects/python-project4)
 
 ---
 
@@ -58,6 +58,7 @@ toc: toc/python.html
 - **Project Name:** Animal Species Classification Using Machine Learning
 - **Domain:** Data Science / Machine Learning
 - **Objective:** The objective of this project is to build a web application that classifies animals into species based on their images. Leveraging machine learning and image processing techniques, you can train a model to recognize and predict the species of various animals based on distinctive features in their images. This project is ideal for anyone interested in exploring image classification and web development.
-- **Project Details:** [Click here to learn more](projects/python-project5.md)
+- **Project Details:** [Click here to learn more](/python/projects/python-project5)
+
 
 

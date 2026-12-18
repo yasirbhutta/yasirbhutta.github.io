@@ -17,6 +17,6 @@ url: /python/lesson-plans/45-day-python-plotting-plan-matplotlib-seaborn-plotly.
 
 ## Table of Contents
 
-1. [🎯 What is a Taylor Diagram?](what-taylor-diagram.md)
-2. [Create Taylor Diagram in Python](create-taylor-diagram.md)
+1. [🎯 What is a Taylor Diagram?](/python/plots-python/09-advanced/taylor-diagram/what-taylor-diagram)
+2. [Create Taylor Diagram in Python](/python/plots-python/09-advanced/taylor-diagram/create-taylor-diagram)
    

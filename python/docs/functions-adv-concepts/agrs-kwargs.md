@@ -29,8 +29,8 @@ url: /python/docs/functions
    
 These allow a function to take any number of positional arguments. Inside the function, `*args` collects all the positional arguments as a tuple.
 
-- [Video: How to Use *args in Python Functions](../../videos/arg-python-video.md)
-- [Video: Understanding *args in Functions - How to Add Any Number of Arguments with *args](../../videos/arg-python-example-video.md)
+- [Video: How to Use *args in Python Functions](/python/videos/arg-python-video)
+- [Video: Understanding *args in Functions - How to Add Any Number of Arguments with *args](/python/videos/arg-python-example-video)
 
 **Example:**
 ```python
@@ -170,4 +170,5 @@ Based on the \*args and \*\*kwargs overview from the page you shared, here are *
 
 ## 🧠 Practice & Progress
 
-- [📝 Multiple-Choice Questions (MCQs)](practice-and-progress/mcqs-args-kwargs.md)
+- [📝 Multiple-Choice Questions (MCQs)](/python/functions-adv-concepts/practice-and-progress/mcqs-args-kwargs)
+

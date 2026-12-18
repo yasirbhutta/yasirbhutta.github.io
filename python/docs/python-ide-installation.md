@@ -23,7 +23,7 @@ There are several excellent Python IDEs available, each with its own strengths a
 
 * **Visual Studio Code (VS Code):** A free, open-source, and lightweight code editor with excellent Python support through extensions. 
 * **PyCharm:** A powerful, feature-rich IDE with strong debugging and project management tools (free Community Edition or paid Professional Edition).
-* **IDLE:** The default IDE included with the standard Python installation (lightweight but offers basic features). [Learn more ...](tools.md) 
+* **IDLE:** The default IDE included with the standard Python installation (lightweight but offers basic features). [Learn more ...](/python/tools) 
 
 **Consider these factors when choosing an IDE:**
 
@@ -85,6 +85,7 @@ There are several excellent Python IDEs available, each with its own strengths a
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+
 
 
 

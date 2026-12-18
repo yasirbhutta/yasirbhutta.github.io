@@ -104,5 +104,6 @@ print("Deep Copy:", deep)     # {'a': [100, 2]}
 ## 📘 **Related Topics**
 
 * **What is a Shallow Copy** – In Python, a **shallow copy** is a new object that is a **copy of the original object**, but it **does not create copies of nested objects** (objects inside objects).
-  👉 [Learn more](swallow-copy.md)
+  👉 [Learn more](/python/lists/swallow-copy)
+
 

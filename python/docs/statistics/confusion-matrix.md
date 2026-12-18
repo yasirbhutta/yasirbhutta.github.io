@@ -80,7 +80,7 @@ This information forms the **confusion matrix**.
 
 ## Where It Is Used
 
-* [Logistic Regression](logistic-regression.md)
+* [Logistic Regression](/python/statistics/logistic-regression)
 * Decision Trees
 * Random Forest
 * Support Vector Machines (SVM)
@@ -210,5 +210,5 @@ print("Recall:", recall_score(y_test, y_pred))
 
 ## 📘 **Related Topics**
 
-- [Logistic Regression in Python /| Learn Logistic Regression with Examples](logistic-regression.md)
-- [Introduction to Regression & Regression Models in Python /| Tutorial & Examples](regression-model.md)
+- [Logistic Regression in Python /| Learn Logistic Regression with Examples](/python/statistics/logistic-regression)
+- [Introduction to Regression & Regression Models in Python /| Tutorial & Examples](/python/statistics/regression-model)

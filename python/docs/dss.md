@@ -9,13 +9,13 @@ toc: toc/python.html
 ## Table of Contents
 
 - [Tuple in Python](tuples/index.html)
-  - [Tuple: Creating and Indexing](tuples/tuples-basics.md)
-  - [Tuple: Slicing](tuples/tuples-slicing.md)
-  - [Tuple: Methods](tuples/tuples-methods.md)
+  - [Tuple: Creating and Indexing](/python/tuples/tuples-basics)
+  - [Tuple: Slicing](/python/tuples/tuples-slicing)
+  - [Tuple: Methods](/python/tuples/tuples-methods)
 - [List in Python](lists/)
-  - [List: Creating and Indexing](lists/lists-basics.md)
-  - [List: Slicing](lists/lists-slicing.md)
-  - [List: Methods](lists/lists-methods.md)
+  - [List: Creating and Indexing](/python/lists/lists-basics)
+  - [List: Slicing](/python/lists/lists-slicing)
+  - [List: Methods](/python/lists/lists-methods)
 
 ## Introduction to Python Dictionaries: Concepts, Usage, and Examples
 

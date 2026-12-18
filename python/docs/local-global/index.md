@@ -191,4 +191,4 @@ Create a program with:
 
 ## 🧠 Practice & Progress
 
-- [📝 Multiple-Choice Questions (MCQs)](practice-and-progress/mcqs-local-global.md)
+- [📝 Multiple-Choice Questions (MCQs)](/python/local-global/practice-and-progress/mcqs-local-global)

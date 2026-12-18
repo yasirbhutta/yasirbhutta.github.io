@@ -65,7 +65,7 @@ squares = [num ** 2 for num in numbers]
 # Result: [1, 4, 9, 16]
 ```
 
-[Python List Comprehension Tutorial – Easy Code Example and Video for Beginners](../../videos/list-comprehension.md)
+[Python List Comprehension Tutorial – Easy Code Example and Video for Beginners](/python/videos/list-comprehension)
 
 ### Example 2: Filtering
 ```python
@@ -150,7 +150,7 @@ Create a list of numbers from 1 to 10. Use list comprehension to generate a new 
 # Expected Output: [1, 4, 9, 16, 25, 36, 49, 64, 81, 100]
 ```
 
-[Video Solution](../../videos/list-comprehension.md)
+[Video Solution](/python/videos/list-comprehension)
 
 ---
 
@@ -218,7 +218,7 @@ Convert each string in a list to uppercase using list comprehension.
 # Expected Output: ["APPLE", "BANANA", "CHERRY"]
 ```
 
-[View Solution](../../videos/list-comprehension-example2.md)
+[View Solution](/python/videos/list-comprehension-example2)
 
 ---
 
@@ -227,4 +227,4 @@ Convert each string in a list to uppercase using list comprehension.
 ### **1. Multiple-Choice Questions (MCQs)**
 - A set of questions with multiple answer options to test your understanding of Python concepts, syntax, or expected outcomes. Ideal for assessing your knowledge in a structured format.
 
-🔗 [List Comprehension (MCQs)](practice-and-progress/mcqs-list-comprehension.md)
+🔗 [List Comprehension (MCQs)](/python/list-comprehension/practice-and-progress/mcqs-list-comprehension)

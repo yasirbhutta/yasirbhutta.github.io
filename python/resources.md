@@ -15,11 +15,11 @@ toc: toc/python.html
   
 ## Websites
 
-- [Python Tutorial for Beginners ](index.md)
+- [Python Tutorial for Beginners ](/python)
 
 ## Online Courses and tutorials
 
-- Python video training: [web](video-training-python.md) \| [pdf](video-training-python.pdf)
+- Python video training: [web](/python/video-training-python) \| [pdf](video-training-python.pdf)
 - [Code in Place - Stanford University](https://codeinplace.stanford.edu)
 - [Python Programming And Numerical Methods: A Guide For Engineers And Scientists](https://pythonnumericalmethods.berkeley.edu/notebooks/Index.html)
 - [Google's Python Class](https://developers.google.com/edu/python)

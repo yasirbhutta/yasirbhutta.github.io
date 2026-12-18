@@ -16,6 +16,6 @@ url: /python/docs/tuples/
 
 # Table of Contents
 
-- [Tuples Basics](tuples-basics.md)
-- [Tuples Slicing](tuples-slicing.md)
-- [Tuples Methods](tuples-methods.md)
+- [Tuples Basics](/python/tuples/tuples-basics)
+- [Tuples Slicing](/python/tuples/tuples-slicing)
+- [Tuples Methods](/python/tuples/tuples-methods)

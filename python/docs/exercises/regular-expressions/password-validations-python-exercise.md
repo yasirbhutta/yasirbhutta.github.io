@@ -94,7 +94,7 @@ else:
         print("-", error)
 ```
 
-For more python exercises, see [Python Exercises](../index.md)
+For more python exercises, see [Python Exercises](/python/exercises)
 
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1602443888929206"
      crossorigin="anonymous"></script>
@@ -108,4 +108,5 @@ For more python exercises, see [Python Exercises](../index.md)
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+
 

@@ -19,12 +19,12 @@ Start learning Python today—no sign-up required!
 ## Weekly Plan and Resources
 
 - [Weekly Teaching Schedule](../it-323/docs/course-overview-it-323.html#weekly-schedule-of-classes)
-- [45-Day Beginner-Friendly Python Learning Plan](lesson-plans/45-days-beginners-friendly-python.md)
-- [Learn Data Analysis with Python & Pandas – 100-Day Bootcamp for Beginners](lesson-plans/learn-python-pandas-100-day-bootcamp.md)
+- [45-Day Beginner-Friendly Python Learning Plan](/python/lesson-plans/45-days-beginners-friendly-python)
+- [Learn Data Analysis with Python & Pandas – 100-Day Bootcamp for Beginners](/python/lesson-plans/learn-python-pandas-100-day-bootcamp)
 - [Python Quizzes – Test Your Knowledge](quizzes/index.md)
 - [Python Exercises for Beginners](exercises/index.md)
 - [Python Articles](/python/posts/)
-- [Pyton Resources: Books, Websites, Tutorials](resources.md)
+- [Pyton Resources: Books, Websites, Tutorials](/python/resources)
 - [Python Posts - Tips, Tutorials, and Guides](posts/)
 - [Free Datasets Download – Open Data for Research & Analysis](/datasets/)
   
@@ -60,6 +60,7 @@ Start learning Python today—no sign-up required!
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+
 
 
 

@@ -42,7 +42,7 @@ It packs three pieces of info into one graph:
 #### For example:
 
 * **Model A** has high correlation and standard deviation close to the observation → It’s very good!
-* **Model C** has a lower correlation and too much [variability](variability-taylor-diagram.md) → Not so good.
+* **Model C** has a lower correlation and too much [variability](/python/plots-python/09-advanced/taylor-diagram/variability-taylor-diagram) → Not so good.
 
 ---
 
@@ -94,7 +94,7 @@ Instead of looking at many charts or numbers, a Taylor diagram shows everything 
 ### 📊 2. **Standard Deviation (Variability)** → Amplitude of Fluctuations
 
 * Measures **how much values spread out** from the mean.
-* In Taylor diagrams: **radial distance** from origin = model [variability](variability-taylor-diagram.md).
+* In Taylor diagrams: **radial distance** from origin = model [variability](/python/plots-python/09-advanced/taylor-diagram/variability-taylor-diagram).
 
 > ✅ Close to observation SD → model captures **correct magnitude** of fluctuations
 > ❌ Too low/high SD → model is **too flat** or **too exaggerated**
@@ -159,7 +159,8 @@ This shows why you need to evaluate **both**:
 ## 📘 **Related Topics**
 
 * **Understanding Variability in Taylor Diagram | Python Matplotlib Tutorial** – Explore the concept of variability in a Taylor Diagram using Python and Matplotlib. Learn how variability helps interpret model performance with practical visualization examples.
-  👉 [Learn more](variability-taylor-diagram.md)
+  👉 [Learn more](/python/plots-python/09-advanced/taylor-diagram/variability-taylor-diagram)
+
 
 
 

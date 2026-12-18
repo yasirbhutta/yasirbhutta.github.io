@@ -144,7 +144,7 @@ breadcrumb:
 
 ### Week 11: Regression Basics
 
-- **Day 66** – [Introduction to Regression](../docs/statistics/regression-model.md)
+- **Day 66** – [Introduction to Regression](/python/statistics/regression-model)
 - **Day 67** – Simple Linear Regression
 - **Day 68** – Regression Assumptions
 - **Day 69** – Model Evaluation (R², MSE)
@@ -176,10 +176,10 @@ breadcrumb:
 
 ### Week 14: Classification Statistics
 
-- **Day 81** – [Logistic Regression](../docs/statistics/logistic-regression.md) (Statistics View)
-- **Day 82** – [Sigmoid Function](../docs/statistics/sigmoid-function.md)
+- **Day 81** – [Logistic Regression](/python/statistics/logistic-regression) (Statistics View)
+- **Day 82** – [Sigmoid Function](/python/statistics/sigmoid-function)
 - **Day 83** – Odds & Log-Odds
-- **Day 84** – [Confusion Matrix](../docs/statistics/confusion-matrix.md)
+- **Day 84** – [Confusion Matrix](/python/statistics/confusion-matrix)
 - **Day 85** – Precision, Recall, F1-Score
 
 ---
@@ -233,3 +233,4 @@ breadcrumb:
 - [100 Ways to Visualize Data Using Python — Complete Guide](python/lesson-plans/100-data-viz-python.md)
 - [100 Days of Applied Statistics for Data Science, Machine Learning, and Analytics](python/lesson-plans/100-day-statistics-ds-ml-analytics.md)
 - [45-Day Beginner-Friendly Python Learning Plan](python/lesson-plans/45-days-beginners-friendly-python.md)
+

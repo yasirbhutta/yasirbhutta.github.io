@@ -101,7 +101,7 @@ print("Hello", "World", end="!")
 - [Video: How to print multiple lines](https://www.youtube.com/watch?v=Y13CX7-zzcQ&list=PLKYRx0Ibk7Vi-CC7ik98qT0VKK0F7ikja&index=51)
 - [Video: 100 times "hello world" without loop](https://www.youtube.com/watch?v=QpqnHtD76BI&list=PLKYRx0Ibk7Vi-CC7ik98qT0VKK0F7ikja&index=7)
 
-[Learn more...](input-output/print.md)
+[Learn more...](/python/input-output/print)
 
 ## Comments
 
@@ -116,7 +116,7 @@ print("Hello", "World", end="!")
 # This is a single-line comment
 print("Hello, World!")
 ```
-[Learn more...](basics/comments.md)
+[Learn more...](/python/basics/comments)
 
 ## Variables
 
@@ -366,7 +366,7 @@ print(f"The sum of {a} and {b} is {a + b}.")
 
 **See also:**
 
-- [Python `print` Function](input-output/print.md)
+- [Python `print` Function](/python/input-output/print)
 - [F-Strings in Python](input-outpunt/f-string.md)
 - [Python `input()` Function](input-oupt/input.md)
 
@@ -839,4 +839,5 @@ if x < y:
 - [Python Code Examples – Sample Script Coding Tutorial for Beginners](https://www.freecodecamp.org/news/python-code-examples-sample-script-coding-tutorial-for-beginners/)
 - [Python Tutorial - W3Schools](https://www.w3schools.com/python/)
 - [Python for beginners - Training \| Microsoft Learn](https://learn.microsoft.com/en-us/training/paths/beginner-python/)
+
 

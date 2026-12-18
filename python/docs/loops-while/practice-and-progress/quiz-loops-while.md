@@ -14,7 +14,7 @@ breadcrumb:
 url: /python/docs/loops-while/
 ---
 
-To learn more about using the `while loop` statement in Python, please visit **[Control Flow Statements: while loop](../index.md)
+To learn more about using the `while loop` statement in Python, please visit **[Control Flow Statements: while loop](/python/loops-while)
 
 <iframe src="https://docs.google.com/forms/d/e/1FAIpQLScvon6kjPgu4wcWgDUwSisKnTcPdANiGs5ZxOOGIOowX1lqxw/viewform?embedded=true" width="100%" height="4733" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
 

@@ -76,7 +76,7 @@ This Python code demonstrates the use of **abstract base classes (ABC)** to defi
   `"Applying bike brakes"`
 
 ### Key Concept: **Abstraction**
-- The `Vehicle` class enforces a **contract** (interface) that all subclasses must follow. for more details, see [What Happens if Abstract Methods Are Not Defined in the Child Class?](abc-class.md)
+- The `Vehicle` class enforces a **contract** (interface) that all subclasses must follow. for more details, see [What Happens if Abstract Methods Are Not Defined in the Child Class?](/python/oop-abstraction/abc-class)
 - This ensures consistency in method naming and structure across different vehicle types.
 - If a subclass fails to implement any abstract method, Python prevents instantiation.
 
@@ -190,5 +190,6 @@ Remember, in Python these concepts are implemented using abstract base classes (
 
 ## 📘 **Related Topics**
 
-* **Concept of Abstract Base Classes (ABC) and Abstract Methods**  👉 [Learn more](abc-class.md)
+* **Concept of Abstract Base Classes (ABC) and Abstract Methods**  👉 [Learn more](/python/oop-abstraction/abc-class)
+
 

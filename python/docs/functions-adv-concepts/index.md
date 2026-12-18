@@ -8,7 +8,7 @@ toc: toc/python.html
 
 ## Table of Contents
 - [Python Anonymous (Lambda) Functions](lambda/)
-- [**`*args` and `**kwargs`**](agrs-kwargs.md)
+- [**`*args` and `**kwargs`**](/python/functions-adv-concepts/agrs-kwargs)
 
 
 ### 2. **Higher-Order Functions**
@@ -503,3 +503,4 @@ print(foo(5))
 
 ### Conclusion:
 This is a classic example of recursion being used to calculate the factorial of a number. The function continues to break down the problem (finding factorial of smaller numbers) until it hits the simplest case (`x == 1`), after which it multiplies the results together to get the final answer.
+

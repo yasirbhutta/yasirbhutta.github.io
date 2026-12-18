@@ -18,6 +18,7 @@ url: /python/
 
 ## Contents
 
-- [String Manipulations](strings-manip.md)
-- [Formatting Strings](strings-formatting.md)
+- [String Manipulations](/python/strings/strings-manip)
+- [Formatting Strings](/python/strings/strings-formatting)
+
 

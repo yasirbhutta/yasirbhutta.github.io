@@ -70,7 +70,7 @@ greet("Ahmad")  # Output: Hello, Ahmad!
 
 **Key Points:**
 
-- **Parameters:** These are variables passed to the function when it's called. For more details, See [Parameters and Arguments in Python Functions](parameters-arguments.md)
+- **Parameters:** These are variables passed to the function when it's called. For more details, See [Parameters and Arguments in Python Functions](/python/functions/parameters-arguments)
 - **Return Value:** A function can optionally return a value using the `return` statement.
 - **Docstrings:** It's good practice to include a docstring (a string that explains the function's purpose) after the function definition.
 
@@ -240,5 +240,6 @@ x = 10
 ```
 
 *Answer:* B
+
 
 

@@ -16,7 +16,7 @@ Write a Python program that asks the user to enter a password and checks whether
 4. It must contain **at least one number** (0–9).  
 5. It must contain **at least one special character** (e.g., `!@#$%^&*()_+-=[]{}|;:'",.<>?/`).
 
-[Click here to see the solution ✨](regular-expressions/password-validations-python-exercise.md)
+[Click here to see the solution ✨](/python/exercises/regular-expressions/password-validations-python-exercise)
 
 ## Exercise #2 
 

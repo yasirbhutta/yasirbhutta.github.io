@@ -17,7 +17,7 @@ mini_project: false
   - [Example #1: `math_utils.py` Module](#-example-1-creating-and-using-a-custom-python-module)
   - [Example #2: `greetings.py` Module](#-example-2-creating-and-using-a-custom-python-module)
 - [Special Module Variable: `__name__`](#special-module-variable-__name__)
-- [Customized Packages in Python: A Complete Guide](customized-packages.md)
+- [Customized Packages in Python: A Complete Guide](/python/functions-in-modules/customized-packages)
 
 ## 🔷 What is a Module in Python?
 
@@ -266,4 +266,5 @@ Hello, Alice!
 ✅ **Task 3**: Create a module `string_utils.py` with a function `is_palindrome(text)` that returns `True` if a word is a palindrome.
 
 ✅ **Task 4**: Create a module `geometry.py` with functions like `area_of_circle(r)` and `area_of_square(side)`.
+
 

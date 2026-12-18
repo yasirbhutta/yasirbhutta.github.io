@@ -116,7 +116,7 @@ toc: toc/python.html
 
 ## Functions
 
-- [Handouts: Functions](docs/functions.md)
+- [Handouts: Functions](/python/functions)
 
 
 - [How to Add Two Numbers and Print the Result](https://www.youtube.com/watch?v=CQHXsGnUns0&list=PLKYRx0Ibk7Vi-CC7ik98qT0VKK0F7ikja&index=24)
@@ -195,7 +195,7 @@ toc: toc/python.html
 
 ## Data Structures and Sequences
 
-- [Handouts: Data Structures and Sequences](docs/dss.md)
+- [Handouts: Data Structures and Sequences](/python/dss)
 
 **Tuple:**
 
@@ -262,7 +262,7 @@ toc: toc/python.html
 
 ## Python Sorting
 
-- [Handouts: Python Sorting](docs/sorting.md)
+- [Handouts: Python Sorting](/python/sorting)
 
 - [List sort() Function](https://www.youtube.com/watch?v=qBBEjpyAJcM&list=PLKYRx0Ibk7Vi-CC7ik98qT0VKK0F7ikja&index=48)
 - [sorted() Function](https://www.youtube.com/watch?v=Ic58XdR9TS0&list=PLKYRx0Ibk7Vi-CC7ik98qT0VKK0F7ikja&index=55)
@@ -343,4 +343,5 @@ toc: toc/python.html
 ## Modules
 
 ### Data Analysis
+
 

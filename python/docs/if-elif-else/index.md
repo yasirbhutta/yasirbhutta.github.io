@@ -18,6 +18,6 @@ url: /python/docs/control-flow/
 
 ## Table of Contents
 
-- [if, elif, else in Python](if-elif-else.md)
-- [Nested Conditions](nested-conditions.md)
-- [Truthy Falsy Values](truthy-falsy-values.md)
+- [if, elif, else in Python](/python/if-elif-else/if-elif-else)
+- [Nested Conditions](/python/if-elif-else/nested-conditions)
+- [Truthy Falsy Values](/python/if-elif-else/truthy-falsy-values)

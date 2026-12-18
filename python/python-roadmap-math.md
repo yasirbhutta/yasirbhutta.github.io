@@ -31,8 +31,8 @@ Lecture 9: [Looping Statements (for loop, while loop)](docs/control-flow.md)
 
 Week 4: Functions
 
-Lecture 11: [Functions: Defining and Calling Functions](docs/functions.md)
-Lecture 12: [Function Parameters and Return Values](docs/functions.md)
+Lecture 11: [Functions: Defining and Calling Functions](/python/functions)
+Lecture 12: [Function Parameters and Return Values](/python/functions)
 
 Lecture 3: Python math functions (abs, round, pow, etc.)
 
@@ -48,11 +48,11 @@ Lecture 3: [Applying loops to solve basic math problems (factorials, sequences)]
 
 Week 4: Basic Data Structures and Lists
 
-Lecture 1: [Introduction to lists, list operations (indexing, slicing)](docs/dss.md)
+Lecture 1: [Introduction to lists, list operations (indexing, slicing)](/python/dss)
 
-Lecture 2: [Using lists to store and manipulate mathematical data](docs/dss.md)
+Lecture 2: [Using lists to store and manipulate mathematical data](/python/dss)
 
-Lecture 3: [Practical exercises (using loops with lists, storing multiple values)](docs/dss.md)
+Lecture 3: [Practical exercises (using loops with lists, storing multiple values)](/python/dss)
 
 
 Weeks 5-8: Statistics Concepts
@@ -171,4 +171,5 @@ Lecture 3: Final project presentations and course review
 
 
 This plan integrates math, statistics, and Python programming for hands-on learning and data analysis.
+
 

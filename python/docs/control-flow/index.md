@@ -17,7 +17,7 @@ Flow control statements in Python determine the order in which your code is exec
 2. Selection: Used for decisions and branching
 3. Repetition: Used for looping, i.e., repeating a code multiple times.
 
-for more details, see [Understanding Control Structures in Python](../posts/control-structures-python.md)
+for more details, see [Understanding Control Structures in Python](/python/posts/control-structures-python)
 
 ## Contents
 - [5.2 Conditional Statements (if, else, elif)](../if-elif-else/) [[pdf]](/downloads/python/control-flow/python-if-elif-else.pdf)
@@ -38,3 +38,4 @@ for more details, see [Understanding Control Structures in Python](../posts/cont
 - [2] “ForLoop - Python Wiki,” Python.org, 2017. https://wiki.python.org/moin/ForLoop
 - [3] “4. More Control Flow Tools — Python 3.13.2 documentation,” docs.python.org. <https://docs.python.org/3/tutorial/controlflow.html>
 ‌
+

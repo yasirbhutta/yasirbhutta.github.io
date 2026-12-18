@@ -156,7 +156,8 @@ print(f"{score/10=:.2f}")
 ## 📘 **Related Topics**
 
 * **F-Strings in Python** – F-strings (formatted string literals) are a feature introduced in Python 3.6 that provide a concise and readable way to embed expressions inside string literals. 
-  👉 [Learn more](f-string.md)
-* [**Python `print` Function**](print.md)
-* [`input()` Function](input.md) 
+  👉 [Learn more](/python/input-output/f-string)
+* [**Python `print` Function**](/python/input-output/print)
+* [`input()` Function](/python/input-output/input) 
+
 

@@ -8,16 +8,16 @@ toc: toc/python.html
 
 ## Table of the Contents:
 
-1. [Basic Data Types](basic-data-types.md)
+1. [Basic Data Types](/python/data-types/basic-data-types)
    - [Numeric Types (int, float, complex)](#1-numeric-types-int-float-complex)
    - [Text Type (str)](#2-text-type-str)
    - [Boolean Type (bool)](#3-boolean-type-bool)
-2. [Type Casting](type-casting.md)
-3. [Immutable vs. Mutable](immutable-mutable.md#immutable-vs-mutable)
-   - [Common Mutable Data Types](immutable-mutable.md#common-immutable-data-types)  
-   - [Common Immutable Data Types](immutable-mutable.md#common-mutable-data-types) 
-4. [Why Data Types Matter in Python](why-use-data-types.md)
-5. [Type Hints](type-hints.md)
+2. [Type Casting](/python/data-types/type-casting)
+3. [Immutable vs. Mutable](/python/data-types/immutable-mutable#immutable-vs-mutable)
+   - [Common Mutable Data Types](/python/data-types/immutable-mutable#common-immutable-data-types)  
+   - [Common Immutable Data Types](/python/data-types/immutable-mutable#common-mutable-data-types) 
+4. [Why Data Types Matter in Python](/python/data-types/why-use-data-types)
+5. [Type Hints](/python/data-types/type-hints)
 
 
 ## Key Terms

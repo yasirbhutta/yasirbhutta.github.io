@@ -134,8 +134,8 @@ Choose based on readability and performance needs - `filter()` can be more memor
 
 ## 🧠 Practice & Progress
 
-- [📝 Multiple-Choice Questions (MCQs)](practice-and-progress/mcqs-built-in-functions.md)
+- [📝 Multiple-Choice Questions (MCQs)](/python/built-in-functions/practice-and-progress/mcqs-built-in-functions)
 
 ## 📘 **Related Topics**
 
-- [Python Built-in Functions](index.md)
+- [Python Built-in Functions](/python/built-in-functions)

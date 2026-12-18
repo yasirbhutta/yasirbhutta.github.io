@@ -5,7 +5,7 @@ description: Explore the complete Python solution for the Student Grade Tracker 
 keywords: Python student grade tracker solution, Python mini project code, grade tracker Python example, student grade management Python, Python file handling project, beginner Python project solution, Python grading system, Python student record program
 ---
 
-[Project Details](../student-grade-tracker-python-mini-project.md)
+[Project Details](/python/mini-projects/student-grade-tracker-python-mini-project)
 
 This beginner-friendly Python project focuses on using lists and tuples to create a simple student grade tracking system. It will help you practice basic operations with these data structures.
 
@@ -111,4 +111,5 @@ def main():
 if __name__ == "__main__":
     main()
 ```
+
 

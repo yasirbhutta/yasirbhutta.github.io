@@ -26,7 +26,7 @@ url: /python/docs/tuples/
 
 ## **1. Tuple in Python**
 
-- In python, a tuple is an [immutable](../data-types/immutable-mutable.md) sequence of elements. it is similar to a list, but the elements of a tuple cannot be modified once they are created.
+- In python, a tuple is an [immutable](/python/data-types/immutable-mutable) sequence of elements. it is similar to a list, but the elements of a tuple cannot be modified once they are created.
 - Tuple is a collection data type in python. It is useful for storing multiple related values as a single unit.
 - Sequence types in python - list, tuple and range
 
@@ -71,7 +71,7 @@ A **nested tuple** is a tuple that contains one or more tuples as element.
 - Empty tuples are constructed by an empty pair of parentheses
 - A tuple with one item is constructed by following a value with a comma (it is not sufficient to enclose a single value in parentheses).
 
-- [Python tuples example : How to create an Empty tuple and Single value tuple](../../videos/tuples-empty-single-value.md)
+- [Python tuples example : How to create an Empty tuple and Single value tuple](/python/videos/tuples-empty-single-value)
 
 
 ### 2.2 Conversion
@@ -101,7 +101,7 @@ print(my_tuple[2:])   # ('c', 'd', 'e')
 print(my_tuple[::-1]) # ('e', 'd', 'c', 'b', 'a') (reverse)
 ```
 
-for more details, see [Python Tuple Slicing: A Complete Guide with Examples](tuples-slicing.md)
+for more details, see [Python Tuple Slicing: A Complete Guide with Examples](/python/tuples/tuples-slicing)
 
 **Python tuple example 2: How to Access Tuple Items in Python**
 
@@ -173,9 +173,9 @@ print(color1, color2, color3)  # Output: red green blue
 
 ---
 
-**Tuples are [immutable](../data-types/immutable-mutable.md)**, meaning once created, their elements cannot be changed, added, or removed. However, **they can store mutable objects** (like lists or dictionaries), which *can* be modified.
+**Tuples are [immutable](/python/data-types/immutable-mutable)**, meaning once created, their elements cannot be changed, added, or removed. However, **they can store mutable objects** (like lists or dictionaries), which *can* be modified.
 
-for more details, see [Mutable vs Immutable Data Types: Key Differences & Examples (2025 Guide)](../data-types/immutable-mutable.md)
+for more details, see [Mutable vs Immutable Data Types: Key Differences & Examples (2025 Guide)](/python/data-types/immutable-mutable)
 
 ### Example:
 
@@ -282,7 +282,7 @@ my_tuple = ("apple", "banana", "cherry")
 print_tuple_while(my_tuple)
 ```
 
-[Click here to see the solution ✨](../../videos/tuples-elements-using-while.md)
+[Click here to see the solution ✨](/python/videos/tuples-elements-using-while)
 
 ### Task 6: How to Swap Variables in One Line of Code using Tuple Unpacking
 
@@ -318,4 +318,5 @@ print(f"Original x: {x}, y: {y}")
 print(f"Swapped x: {swapped_x}, y: {swapped_y}")
 ```
 
-[Click here to see the solution ✨](../../videos/tuples-swap-variables.md)
+[Click here to see the solution ✨](/python/videos/tuples-swap-variables)
+

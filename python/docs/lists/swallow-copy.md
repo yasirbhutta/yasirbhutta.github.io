@@ -157,6 +157,7 @@ Use shallow copy when:
 ## 📘 **Related Topics**
 
 * **What is a Deep Copy in Python?** – A deep copy creates a completely independent copy of an object and all nested objects inside it.
-  👉 [Learn more](deep-copy.md)
+  👉 [Learn more](/python/lists/deep-copy)
+
 
 

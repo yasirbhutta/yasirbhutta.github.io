@@ -35,5 +35,6 @@ person1.greet()
 > - Check the parameters of the `__init__` method and ensure they are correctly assigned to instance variables using `self`.  
 > - Verify that the `greet` method includes `self` as a parameter.
 
-[View Solution](solutions/find-fix-mistakes-classes1.md)
+[View Solution](/python/classes/practice-and-progress/solutions/find-fix-mistakes-classes1)
+
 

@@ -18,14 +18,15 @@ url: /python/docs/lists/
 
 ## Tables of Contents
 
-- [Lists: Creating and Indexing](lists-basics.md)
-- [Lists: Slicing](lists-slicing.md)
-- [Lists: Methods](lists-methods.md)
-- [Python list of lists](list-of-lists-python.md)
+- [Lists: Creating and Indexing](/python/lists/lists-basics)
+- [Lists: Slicing](/python/lists/lists-slicing)
+- [Lists: Methods](/python/lists/lists-methods)
+- [Python list of lists](/python/lists/list-of-lists-python)
 
 ## 📘 **Related Topics**
 
 * **What is a Shallow Copy** – In Python, a shallow copy is a new object that is a copy of the original object, but it does not create copies of nested objects (objects inside objects).
-  👉 [Learn more](swallow-copy.md)
+  👉 [Learn more](/python/lists/swallow-copy)
 * **What is a Deep Copy in Python?** – A deep copy creates a completely independent copy of an object and all nested objects inside it.
-  👉 [Learn more](deep-copy.md)
+  👉 [Learn more](/python/lists/deep-copy)
+

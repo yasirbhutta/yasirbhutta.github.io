@@ -15,10 +15,11 @@ url: /python/docs/basics/
 
 ## **📖 Table of Contents**
 
-1. [What Are Variables?](variables-basics.md#1-what-are-variables)  
-2. [Variable Naming Rules](variables-basics.md#2-variable-naming-rules)  
-3. [Dynamic Typing](dynamic-typing.md)
-4. [None Constant](none-constant.md)
+1. [What Are Variables?](/python/variables/variables-basics#1-what-are-variables)  
+2. [Variable Naming Rules](/python/variables/variables-basics#2-variable-naming-rules)  
+3. [Dynamic Typing](/python/variables/dynamic-typing)
+4. [None Constant](/python/variables/none-constant)
+
 
 
 

@@ -123,7 +123,7 @@ print(f"DEBUG: x={x}, y={y}, x*y={x*y}")
 ```
 [Video Tutorial: Python f-Strings Explained - What Does print(f'{a=}') Do?](https://youtube.com/shorts/a34qr0OfxjQ)
 
-for more details, see [Python f-Strings with = and Format Specifiers (Debugging Made Easy)](f-string-with-equal.md)
+for more details, see [Python f-Strings with = and Format Specifiers (Debugging Made Easy)](/python/input-output/f-string-with-equal)
 
 ## Advanced Features
 
@@ -155,5 +155,6 @@ F-strings have become the preferred string formatting method in modern Python du
 
 ## 📘 **Related Topics**
 
-* [Python print() Function](print.md)
-* [Python input() Function](input.md) 
+* [Python print() Function](/python/input-output/print)
+* [Python input() Function](/python/input-output/input) 
+

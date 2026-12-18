@@ -78,7 +78,7 @@ keywords: Python Pandas, Pandas module, Pandas tutorial, Python data analysis, P
     - Tools for reshaping, pivoting, and aggregating data.  
     - Time series functionality.
 
-For more details on Data alignment, see [Data Alignment in Pandas](data-alignment-in-pandas.md).
+For more details on Data alignment, see [Data Alignment in Pandas](/python/pandas/data-alignment-in-pandas).
 
 ### 1.2 **Why Use Pandas?**
 
@@ -210,7 +210,7 @@ import pandas as pd
 tasks = pd.read_excel("tasks_ds.xlsx")
 print(tasks.head())
 ```
-for more details, see [Loading and Handling Datasets in Pandas](loading-handling-datasets-pandas.md)
+for more details, see [Loading and Handling Datasets in Pandas](/python/pandas/loading-handling-datasets-pandas)
 
 ### 3. **Basic Operations with DataFrames**
 
@@ -447,7 +447,7 @@ Name   Age
   9           10  Nasser, Mrs. Nicholas           14.0         1       2
   ```
 
-for more details, see [Difference Between Pandas loc vs iloc – Key Comparisons](difference-between-iloc-loc.md)
+for more details, see [Difference Between Pandas loc vs iloc – Key Comparisons](/python/pandas/difference-between-iloc-loc)
 
 #### 3.3 **Filtering Rows Based on Conditions**
 
@@ -513,10 +513,11 @@ Filtering rows allows you to extract data that meets certain criteria. Condition
 ## 📘 **Related Topics**
 
 * **How to Load CSV, Excel, JSON, SQL, and More into Pandas DataFrame – Complete Guide** – Learn how to load various data formats like CSV, Excel, JSON, SQL databases, HTML tables, APIs, Google Sheets, and more into a Pandas DataFrame using Python. Step-by-step guide with examples.
-  👉 [Learn more](loading-handling-datasets-pandas.md)
+  👉 [Learn more](/python/pandas/loading-handling-datasets-pandas)
 
 ## References and Bibliography
 
 [1]: https://pandas.pydata.org/ "Pandas, “Python Data Analysis Library,” Pydata.org, 2018."
 [2]: https://pandas.pydata.org/docs/user_guide/index.html "Pandas, “User Guide — pandas 1.0.1 documentation,” Pydata.org, 2014."
+
 

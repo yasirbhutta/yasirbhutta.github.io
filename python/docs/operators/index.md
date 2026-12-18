@@ -57,7 +57,7 @@ remainder = 25 % 4  # Modulo
 square = 5 ** 2  # Exponentiation
 ```
 
-For more details on floor division, see [What is the `//` Operator in Python?](../posts/floor-division.md)
+For more details on floor division, see [What is the `//` Operator in Python?](/python/posts/floor-division)
 
 ### 2. Comparison Operators:
 
@@ -329,7 +329,7 @@ This code will print the unique identifiers for the variables `x` and `y`. If yo
 
 ## *See also:**
 
-- [Python Comparison Chaining Explained (0 < amount < balance) with Examples](python-comparison-chaining-explained.md)
+- [Python Comparison Chaining Explained (0 < amount < balance) with Examples](/python/operators/python-comparison-chaining-explained)
 
 ## References and Bibliography
 
