@@ -1,8 +1,8 @@
 ---
 layout: page
-title: "Python Variables Explained: Basics, Naming Rules & Practical Examples"
-description: Learn Python variables with this beginner-friendly guide. Understand variable basics, naming rules (including valid vs invalid names), reserved keywords, and practice with hands-on coding tasks.
-keywords: Python variables, variable naming rules Python, valid variable names Python, Python reserved keywords, Python variable assignment, Python programming basics, learn Python variables, Python variable examples, Python variable exercises, Python type() and id(), Python data storage, Python variable types, Python coding for beginners, Python variable declaration, Python variable best practices
+title: "Python Variables: Assignment, Naming Rules, and Examples"
+description: "Learn how Python variables bind names to objects, assign and reassign values, follow identifier rules, and use clear names in practical beginner examples."
+keywords: Python variables, Python variable assignment, Python naming rules, Python identifiers, Python keywords, variable reassignment Python, Python beginner tutorial, Python variable examples
 toc: toc/python.html
 course: python
 topic: variables
@@ -13,206 +13,272 @@ breadcrumb:
 url: /python/docs/variables/
 ---
 
-## **📖 Table of Contents**  
+## What You Will Learn
 
-1. [What Are Variables?](#1-what-are-variables)  
-   - [Variable Basics](#variable-basics)  
-   - [Assignment Operator (`=`)](#assignment-operator-)  
-2. [Variable Naming Rules](#2-variable-naming-rules)  
-   - [Valid vs. Invalid Names](#valid-vs-invalid-names)  
-   - [Reserved Keywords](#reserved-keywords)  
-3. [Practical Tasks](#3-practical-tasks)  
-   - [Task 1: Rectangle Calculator](#task-1-rectangle-calculator)  
-   - [Task 2: Exploring `type()` and `id()`](#task-2-exploring-type-and-id) 
+After this lesson, you will be able to:
 
-## **1. What Are Variables?**
+- Explain what a variable name refers to in Python.
+- Assign, reassign, and unpack values.
+- Choose valid, readable identifiers.
+- Check whether a word is a Python keyword.
+- Use `type()` and `id()` without confusing object identity with a memory address.
 
-- A variable is a named storage location in a computer's memory that is used to hold data or values. It allows programmers to store and manipulate data within a program.
+**Prerequisites:** You should be able to run a short Python program and recognize basic values such as integers, strings, and Boolean values.
 
-**Purpose:** Variables provide a way to store and manage data that can be used and manipulated throughout a program. They make programs more flexible and allow for dynamic data storage.
+## How Variables Work
 
-**Assignment statement:** in Python is used to assign a value to a variable. Its primary purpose is to store and manage data within a program.
+In Python, an assignment binds a name to an object. The name is not a box that permanently contains a value: a name can be rebound to another object, and more than one name can refer to the same object.[1]
 
-**Imagine variables as labeled boxes:**
-
-- You have boxes for storing different things (numbers, words, etc.).
-- Each box has a name (label) to identify what's inside.
-- You can put things in, take them out, and change what's inside.
-- 
-
-**Example:**  
 ```python
-name = "Alice"      # Stores text  
-age = 25            # Stores a number  
-is_student = True   # Stores True/False  
+student_name = "Amina"
+student_age = 20
+is_enrolled = True
+
+print(student_name)
+print(student_age)
+print(is_enrolled)
 ```
 
-### **Assignment Operator (`=`)**  
-Use `=` to assign values. No need to declare types!  
+**Output:**
 
-**Key Rules:**  
-- **Reassignment:** Change a variable’s value anytime.  
-  ```python
-  x = 10  
-  x = "hello"  # Now x is a string!  
-  ```  
-- **Multiple Assignment:**  
-  ```python
-  a, b = 1, 2          # a=1, b=2  
-  x = y = z = 0        # All set to 0  
-  ```  
-- **Swapping:**  
-  ```python
-  x, y = 10, 20  
-  x, y = y, x  # Swap! (Now x=20, y=10)  
-  ```  
-
-**Common Mistakes:**  
-- Using spaces: `user name = "Bob"` ❌  
-- Starting with numbers: `2nd_place = "Silver"` ❌  
-
----
-
-## **2. Variable Naming Rules**
-
-In Python, valid variable names must adhere to the following rules:
-
-- **Begin with a letter or an underscore:** The first character of a variable name must be a letter (a-z, A-Z) or an underscore (_).
-- **Followed by letters, digits, or underscores:** After the first character, the variable name can contain letters, digits (0-9), or underscores.
-- **Case-sensitive:** Variable names are case-sensitive. For example, myVariable and myvariable would be considered different variables.
-- **No reserved keywords:** Variable names cannot be Python reserved keywords (e.g., if, for, while, class, etc.).
-  
----
-
-### **Valid vs. Invalid Variable Names in Python**  
-
-#### **✅ Valid Variable Names**  
-- Can contain:  
-  - Letters (`a-z`, `A-Z`)  
-  - Digits (`0-9`) *but not as the first character*  
-  - Underscores (`_`)  
-- Are **case-sensitive** (`age`, `Age`, and `AGE` are different).  
-- Should use `snake_case` (recommended Python style).  
-
-**Examples:**  
-```python
-name = "Alice"  
-user_age = 25  
-_total = 100  
-item2 = "book"  
-```  
-
----
-
-#### **❌ Invalid Variable Names**  
-- Start with a digit.  
-- Contain spaces or special symbols (`!`, `@`, `#`, etc.).  
-- Match Python's **reserved keywords** (see below).  
-
-**Examples:**  
-```python
-2name = "Bob"      # Error: Starts with digit  
-first-name = "John" # Error: Hyphen not allowed  
-user age = 30      # Error: Contains space  
-```  
-
----
-
-### **Reserved Keywords**  
-Python has 35 reserved keywords (e.g., `if`, `for`, `while`).  
-
-**Check All Keywords:**  
-```python
-import keyword  
-print(keyword.kwlist)  
+```text
+Amina
+20
+True
 ```
 
-**⚠️ Never use these as variable names!**  
+The assignment operator `=` evaluates the expression on its right and binds the result to the name on its left. It does not mean “is equal to” as it does in a mathematical equation.
 
-### **Valid vs. Invalid Names**  
-| Valid ✅          | Invalid ❌         |  
-|-------------------|--------------------|  
-| `user_name`       | `user-name` (hyphen)|  
-| `_total`          | `2nd_place` (starts with digit)|  
-| `price2`          | `class` (reserved keyword)|  
+Python does not require a separate variable declaration before assignment. The object has a type; a name can later refer to an object of another type. This behavior is part of Python's dynamic typing and is covered in [Dynamic Typing](/python/variables/dynamic-typing).
 
----
-
-
-**💡 Tip:**  
-If you accidentally use a keyword, Python will raise a `SyntaxError`:  
 ```python
-class = "Biology"  # Error: 'class' is a keyword  
+score = 85        # score refers to an integer object
+score = "absent"  # now score refers to a string object
+
+print(score)
+print(type(score))
 ```
 
----
+**Output:**
 
-### **📝 Interactive Task**  
-**Which of these are valid?**  
+```text
+absent
+<class 'str'>
+```
+
+## Assigning More Than One Name
+
+Python supports multiple assignment. In unpacking, the number of values must match the number of target names:
+
 ```python
-1. user_name  
-2. 3rd_place  
-3. return  
-4. _price  
-5. my-var  
-```  
-<details>  
-<summary>📚 <i>Answer</i></summary>  
-✅ Valid: 1, 4  
-❌ Invalid: 2 (starts with digit), 3 (keyword), 5 (hyphen)  
-</details>  
+first_name, last_name = "Amina", "Khan"
+print(first_name)
+print(last_name)
+```
 
----
+You can also bind several names to the same object with chained assignment:
 
-### **🌟 Best Practices**  
-✔ Use descriptive names (e.g., `student_count` vs. `n`).  
-✔ Stick to `snake_case` (e.g., `total_score`).  
-✔ Avoid single letters (except in loops like `for i in range(5)`).  
-
----
-
-## **3. Practical Tasks**  
-### **Task 1: Rectangle Calculator**  
-**Given:**  
 ```python
-length = 10  
-width = 5  
-```  
-**Your Task:** Calculate and print:  
-1. **Area** (`length * width`)  
-2. **Perimeter** (`2 * (length + width)`)  
+left = right = 0
+print(left, right)
+```
 
-<details>  
-<summary>💡 Solution</summary>  
+**Output:**
 
-```python  
-area = length * width  
-perimeter = 2 * (length + width)  
-print("Area:", area)  
-print("Perimeter:", perimeter)  
-```  
-</details>  
+```text
+Amina
+Khan
+0 0
+```
 
----
+Tuple unpacking makes it possible to swap two names without a temporary variable:
 
-### **Task 2: Exploring `type()` and `id()`**  
-**Code:**  
 ```python
-x = 10  
-print(type(x))  # Output: <class 'int'>  
-print(id(x))    # Output: Memory address  
-```  
+first, second = "red", "blue"
+first, second = second, first
+print(first, second)
+```
 
-**Questions:**  
-1. What happens if you set `x = "hello"` and check `type(x)`?  
-2. Assign `y = 10`. Does `id(y)` match `id(x)`? Why?  
+**Output:**
 
-**💡 Hint:** Python reuses memory for small integers!  
+```text
+blue red
+```
 
---- 
+## Python Identifier Naming Rules
 
-**🔗 Additional Resources:**  
-- [Python Variables Video Tutorial](https://youtu.be/ur8rkDPzuSU)  
-- [Common Mistakes to Avoid](https://youtube.com/shorts/lQy1Le8fnRs)  
+An identifier is a name used for a variable, function, class, or other program object. Python identifiers are case-sensitive. A valid identifier starts with a letter or underscore, and can continue with letters, digits, and underscores. Python also permits many Unicode letters. A name cannot be a reserved keyword.[2]
 
----
+| Valid identifier | Why it is valid |
+| --- | --- |
+| `student_name` | Uses letters and an underscore |
+| `_total` | May begin with an underscore |
+| `item2` | Digits may appear after the first character |
+| `café` | Unicode letters are allowed |
+
+| Invalid identifier | Why it is invalid |
+| --- | --- |
+| `2nd_place` | Starts with a digit |
+| `student name` | Contains a space |
+| `first-name` | A hyphen is not allowed in an identifier |
+| `class` | `class` is a reserved keyword |
+
+These naming rules describe what Python accepts. For readability, follow the Python style convention of using `snake_case` for variable and function names, such as `total_price` and `student_count`.
+
+### Check Reserved Keywords
+
+Reserved keywords have a defined role in Python syntax, so they cannot be used as ordinary identifiers. Rather than memorizing a fixed count that can change between Python versions, inspect the interpreter you are using with the `keyword` module.[3]
+
+```python
+import keyword
+
+print(keyword.iskeyword("class"))
+print(keyword.iskeyword("student_name"))
+```
+
+**Output:**
+
+```text
+True
+False
+```
+
+Some words are *soft keywords*: they act like keywords only in specific syntax contexts. The `keyword.issoftkeyword()` function can check those separately. Avoid naming variables after syntax words when it could make code harder to understand.
+
+## `type()` and `id()`
+
+Use `type()` to inspect an object's type:
+
+```python
+temperature = 22.5
+print(type(temperature))
+```
+
+**Output:**
+
+```text
+<class 'float'>
+```
+
+The built-in `id()` function returns an integer identifying an object during that object's lifetime. It is **not generally a portable memory address**; CPython uses the object's memory address as its `id()` implementation detail.[4]
+
+```python
+first = ["book", "pen"]
+second = first
+
+print(first is second)
+print(id(first) == id(second))
+```
+
+**Output:**
+
+```text
+True
+True
+```
+
+Here, both names refer to the same list object. Do not rely on two separately created values having the same `id()`, and do not use `id()` to test whether values are equal. Use `==` to compare values and `is` when object identity is what you need to check.
+
+## Practical Example: Student Record
+
+Variables make it possible to calculate and display values from a record:
+
+```python
+student_name = "Amina"
+course_count = 5
+completed_courses = 3
+remaining_courses = course_count - completed_courses
+
+print(f"Student: {student_name}")
+print(f"Courses remaining: {remaining_courses}")
+```
+
+**Output:**
+
+```text
+Student: Amina
+Courses remaining: 2
+```
+
+The same pattern is used in student-management software to keep related information under clear names and calculate values for reports.
+
+## Common Mistakes
+
+- **Using `=` as a comparison:** `score = 10` assigns a value. Use `score == 10` to compare values.
+- **Starting a name with a digit:** use `place_2`, not `2nd_place`.
+- **Putting spaces or hyphens in names:** use `student_name`, not `student name` or `student-name`.
+- **Using a reserved keyword:** choose `class_name` instead of `class`.
+- **Assuming assignment copies an object:** `second = first` binds another name to the same object. This is especially important for mutable objects such as lists.
+- **Calling `id()` a memory address:** that description is specific to CPython, not a guarantee for every Python implementation.
+
+## Practice
+
+### Task 1: Rectangle Calculator
+
+Given `length = 10` and `width = 5`, calculate and print the rectangle's area and perimeter. Use the formulas `length * width` and `2 * (length + width)`.
+
+<details>
+<summary>Show one solution</summary>
+
+```python
+length = 10
+width = 5
+
+area = length * width
+perimeter = 2 * (length + width)
+
+print("Area:", area)
+print("Perimeter:", perimeter)
+```
+
+Output:
+
+```text
+Area: 50
+Perimeter: 30
+```
+</details>
+
+### Task 2: Choose Valid Names
+
+Which of these are valid Python identifiers: `user_name`, `3rd_place`, `return`, `_price`, and `my-var`? Explain why each invalid name fails.
+
+<details>
+<summary>Show the answer</summary>
+
+`user_name` and `_price` are valid. `3rd_place` starts with a digit, `return` is a reserved keyword, and `my-var` contains a hyphen.
+</details>
+
+### Task 3: Reassignment and Type
+
+Predict the output before running this code:
+
+```python
+value = 10
+print(type(value))
+
+value = "ten"
+print(type(value))
+```
+
+The name `value` is rebound to a string object, so the second call reports `str`.
+
+## Summary
+
+- Assignment binds a name to an object; assigning to the name again rebinds it.
+- Python does not require a separate declaration for a name before assignment.
+- Identifiers cannot start with a digit or be reserved keywords. Use descriptive `snake_case` names for readability.
+- `type()` reports an object's type. `id()` reports an identity value, not a portable memory address.
+
+## Related Articles
+
+- [Dynamic Typing in Python](/python/variables/dynamic-typing)
+- [None and Constants in Python](/python/variables/none-constant)
+- [Python Variable Exercises](/python/variables/practice-and-progress/exercises-variables)
+
+## References
+
+1. Python Software Foundation, “Assignment statements,” *The Python Language Reference*. [Online]. Available: [https://docs.python.org/3/reference/simple_stmts.html#assignment-statements](https://docs.python.org/3/reference/simple_stmts.html#assignment-statements). Accessed: Dec. 18, 2026.
+2. Python Software Foundation, “Identifiers and keywords,” *The Python Language Reference*. [Online]. Available: [https://docs.python.org/3/reference/lexical_analysis.html#names-identifiers-and-keywords](https://docs.python.org/3/reference/lexical_analysis.html#names-identifiers-and-keywords). Accessed: Dec. 18, 2026.
+3. Python Software Foundation, “`keyword` — Testing for Python keywords,” *Python 3 Library Reference*. [Online]. Available: [https://docs.python.org/3/library/keyword.html](https://docs.python.org/3/library/keyword.html). Accessed: Dec. 18, 2026.
+4. Python Software Foundation, “Built-in Functions: `id()`,” *Python 3 Library Reference*. [Online]. Available: [https://docs.python.org/3/library/functions.html#id](https://docs.python.org/3/library/functions.html#id). Accessed: Dec. 18, 2026.
