@@ -195,3 +195,8 @@ Write a C++ program to input and display student marks and calculate the total a
 - Calculate the total marks of each student.
 - Calculate the average marks of each student.
 - Display the results clearly.
+  
+## 📘 **Related Topics**
+
+- [C++ One-Dimensional Arrays — Syntax & Examples](/cpp/arrays/cpp-arrays)
+- [wo-Dimensional Arrays: Declaration, Initialization, and Accessing Elements](/cpp/arrays/two-dimensional-arrays.md)

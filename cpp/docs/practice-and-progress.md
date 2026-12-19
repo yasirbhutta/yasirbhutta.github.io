@@ -15,6 +15,7 @@ Practice C++ programming topic by topic. Each topic includes three types of acti
 - [Loops](#loops)
 - [Arrays](#Arrays)
 - [Functions](#functions)
+- [Pointers](#pointers)
   
 ---
 
@@ -85,14 +86,28 @@ Practice using one-dimensional and two-dimensional arrays with loops through the
 
 <a id="functions"></a>
 
-## 5. Functions
+## **5. Functions Practice and Progress**
 
 Practice function declaration, definition, parameters, arguments, and return values.
 
 | Practice Activity | Description |
 |---|---|
-git | [Multiple Choice Questions (MCQs)](./functions/practice-and-progress/mcqs.md) |Test your understanding of functions.|
-| [Coding Exercises](./functions/practice-and-progress/coding-exercises.md) | Write programs using functions. |
-| [Review Questions](./functions/practice-and-progress/review-questions.md) | Review Questions |
+| [Multiple Choice Questions (MCQs)](/cpp/functions/practice-and-progress/mcqs.md) |Test your understanding of functions.|
+| [Output Practice](/cpp/functions/practice-and-progress/output-practice) | Trace function code and predict the values it prints. |
+| [Find and Fix Mistakes](/cpp/functions/practice-and-progress/find-fix-mistakes) | Identify and correct common function errors. |
+| [Coding Exercises](/cpp/functions/practice-and-progress/coding-exercises.md) | Write programs using functions. |
+| [Review Questions](/cpp/functions/practice-and-progress/review-questions.md) | Review Questions |
 
+<a id="pointers"></a>
 
+## **6. Pointer Practice and Progress**
+
+Practice pointer concepts through quizzes, output tracing, debugging, coding exercises, and review questions.
+
+| Practice Activity | Description |
+|---|---|
+| [Multiple Choice Questions (MCQs)](/cpp/pointers/practice-and-progress/mcqs) | Test your understanding of pointer declarations, addresses, dereferencing, and pointer arithmetic. |
+| [Output Practice](/cpp/pointers/practice-and-progress/output-practice) | Trace pointer code and predict the values it prints. |
+| [Find and Fix Mistakes](/cpp/pointers/practice-and-progress/find-fix-mistakes) | Identify and correct common pointer errors, including invalid and uninitialized pointers. |
+| [Coding Exercises](/cpp/pointers/practice-and-progress/coding-exercises) | Write C++ programs using pointers, arrays, pointer arithmetic, and dynamic memory. |
+| [Review Questions](/cpp/pointers/practice-and-progress/review-questions) | Review key ideas about addresses, dereferencing, null pointers, arrays, and memory management. |

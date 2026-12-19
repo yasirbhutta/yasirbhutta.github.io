@@ -702,7 +702,19 @@ Output:
 | Expecting pass by value to modify original variable                              | Understand that it modifies a copy |
 | Using a variable before declaration                                              | Declare it before use              |
 
-# **21. Lecture Summary**
+## **21. Functions Practice and Progress**
+
+Practice function declaration, definition, parameters, arguments, and return values.
+
+| Practice Activity | Description |
+|---|---|
+| [Multiple Choice Questions (MCQs)](/cpp/functions/practice-and-progress/mcqs.md) |Test your understanding of functions.|
+| [Output Practice](/cpp/functions/practice-and-progress/output-practice) | Trace function code and predict the values it prints. |
+| [Find and Fix Mistakes](/cpp/functions/practice-and-progress/find-fix-mistakes) | Identify and correct common function errors. |
+| [Coding Exercises](/cpp/functions/practice-and-progress/coding-exercises.md) | Write programs using functions. |
+| [Review Questions](/cpp/functions/practice-and-progress/review-questions.md) | Review Questions |
+
+# **22. Lecture Summary**
 
 | Topic               | Key concept                                 |
 | ------------------- | ------------------------------------------- |
@@ -716,3 +728,9 @@ Output:
 | Pass by reference   | Parameter refers to the original variable   |
 | `&`                 | Reference declarator in a parameter         |
 
+## 📘 **Related Topics**
+
+- [Introduction to Functions in C++](/cpp/docs/functions/intro-functions.md)
+- [Function Parameters and Return Values in C++](/cpp/docs/functions/function-parameters-return-values.md)
+- [Function Prototypes, Variable Scope and Parameter Passing](/cpp/docs/functions/prototypes-scope-parameter-passing.md)
+- [Advanced C++ Functions: Default Arguments, Overloading and Recursion](/cpp/docs/functions/default-arguments-overloading-recursion.md)

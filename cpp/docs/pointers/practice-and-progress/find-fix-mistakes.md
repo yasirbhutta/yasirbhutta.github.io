@@ -45,3 +45,20 @@ std::cout << *pointer;
 3. Check `if (pointer != nullptr)` before dereferencing. In this snippet there is no object for the pointer to access, so simply skip the dereference.
 
 </details>
+
+## **Pointer Practice and Progress**
+
+Practice pointer concepts through quizzes, output tracing, debugging, coding exercises, and review questions.
+
+| Practice Activity | Description |
+|---|---|
+| [Multiple Choice Questions (MCQs)](/cpp/pointers/practice-and-progress/mcqs) | Test your understanding of pointer declarations, addresses, dereferencing, and pointer arithmetic. |
+| [Output Practice](/cpp/pointers/practice-and-progress/output-practice) | Trace pointer code and predict the values it prints. |
+| [Find and Fix Mistakes](/cpp/pointers/practice-and-progress/find-fix-mistakes) | Identify and correct common pointer errors, including invalid and uninitialized pointers. |
+| [Coding Exercises](/cpp/pointers/practice-and-progress/coding-exercises) | Write C++ programs using pointers, arrays, pointer arithmetic, and dynamic memory. |
+| [Review Questions](/cpp/pointers/practice-and-progress/review-questions) | Review key ideas about addresses, dereferencing, null pointers, arrays, and memory management. |
+
+## 📘 **Related Topics**
+
+- [C++ Pointers Tutorial: Memory, Dereferencing, and Pointer Arithmetic](/cpp/pointers/index.md)
+- [Lab: Pointers in C++](/cpp/pointers/pointer-lab1.md)

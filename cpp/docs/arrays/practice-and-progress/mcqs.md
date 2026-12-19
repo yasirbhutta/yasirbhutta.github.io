@@ -5,23 +5,12 @@ description: "Check your understanding of C++ two-dimensional arrays, indexing, 
 keywords: C++ two-dimensional arrays quiz, C++ 2D array questions, C++ array indexing, nested loops quiz, C++ arrays MCQ
 ---
 
-# **12. Quick Knowledge Check**
+## 1. What does a two-dimensional array store?
 
-**Test your understanding**
-
-0 / 5 answered
-
-**Q1. What does a two-dimensional array store?**
-
-A. Only one value
-
-B. Values in rows and columns
-
-C. Different data types in one element
-
-D. Only characters
-
-Check answer
+- A. Only one value
+- B. Values in rows and columns
+- C. Different data types in one element
+- D. Only characters
 
 **Q2. What is the first element of int arr[3][4]?**
 
@@ -82,3 +71,8 @@ In this lesson, we learned:
 - How to access individual elements using row and column indexes.
 - How to use nested loops to input and display array elements.
 - How to solve real-world problems using 2D arrays.
+
+## 📘 **Related Topics**
+
+- [C++ One-Dimensional Arrays — Syntax & Examples](/cpp/arrays/cpp-arrays)
+- [wo-Dimensional Arrays: Declaration, Initialization, and Accessing Elements](/cpp/arrays/two-dimensional-arrays.md)

@@ -60,3 +60,8 @@ destination = source;
 4. Copy the elements in a loop, for example: `for (int i = 0; i < 3; i++) destination[i] = source[i];`.
 
 </details>
+
+## 📘 **Related Topics**
+
+- [C++ One-Dimensional Arrays — Syntax & Examples](/cpp/arrays/cpp-arrays)
+- [wo-Dimensional Arrays: Declaration, Initialization, and Accessing Elements](/cpp/arrays/two-dimensional-arrays.md)

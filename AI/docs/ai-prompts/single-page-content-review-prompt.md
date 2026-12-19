@@ -289,6 +289,51 @@ Do not:
 
 Ensure that the updated page renders correctly in the existing Next.js application.
 
+## Mandatory Learning Approach for Every Code Example
+
+Apply the following three-step teaching approach to **ALL code examples** in the article. Do not limit this approach to selected or important examples.
+
+**1. Understand**
+
+- Explain the programming concept demonstrated by the example.
+- Describe its purpose and why it is used.
+- Explain the important programming concepts, statements, variables, functions, and logic involved.
+- Explain relevant terminology in simple English.
+- Connect the concept with practical programming scenarios where appropriate.
+
+**2. Analyze**
+
+- Provide a complete, working code example.
+- Explain the code line by line or in meaningful logical blocks.
+- Describe the purpose of important statements and expressions.
+- Show the expected output.
+- Explain how the program executes step by step.
+- Trace important variable values and changes during execution where relevant.
+- Explain memory allocation, addresses, references, pointers, or data structures where relevant to the topic.
+- Highlight common mistakes and explain why they occur.
+- Ensure the code and output are technically correct.
+
+**3. Modify**
+
+- Create a modified version of the original code example.
+- Change values, conditions, statements, functions, inputs, or logic to demonstrate different behavior.
+- Explain exactly what was changed and why.
+- Show the complete modified code and its expected output.
+- Explain how and why the program's behavior changed.
+- Where appropriate, provide an additional modification challenge for students to solve independently.
+- Encourage students to experiment with further modifications.
+
+**Important Requirements:**
+
+- Every code example must follow the **Understand → Analyze → Modify** approach.
+- Do not skip any of the three steps.
+- Preserve the original learning objective of each example.
+- Keep explanations simple and beginner-friendly.
+- Ensure all original and modified code examples are valid and tested where execution is available.
+- Do not invent program outputs.
+- Make modifications meaningful and educational rather than changing only variable names or formatting.
+- Progress from simple modifications to more challenging variations where appropriate.
+
 ## 13. Final Validation
 
 After making changes:

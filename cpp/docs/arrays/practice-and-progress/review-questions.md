@@ -19,3 +19,8 @@ Answer in your own words or use a short C++ example where appropriate.
 8. Why does assigning one built-in array directly to another with `=` not copy all its elements?
 9. What is the difference between a one-dimensional and a two-dimensional array?
 10. When an array is passed as a function parameter, why should its length usually be passed separately?
+
+## 📘 **Related Topics**
+
+- [C++ One-Dimensional Arrays — Syntax & Examples](/cpp/arrays/cpp-arrays)
+- [wo-Dimensional Arrays: Declaration, Initialization, and Accessing Elements](/cpp/arrays/two-dimensional-arrays.md)

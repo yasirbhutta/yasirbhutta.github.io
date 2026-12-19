@@ -326,15 +326,24 @@ This makes the program organized and easier to understand.
 | Writing function definition inside `main()`              | Define ordinary functions outside `main()`      |
 
 
-**Question 1:** What is a function?
+## **11. Functions Practice and Progress**
 
-**Question 2:** Why do programmers use functions?
+Practice function declaration, definition, parameters, arguments, and return values.
 
-**Question 3:** What is the difference between a function definition and a function call?
+| Practice Activity | Description |
+|---|---|
+| [Multiple Choice Questions (MCQs)](/cpp/functions/practice-and-progress/mcqs.md) |Test your understanding of functions.|
+| [Output Practice](/cpp/functions/practice-and-progress/output-practice) | Trace function code and predict the values it prints. |
+| [Find and Fix Mistakes](/cpp/functions/practice-and-progress/find-fix-mistakes) | Identify and correct common function errors. |
+| [Coding Exercises](/cpp/functions/practice-and-progress/coding-exercises.md) | Write programs using functions. |
+| [Review Questions](/cpp/functions/practice-and-progress/review-questions.md) | Review Questions |
 
-**Question 4:** Does a function execute automatically when it is defined?
 
-**Question 5:** Can we call the same function multiple times?
+## 📘 **Related Topics**
+
+- [Function Parameters and Return Values in C++](/cpp/docs/functions/function-parameters-return-values.md)
+- [Function Prototypes, Variable Scope and Parameter Passing](/cpp/docs/functions/prototypes-scope-parameter-passing.md)
+- [Advanced C++ Functions: Default Arguments, Overloading and Recursion](/cpp/docs/functions/default-arguments-overloading-recursion.md)
 
 ## **12. Practical lab exercises**
 
