@@ -27,7 +27,7 @@ After this lesson, you will be able to:
 
 ## How Variables Work
 
-In Python, an assignment binds a name to an object. A name is not a box that permanently contains a value: a name can be rebound to another object, and multiple names can refer to one object.[1]
+When you assign a value, Python links the name to an object. An object is a value Python can work with, such as the number `20`, the text `"Amina"`, or a list like `["book", "pen"]`. Each object has a type that tells Python what kind of value it is and what operations it supports. You can later link a name to a different object, or use two names for the same object.[1]
 
 ### Example 1: Assigning and Reassigning Names
 
