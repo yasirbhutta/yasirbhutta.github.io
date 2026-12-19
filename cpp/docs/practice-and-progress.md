@@ -86,15 +86,17 @@ Practice using one-dimensional and two-dimensional arrays with loops through the
 
 <a id="functions"></a>
 
-## 5. Functions
+## **5. Functions Practice and Progress**
 
 Practice function declaration, definition, parameters, arguments, and return values.
 
 | Practice Activity | Description |
 |---|---|
-| [Multiple Choice Questions (MCQs)](./functions/practice-and-progress/mcqs.md) |Test your understanding of functions.|
-| [Coding Exercises](./functions/practice-and-progress/coding-exercises.md) | Write programs using functions. |
-| [Review Questions](./functions/practice-and-progress/review-questions.md) | Review Questions |
+| [Multiple Choice Questions (MCQs)](/cpp/functions/practice-and-progress/mcqs.md) |Test your understanding of functions.|
+| [Output Practice](/cpp/functions/practice-and-progress/output-practice) | Trace function code and predict the values it prints. |
+| [Find and Fix Mistakes](/cpp/functions/practice-and-progress/find-fix-mistakes) | Identify and correct common function errors. |
+| [Coding Exercises](/cpp/functions/practice-and-progress/coding-exercises.md) | Write programs using functions. |
+| [Review Questions](/cpp/functions/practice-and-progress/review-questions.md) | Review Questions |
 
 <a id="pointers"></a>
 

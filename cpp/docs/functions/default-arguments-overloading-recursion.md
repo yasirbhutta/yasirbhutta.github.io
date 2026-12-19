@@ -386,7 +386,7 @@ Important:
 
 **C++ Program:**
 
-```
+```cpp
 #include <iostream>
 using namespace std;
 
@@ -431,7 +431,7 @@ We restrict the input to 12 because larger factorials can exceed the storage cap
 
 The function works as follows:
 
-```
+```cpp
 factorial(4)
     = 4 * factorial(3)
     = 4 * 3 * factorial(2)
@@ -476,7 +476,7 @@ Iteration means repeating instructions using loops such as `for` and `while`.
 
 Using a loop:
 
-```
+```cpp
 for (int i = 1; i <= 5; i++)
 {
     cout << i << endl;
@@ -485,7 +485,7 @@ for (int i = 1; i <= 5; i++)
 
 Using recursion:
 
-```
+```cpp
 void count(int n)
 {
     if (n > 5)
@@ -508,6 +508,18 @@ Both approaches produce the same output.
 5. Trying to overload functions by changing only the return type.
 6. Calling a recursive function with an invalid input.
 7. Ignoring possible integer overflow in factorial calculations.
+
+## **11. Functions Practice and Progress**
+
+Practice function declaration, definition, parameters, arguments, and return values.
+
+| Practice Activity | Description |
+|---|---|
+| [Multiple Choice Questions (MCQs)](/cpp/functions/practice-and-progress/mcqs.md) |Test your understanding of functions.|
+| [Output Practice](/cpp/functions/practice-and-progress/output-practice) | Trace function code and predict the values it prints. |
+| [Find and Fix Mistakes](/cpp/functions/practice-and-progress/find-fix-mistakes) | Identify and correct common function errors. |
+| [Coding Exercises](/cpp/functions/practice-and-progress/coding-exercises.md) | Write programs using functions. |
+| [Review Questions](/cpp/functions/practice-and-progress/review-questions.md) | Review Questions |
 
 ## **8. Programming Exercises**
 
@@ -670,7 +682,7 @@ C. A simple while loop
 
 D. An if statement
 
-Submit Answers
+
 
 ## **11. Lecture Summary**
 
@@ -688,3 +700,9 @@ In this lecture, we learned three important concepts:
 - Function overloading allows similar operations to use the same function name.
 - Every recursive function must have a base case.
 - Recursion and loops can solve many of the same problems.
+
+## 📘 **Related Topics**
+
+- [Introduction to Functions in C++](/cpp/docs/functions/intro-functions.md)
+- [Function Parameters and Return Values in C++](/cpp/docs/functions/function-parameters-return-values.md)
+- [Function Prototypes, Variable Scope and Parameter Passing](/cpp/docs/functions/prototypes-scope-parameter-passing.md)

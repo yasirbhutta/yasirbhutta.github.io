@@ -15,21 +15,35 @@ keywords: C++ function review questions, C++ parameters and arguments, C++ retur
 8. Can a function return a Boolean value?
 9. What happens after a function returns a value?
 10. What is the difference between `cout` and `return`?
+11. What is a function prototype?
+12. Why do we use function prototypes?
+13. Differentiate between declaration and definition.
+14. What is variable scope?
+15. What is a local variable?
+16. What is a global variable?
+17. Differentiate between scope and lifetime.
+18. What is parameter passing?
+19. Explain pass by value.
+20. Explain pass by reference.
+21. What is the purpose of the `&` operator in a reference parameter?
+22. Why does pass by value not modify the original variable?
+23. What is the difference between pass by value and pass by reference?
 
-# **Part 7: Assessment**
+## **Functions Practice and Progress**
 
-## **21. Short Questions**
+Practice function declaration, definition, parameters, arguments, and return values.
 
-1. What is a function prototype?
-2. Why do we use function prototypes?
-3. Differentiate between declaration and definition.
-4. What is variable scope?
-5. What is a local variable?
-6. What is a global variable?
-7. Differentiate between scope and lifetime.
-8. What is parameter passing?
-9. Explain pass by value.
-10. Explain pass by reference.
-11. What is the purpose of the `&` operator in a reference parameter?
-12. Why does pass by value not modify the original variable?
-13. What is the difference between pass by value and pass by reference?
+| Practice Activity | Description |
+|---|---|
+| [Multiple Choice Questions (MCQs)](/cpp/functions/practice-and-progress/mcqs.md) |Test your understanding of functions.|
+| [Output Practice](/cpp/functions/practice-and-progress/output-practice) | Trace function code and predict the values it prints. |
+| [Find and Fix Mistakes](/cpp/functions/practice-and-progress/find-fix-mistakes) | Identify and correct common function errors. |
+| [Coding Exercises](/cpp/functions/practice-and-progress/coding-exercises.md) | Write programs using functions. |
+| [Review Questions](/cpp/functions/practice-and-progress/review-questions.md) | Review Questions |
+
+## 📘 **Related Topics**
+
+- [Introduction to Functions in C++](/cpp/docs/functions/intro-functions.md)
+- [Function Parameters and Return Values in C++](/cpp/docs/functions/function-parameters-return-values.md)
+- [Function Prototypes, Variable Scope and Parameter Passing](/cpp/docs/functions/prototypes-scope-parameter-passing.md)
+- [Advanced C++ Functions: Default Arguments, Overloading and Recursion](/cpp/docs/functions/default-arguments-overloading-recursion.md)

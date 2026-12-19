@@ -654,8 +654,11 @@ Displays A for Absent.
 
 **Important:** Always use valid row and column indexes. For an array declared as `int arr[3][4]`, valid row indexes are 0–2 and valid column indexes are 0–3.
 
+## 📘 **Related Topics**
 
-### **References and Bibliography**
+- [C++ One-Dimensional Arrays — Syntax & Examples](/cpp/arrays/cpp-arrays)
+
+## **References and Bibliography**
 
 - [1] cppreference.com, “Arrays,” *C++ Reference*. [Online]. Available: [https://en.cppreference.com/w/cpp/language/array](https://en.cppreference.com/w/cpp/language/array). [Accessed: Nov. 29, 2026].
 

@@ -1405,8 +1405,11 @@ for more detail about `Array Length`, see [C++ Array Length — How to Get Array
 
 ## 📘 **Related Topics**
 
-- [C++ Array Length — How to Get Array Size with sizeof & std::size](array-length.md)
-- [C++ Structures (struct) — Definition, Initialization & Best Practices](cpp-structures.md)
+- [C++ Array Length — How to Get Array Size with sizeof & std::size](array-length)
+- [C++ Structures (struct) — Definition, Initialization & Best Practices](cpp-structures)
+- [C++ One-Dimensional Arrays — Syntax & Examples](/cpp/arrays/cpp-arrays)
+- [wo-Dimensional Arrays: Declaration, Initialization, and Accessing Elements](/cpp/arrays/two-dimensional-arrays)
+- [Introduction to Functions in C++](/cpp/docs/functions/intro-functions)
 
 ## References
 

@@ -1,8 +1,8 @@
 ---
 layout: page
-title: "Pointers in C++"
+title: "C++ Pointers Tutorial: Memory, Dereferencing, and Pointer Arithmetic"
 description: "Learn C++ pointers, memory addresses, dereferencing, pointer arithmetic, arrays, functions, and dynamic memory with beginner-friendly examples and practice activities."
-keywords: C++ for loop, for loop in C++, C++ loops for beginners, C++ tutorial, C++ programming basics, beginner C++ exercises, loop syntax in C++, counting loops in C++, C++ repetition structure, programming fundamentals
+keywords: C++ pointers, pointers in C++, C++ pointer tutorial, pointer declaration and initialization, memory addresses in C++, dereferencing pointers, pointer arithmetic, pointers and arrays, pointers in functions, dynamic memory allocation in C++, C++ pointer exercises
 ---
 
 ## **Learning Outcomes**

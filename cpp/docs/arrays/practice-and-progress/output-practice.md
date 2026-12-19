@@ -13,7 +13,7 @@ Trace each program by hand and write its exact output. Assume the input shown in
 
 ```cpp
 int values[4] = {3, 6, 9, 12};
-std::cout << values[0] << " " << values[3];
+cout << values[0] << " " << values[3];
 ```
 
 ## Question 2: Updating an Element
@@ -21,7 +21,7 @@ std::cout << values[0] << " " << values[3];
 ```cpp
 int values[3] = {2, 4, 6};
 values[1] = values[1] + 5;
-std::cout << values[1];
+cout << values[1];
 ```
 
 ## Question 3: Looping Through an Array
@@ -61,4 +61,9 @@ std::cout << grid[1][0];
 5. `3`
 
 </details>
+
+## 📘 **Related Topics**
+
+- [C++ One-Dimensional Arrays — Syntax & Examples](/cpp/arrays/cpp-arrays)
+- [wo-Dimensional Arrays: Declaration, Initialization, and Accessing Elements](/cpp/arrays/two-dimensional-arrays.md)
 
