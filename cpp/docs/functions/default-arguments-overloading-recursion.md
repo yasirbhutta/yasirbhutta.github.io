@@ -703,6 +703,6 @@ In this lecture, we learned three important concepts:
 
 ## 📘 **Related Topics**
 
-- [Introduction to Functions in C++](/cpp/docs/functions/intro-functions.md)
-- [Function Parameters and Return Values in C++](/cpp/docs/functions/function-parameters-return-values.md)
-- [Function Prototypes, Variable Scope and Parameter Passing](/cpp/docs/functions/prototypes-scope-parameter-passing.md)
+- [Introduction to Functions in C++](/cpp/functions/intro-functions)
+- [Function Parameters and Return Values in C++](/cpp/functions/function-parameters-return-values)
+- [Function Prototypes, Variable Scope and Parameter Passing](/cpp/functions/prototypes-scope-parameter-passing)

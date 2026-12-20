@@ -1,19 +1,20 @@
 ---
 layout: page
 title: "C++ Array Coding Exercises — Practice Problems and Solutions"
-description: "Practice C++ one-dimensional array concepts with coding exercises on sizeof(), even-number filtering, reverse copying, loops, and array element access."
-keywords: C++ array coding exercises, C++ array practice problems, one-dimensional array exercises, C++ array examples, sizeof array exercise, copy array elements C++, reverse array C++, even numbers array C++, beginner C++ arrays
+description: "Practice C++ one-dimensional and two-dimensional arrays with exercises on indexing, loops, array length, copying, and matrix calculations."
+keywords: C++ array coding exercises, one-dimensional array exercises, two-dimensional array exercises, array length, matrix practice, array copying
 ---
 
 ## Contents
 
-- [C++ One-Dimensional Arrays — Coding Exercises](#cpp-arrays)
+- [One-Dimensional Arrays](#cpp-arrays)
+- [Two-Dimensional Arrays](#cpp-2d-arrays)
   
 <a id="cpp-arrays"></a>
 
-# Section 1: `C++ One-Dimensional Arrays`  
+## One-Dimensional Arrays
 
-## Problem Statement 1: Copying Even Numbers into a Second Array
+### Problem Statement 1: Copy Even Numbers into a Second Array
 
 **Exercise ID:** `ARR-COD-030`
 
@@ -39,7 +40,7 @@ Write a C++ program that stores 10 integers in the first array. Copy only the ev
 - Use a separate variable to track the number of even numbers copied.
 - Display only the even numbers stored in the second array.
 
-## Problem Statement 2:  Copying Array Elements in Reverse Order
+### Problem Statement 2: Copy Array Elements in Reverse Order
 
 Write a C++ program that stores 7 integers in the first array and copies all its elements into a second array in reverse order.
 
@@ -63,7 +64,9 @@ Write a C++ program that stores 7 integers in the first array and copies all its
 
 <a id="cpp-2d-arrays"></a>
   
-# Section 2: `C++ Two-Dimensional Arrays` 
+## Two-Dimensional Arrays
+
+### Basic Matrix Input and Display
 
 **Problem Statement 3: Display a 3 × 3 Matrix**
 
@@ -83,9 +86,7 @@ Write a C++ program to declare and initialize a 3 × 3 integer array and display
 - Use nested `for` loops.
 - Display the elements in rows and columns.
 
-### **Beginner**
-
-**Problem Statement 2: Input and Display a Matrix**
+**Problem Statement 4: Input and Display a Matrix**
 
 Write a C++ program that takes nine integers from the user, stores them in a 3 × 3 matrix, and displays the matrix.
 
@@ -104,9 +105,9 @@ Write a C++ program that takes nine integers from the user, stores them in a 3 �
 - Use nested `for` loops for output.
 - Display the matrix in proper row and column format.
 
-### **Intermediate**
+### Matrix Calculations
 
-**Problem Statement 3: Calculate the Sum of All Elements**
+**Problem Statement 5: Calculate the Sum of All Elements**
 
 Write a C++ program to input a 3 × 3 matrix and calculate the sum of all its elements.
 
@@ -125,7 +126,7 @@ Write a C++ program to input a 3 × 3 matrix and calculate the sum of all its el
 - Use an accumulator variable to calculate the sum.
 - Display the total sum.
 
-**Problem Statement 4: Calculate Row-wise Sum**
+**Problem Statement 6: Calculate Row-Wise Sums**
 
 Write a C++ program to input a 3 × 4 matrix and calculate the sum of each row separately.
 
@@ -146,9 +147,9 @@ Write a C++ program to input a 3 × 4 matrix and calculate the sum of each row s
 - Calculate the sum of each row separately.
 - Display the three row-wise sums.
 
-### **Real-World Application**
+### Real-World Matrix Applications
 
-**Problem Statement 5: Monthly Sales Record**
+**Problem Statement 7: Monthly Sales Record**
 
 A shop maintains the sales records of four products for three months.
 
@@ -172,7 +173,7 @@ Write a C++ program to store and display the sales of each product and calculate
 - Calculate the total sales for all products.
 - Display the results clearly.
 
-**Problem Statement 6: Student Marks Management System**
+**Problem Statement 8: Student Marks Management System**
 
 A teacher wants to maintain the marks of five students in four subjects.
 

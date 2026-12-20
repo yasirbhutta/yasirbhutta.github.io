@@ -341,9 +341,9 @@ Practice function declaration, definition, parameters, arguments, and return val
 
 ## 📘 **Related Topics**
 
-- [Function Parameters and Return Values in C++](/cpp/docs/functions/function-parameters-return-values.md)
-- [Function Prototypes, Variable Scope and Parameter Passing](/cpp/docs/functions/prototypes-scope-parameter-passing.md)
-- [Advanced C++ Functions: Default Arguments, Overloading and Recursion](/cpp/docs/functions/default-arguments-overloading-recursion.md)
+- [Function Parameters and Return Values in C++](/cpp/functions/function-parameters-return-values.md)
+- [Function Prototypes, Variable Scope and Parameter Passing](/cpp/functions/prototypes-scope-parameter-passing.md)
+- [Advanced C++ Functions: Default Arguments, Overloading and Recursion](/cpp/functions/default-arguments-overloading-recursion.md)
 
 ## **12. Practical lab exercises**
 

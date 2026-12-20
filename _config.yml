@@ -15,6 +15,7 @@ plugins:
 - jekyll-remote-theme
 - jekyll-seo-tag
 - jekyll-sitemap
+- jekyll-redirect-from
 exclude:
 - dev-posts
 - archive

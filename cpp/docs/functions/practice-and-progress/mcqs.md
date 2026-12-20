@@ -9,6 +9,8 @@ keywords: C++ functions quiz, C++ function MCQs, C++ parameters and arguments, C
 
 **Select the best answer.**
 
+## Function Basics and Syntax
+
 **1. In **`void display(int num)`**, what is **`num`**?**
 
 - A) Argument
@@ -37,14 +39,14 @@ keywords: C++ functions quiz, C++ function MCQs, C++ parameters and arguments, C
 - C) `bool`
 - D) `char`
 
-**6. What is the output of **`return 5 + 3`**?**
+**5. What is the output of **`return 5 + 3`**?**
 
 - A) 5
 - B) 3
 - C) 8
 - D) 53
 
-**7. Which statement is correct about **`cout`**?**
+**6. Which statement is correct about **`cout`**?**
 
 - A) It returns a value to `main()`.
 - B) It displays information.
@@ -53,35 +55,35 @@ keywords: C++ functions quiz, C++ function MCQs, C++ parameters and arguments, C
 
 <!-- ### **Basic Concepts of Functions** -->
 
-**8. Which keyword is used when a function does not return any value?**
+**7. Which keyword is used when a function does not return any value?**
 
 - A) `int`
 - B) `void`
 - C) `return`
 - D) `float`
 
-**9. What is the main purpose of a function in C++?**
+**8. What is the main purpose of a function in C++?**
 
 - A) To increase program size
 - B) To divide a program into reusable parts
 - C) To remove variables
 - D) To stop program execution
 
-**10. Which of the following is a valid function declaration?**
+**9. Which of the following is a valid function declaration?**
 
 - A) `int calculate;`
 - B) `function calculate();`
 - C) `int calculate();`
 - D) `calculate int();`
 
-**11. What is a function call?**
+**10. What is a function call?**
 
 - A) Defining a variable
 - B) Executing a function
 - C) Declaring a header file
 - D) Creating a loop
 
-**12. Which part of a function specifies the type of value it returns?**
+**11. Which part of a function specifies the type of value it returns?**
 
 - A) Function name
 - B) Parameter
@@ -91,28 +93,30 @@ keywords: C++ functions quiz, C++ function MCQs, C++ parameters and arguments, C
 <!-- ### **Parameters and Arguments** -->
 
 
-**13. What are the values passed to a function called?**
+## Parameters, Arguments, and Return Values
+
+**12. What are the values passed to a function called?**
 
 - A) Parameters
 - B) Arguments
 - C) Return types
 - D) Operators
 
-**14. Which function accepts two integer parameters?**
+**13. Which function accepts two integer parameters?**
 
 - A) `void add()`
 - B) `void add(int a, int b)`
 - C) `int add`
 - D) `add(int)`
 
-**15. What happens if a function requires two arguments but is called with only one?**
+**14. What happens if a function requires two arguments but is called with only one?**
 
 - A) The program automatically adds zero
 - B) The function executes normally
 - C) A compilation error occurs
 - D) The function returns zero
 
-**16. Which statement correctly calls the function **`display()`**?**
+**15. Which statement correctly calls the function **`display()`**?**
 
 - A) `void display;`
 - B) `call display;`
@@ -121,21 +125,21 @@ keywords: C++ functions quiz, C++ function MCQs, C++ parameters and arguments, C
 
 <!-- ### **Return Types and Return Statements** -->
 
-**17. Which return type is suitable for a function that returns a decimal value?**
+**16. Which return type is suitable for a function that returns a decimal value?**
 
 - A) `void`
 - B) `double`
 - C) `char`
 - D) `bool`
 
-**18. What does the **`return`** statement do?**
+**17. What does the **`return`** statement do?**
 
 - A) Repeats a function
 - B) Sends a value back to the calling function
 - C) Declares a variable
 - D) Displays output
 
-**19. What is the output of the following function?**
+**18. What is the output of the following function?**
 
 ```cpp
 int calculate()
@@ -149,7 +153,7 @@ int calculate()
 - C) 15
 - D) 105
 
-**20. Which function correctly returns the square of a number?**
+**19. Which function correctly returns the square of a number?**
 
 - A) `void square(int n) { return n * n; }`
 - B) `int square(int n) { return n * n; }`
@@ -158,35 +162,35 @@ int calculate()
 
 <!-- ### **Types of Functions** -->
 
-**21. Which function receives no parameters and returns no value?**
+**20. Which function receives no parameters and returns no value?**
 
 - A) `int display(int x)`
 - B) `void display()`
 - C) `int display()`
 - D) `void display(int x)`
 
-**22. Which function receives parameters but does not return a value?**
+**21. Which function receives parameters but does not return a value?**
 
 - A) `void display(int x)`
 - B) `int display()`
 - C) `void display()`
 - D) `int display(int x)`
 
-**23. Which function receives no parameters but returns a value?**
+**22. Which function receives no parameters but returns a value?**
 
 - A) `void getNumber(int x)`
 - B) `int getNumber()`
 - C) `void getNumber()`
 - D) `int getNumber(int x)`
 
-**24. Which function receives parameters and returns a value?**
+**23. Which function receives parameters and returns a value?**
 
 - A) `void show()`
 - B) `int getNumber()`
 - C) `void show(int x)`
 - D) `int calculate(int x)`
 
-**25. Which of the following functions can return a calculated result to **`main()`**?**
+**24. Which of the following functions can return a calculated result to **`main()`**?**
 
 - A) `void display()`
 - B) `void show(int x)`
@@ -195,14 +199,16 @@ int calculate()
 
 <!-- ### **Function Prototypes and Scope** -->
 
-**26. What happens to a local variable when its function finishes execution?**
+## Scope, Prototypes, and Advanced Functions
+
+**25. What happens to a local variable when its function finishes execution?**
 
 - A) It becomes global
 - B) It remains permanently available
 - C) Its lifetime ends
 - D) It is automatically returned to `main()`
 
-**27. What is the output of the following program?**
+**26. What is the output of the following program?**
 
 ```cpp
 #include <iostream>
@@ -225,7 +231,7 @@ int main()
 - C) 10
 - D) 46
 
-**28. What is function overloading in C++?**
+**27. What is function overloading in C++?**
 
 - A) Defining multiple functions with the same name but different parameter lists
 - B) Calling a function repeatedly
@@ -233,21 +239,23 @@ int main()
 - D) Returning multiple values from a function
 
 
-**29. Which symbol is used to declare a reference parameter in C++?**
+**28. Which symbol is used to declare a reference parameter in C++?**
 
 - A) `*`
 - B) `#`
 - C) `&`
 - D) `%`
 
-**30. What is recursion in C++?**
+**29. What is recursion in C++?**
 
 - A) A function calling itself
 - B) A function calling another program
 - C) A variable calling a function
 - D) A function without parameters
 
-**Q1. What is the purpose of a function prototype?**
+## Prototypes, Scope, and Parameter Passing
+
+**30. What is the purpose of a function prototype?**
 
 A. To execute a function
 
@@ -257,7 +265,7 @@ C. To declare a variable
 
 D. To stop program execution
 
-**Q2. Which statement is a valid function prototype?**
+**31. Which statement is a valid function prototype?**
 
 A. int add(int a, int b)
 
@@ -267,7 +275,7 @@ C. add(int, int);
 
 D. void add(int, int)
 
-**Q3. Where is a local variable declared?**
+**32. Where is a local variable declared?**
 
 A. Outside all functions
 
@@ -277,7 +285,7 @@ C. Only in header files
 
 D. Only in main()
 
-**Q4. What is a global variable?**
+**33. What is a global variable?**
 
 A. A variable declared inside a loop
 
@@ -287,7 +295,7 @@ C. A variable declared outside all functions
 
 D. A function parameter
 
-**Q5. What is passed in pass by value?**
+**34. What is passed in pass by value?**
 
 A. Original variable itself
 
@@ -297,7 +305,7 @@ C. A global variable
 
 D. A function prototype
 
-**Q6. Which parameter uses pass by reference?**
+**35. Which parameter uses pass by reference?**
 
 A. int x
 
@@ -307,7 +315,7 @@ C. int &x
 
 D. void x
 
-**Q7. What happens when a pass-by-value parameter is modified?**
+**36. What happens when a pass-by-value parameter is modified?**
 
 A. Original variable always changes
 
@@ -317,7 +325,7 @@ C. Program stops
 
 D. Function is deleted
 
-**Q8. What happens when a pass-by-reference parameter is modified?**
+**37. What happens when a pass-by-reference parameter is modified?**
 
 A. Only a copy changes
 
@@ -327,7 +335,7 @@ C. No variable changes
 
 D. The function returns void
 
-**Q9. What is the output after calling update(a) if a is 10 and update takes int &x and adds 5?**
+**38. What is the output after calling update(a) if a is 10 and update takes int &x and adds 5?**
 
 A. 10
 
@@ -337,7 +345,7 @@ C. 15
 
 D. 0
 
-**Q10. Which concept is used to swap original variables inside a function?**
+**39. Which concept is used to swap original variables inside a function?**
 
 A. Pass by value
 
@@ -346,6 +354,16 @@ B. Pass by reference
 C. Function prototype only
 
 D. Local variable only
+
+<details>
+<summary>Show answers</summary>
+
+1. B  2. B  3. C  4. C  5. C  6. B  7. B  8. B  9. C  10. B<br>
+11. C  12. B  13. B  14. C  15. C  16. B  17. B  18. C  19. B  20. B<br>
+21. A  22. B  23. D  24. C  25. C  26. C  27. A  28. C  29. A  30. B<br>
+31. B  32. B  33. C  34. B  35. C  36. B  37. B  38. C  39. B
+
+</details>
 
 ## **Functions Practice and Progress**
 
@@ -361,9 +379,9 @@ Practice function declaration, definition, parameters, arguments, and return val
 
 ## 📘 **Related Topics**
 
-- [Introduction to Functions in C++](/cpp/docs/functions/intro-functions.md)
-- [Function Parameters and Return Values in C++](/cpp/docs/functions/function-parameters-return-values.md)
-- [Function Prototypes, Variable Scope and Parameter Passing](/cpp/docs/functions/prototypes-scope-parameter-passing.md)
-- [Advanced C++ Functions: Default Arguments, Overloading and Recursion](/cpp/docs/functions/default-arguments-overloading-recursion.md)
+- [Introduction to Functions in C++](/cpp/functions/intro-functions.md)
+- [Function Parameters and Return Values in C++](/cpp/functions/function-parameters-return-values.md)
+- [Function Prototypes, Variable Scope and Parameter Passing](/cpp/functions/prototypes-scope-parameter-passing.md)
+- [Advanced C++ Functions: Default Arguments, Overloading and Recursion](/cpp/functions/default-arguments-overloading-recursion.md)
 
 

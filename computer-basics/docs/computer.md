@@ -3,20 +3,7 @@ layout: page
 title: "What Is a Computer? Definition, Uses, and How It Works"
 description: Learn what a computer is, how it processes data, and how computers are used in education, business, healthcare, science, government, and entertainment.
 keywords: what is a computer, computer definition, computer basics, how computers process data, data and information, computer uses, information processing cycle, commands and programs, computer applications, beginner computer lesson
-author: Muhammad Yasir Bhutta
-course: computer-basics
-topic: computer
-toc: toc/computer-basics.html
-prev: /cs-301/course-contents.html
-next: /computer-basics/docs/number-systems.html
-breadcrumb:
-  - title: Computer Basics
-    url: /computer-basics/
 ---
-
-[Download PDF](https://yasirbhutta.github.io/computer-basics/docs/computer.pdf)
-
-The [updated handout](https://yasirbhutta.github.io/computer-basics/docs/computer.html) is also available online.
 
 ## Contents
 
