@@ -10,7 +10,9 @@ keywords: C++ function exercises, C++ coding exercises, C++ function parameters,
 
 <!-- # **Section 18: Beginner Exercises** -->
 
-## **Problem Statement 1: Display Student Name**
+## Function Basics and Return Values
+
+### Problem Statement 1: Display Student Name
 
 **Task:** Write a C++ program using a function named `displayName()` that receives a student's name and displays it.
 
@@ -21,7 +23,7 @@ Enter student name: Hamza
 Student Name: Hamza
 ```
 
-## **Problem Statement 2: Calculate Cube**
+### Problem Statement 2: Calculate Cube
 
 **Task:** Write a C++ program using a function named `cube()` that receives an integer and returns its cube.
 
@@ -32,7 +34,7 @@ Enter a number: 3
 Cube = 27
 ```
 
-## **Problem Statement 3: Calculate Average**
+### Problem Statement 3: Calculate Average
 
 **Task:** Write a C++ program using a function named `calculateAverage()` that receives three numbers and returns their average.
 
@@ -47,7 +49,7 @@ Average = 20
 
 <!-- # **Section 19: Intermediate Exercises** -->
 
-## **Problem Statement 4: Find Minimum**
+### Problem Statement 4: Find Minimum
 
 **Task:** Write a C++ program using a function named `findMinimum()` that receives two integers and returns the smaller value.
 
@@ -59,7 +61,7 @@ Enter second number: 8
 Minimum = 8
 ```
 
-## **Problem Statement 5: Calculate Rectangle Area**
+### Problem Statement 5: Calculate Rectangle Area
 
 **Task:** Write a C++ program using a function named `calculateArea()` that receives the length and width of a rectangle and returns its area.
 
@@ -71,7 +73,7 @@ Enter width: 5
 Area = 50
 ```
 
-## **Problem Statement 6: Check Positive, Negative or Zero**
+### Problem Statement 6: Check Positive, Negative or Zero
 
 **Task:** Write a C++ program using a function named `checkNumber()` that receives an integer and displays whether the number is positive, negative, or zero.
 
@@ -82,13 +84,13 @@ Enter a number: -5
 The number is Negative.
 ```
 
-# **Part 5: Programming Exercises**
+## Function Prototypes, Scope, and Pass by Value
 
 Try these exercises to strengthen your understanding.
 
-## **Beginner Level**
+### Beginner Level
 
-**Problem Statement 1: Function Prototype**
+#### Problem Statement 1: Function Prototype
 
 Write a C++ program that calculates the square of a number using a function prototype.
 
@@ -105,7 +107,7 @@ Requirements:
 - Use one integer parameter.
 - Use a function prototype.
 
-**Problem Statement 2: Local and Global Variables**
+#### Problem Statement 2: Local and Global Variables
 
 Write a C++ program that demonstrates the use of local and global variables.
 
@@ -121,7 +123,7 @@ Requirements:
 - Use one global variable.
 - Use one local variable.
 
-**Problem Statement 3: Pass by Value**
+#### Problem Statement 3: Pass by Value
 
 Write a function named `increase()` that receives an integer and increases its value by 10.
 
@@ -137,9 +139,9 @@ Requirements:
 - Use pass by value.
 - Use `void` return type.
 
-## **Intermediate Level**
+## Pass by Reference and Multi-Parameter Functions
 
-**Problem Statement 4: Pass by Reference**
+### Problem Statement 4: Pass by Reference
 
 Write a function named `increase()` that receives an integer by reference and increases its value by 10.
 
@@ -155,7 +157,7 @@ Requirements:
 - Use pass by reference.
 - Use the reference operator `&`.
 
-**Problem Statement 5: Swap Two Numbers**
+### Problem Statement 5: Swap Two Numbers
 
 Write a function named `swapNumbers()` that exchanges the values of two integer variables.
 
@@ -171,7 +173,7 @@ Requirements:
 - Use pass by reference.
 - Use a temporary variable.
 
-**Problem Statement 6: Calculate Total Marks**
+### Problem Statement 6: Calculate Total Marks
 
 Write a function named `calculateTotal()` that receives marks of three subjects and returns their total.
 
@@ -188,9 +190,9 @@ Requirements:
 - Use an integer return type.
 - Declare a function prototype.
 
-## **Advanced Level**
+## Applying Function Concepts
 
-**Problem Statement 7: Update Student Marks**
+### Problem Statement 7: Update Student Marks
 
 Write a function named `updateMarks()` that receives marks by reference and increases them by 5.
 
@@ -206,7 +208,7 @@ Requirements:
 - Use pass by reference.
 - Use a `void` function.
 
-**Problem Statement 8: Compare Pass by Value and Pass by Reference**
+### Problem Statement 8: Compare Pass by Value and Pass by Reference
 
 Develop a program with two separate functions:
 
