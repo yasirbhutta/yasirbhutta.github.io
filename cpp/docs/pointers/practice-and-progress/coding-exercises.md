@@ -7,7 +7,9 @@ keywords: C++ pointer exercises, C++ pointer programming practice, pointer arith
 
 These exercises are designed to assess understanding rather than memorization.
 
-**## Problem Statement 1: Display a Variable's Address**
+## Pointer Basics
+
+**Problem Statement 1: Display a Variable's Address**
 
 **Task:** Declare an integer variable named `number` with the value `25`. Display its value and memory address using the address-of operator.
 
@@ -18,7 +20,7 @@ Value: 25
 Address: 0x7ffd1234
 ```
 
-**## Problem Statement 2: Initialize an Integer Pointer**
+**Problem Statement 2: Initialize an Integer Pointer**
 
 **Task:** Declare an integer variable named `number` with the value `40`. Declare an integer pointer and initialize it with the address of `number`. Display the address stored in the pointer.
 
@@ -28,7 +30,7 @@ Address: 0x7ffd1234
 Pointer address: 0x7ffd1234
 ```
 
-**## Problem Statement 3: Read a Value Through a Pointer**
+**Problem Statement 3: Read a Value Through a Pointer**
 
 **Task:** Declare an integer variable named `marks` with the value `85`. Create a pointer to it and display the value by dereferencing the pointer.
 
@@ -38,7 +40,7 @@ Pointer address: 0x7ffd1234
 Marks: 85
 ```
 
-**## Problem Statement 4: Modify a Variable Through a Pointer**
+**Problem Statement 4: Modify a Variable Through a Pointer**
 
 **Task:** Declare an integer variable named `number` with the value `10`. Create a pointer to it, then use the pointer to change the value to `50`. Display the variable after the change.
 
@@ -48,7 +50,7 @@ Marks: 85
 Updated number: 50
 ```
 
-**## Problem Statement 5: Create Pointers to Two Variables**
+**Problem Statement 5: Create Pointers to Two Variables**
 
 **Task:** Declare two integer variables named `first` and `second`, with values `15` and `30`. Create a pointer for each variable. Display both values by dereferencing their pointers.
 
@@ -59,7 +61,9 @@ First value: 15
 Second value: 30
 ```
 
-**## Problem Statement 6: Swap Two Numbers Using Pointers**
+## Pointers and Functions
+
+**Problem Statement 6: Swap Two Numbers Using Pointers**
 
 **Task:** Declare two integer variables with values `5` and `9`. Write a function that accepts pointers to both variables and swaps their values. Display the values before and after the swap.
 
@@ -70,7 +74,7 @@ Before swap: 5 9
 After swap: 9 5
 ```
 
-**## Problem Statement 7: Modify a Variable in a Function Using a Pointer**
+**Problem Statement 7: Modify a Variable in a Function Using a Pointer**
 
 **Task:** Write a function that accepts a pointer to an integer and changes the pointed-to value to `100`. Call the function with a variable initialized to `25`, then display the variable after the function call.
 
@@ -80,7 +84,9 @@ After swap: 9 5
 Updated value: 100
 ```
 
-**## Problem Statement 8: Display Array Elements Using a Pointer**
+## Pointers, Arrays, and Pointer Arithmetic
+
+**Problem Statement 8: Display Array Elements Using a Pointer**
 
 **Task:** Create an integer array containing `10`, `20`, `30`, `40`, and `50`. Use a pointer to display every array element, one per line.
 
@@ -94,7 +100,7 @@ Updated value: 100
 50
 ```
 
-**## Problem Statement 9: Calculate an Array Sum Using Pointer Arithmetic**
+**Problem Statement 9: Calculate an Array Sum Using Pointer Arithmetic**
 
 **Task:** Create an integer array containing `2`, `4`, `6`, and `8`. Use pointer arithmetic to calculate and display the sum of its elements.
 
@@ -104,7 +110,7 @@ Updated value: 100
 Sum: 20
 ```
 
-**## Problem Statement 10: Display an Array in Reverse Using a Pointer**
+**Problem Statement 10: Display an Array in Reverse Using a Pointer**
 
 **Task:** Create an integer array containing `1`, `2`, `3`, `4`, and `5`. Use a pointer to display the elements in reverse order, one per line.
 
