@@ -4,14 +4,6 @@ title: "Microsoft Word: Character Formatting | Microsoft 365"
 description: "Learn Microsoft Word character formatting with easy tutorials on font, size, style, color, subscript, superscript, strikethrough, and case changes."
 keywords: font, formatting, text, word, character
 ---
-# Microsoft Word: Character Formatting \| Microsoft 365
-
-- [Slides: Character Formatting](https://docs.google.com/presentation/d/1JP1pVsfH7LCQFsPPylfEDseQY_CEZGdzHc2RC2dRBpg/edit?usp=sharing)
-- [Download PDF](https://yasirbhutta.github.io/ms-word/docs/character-formatting.pdf)  
-- To access the updated handouts, please click on the following link:
-[https://yasirbhutta.github.io/ms-word/docs/character-formatting.html](https://yasirbhutta.github.io/ms-word/docs/character-formatting.html)
-
----
 
 - [Microsoft Word: Character Formatting | Microsoft 365](#microsoft-word-character-formatting--microsoft-365)
   - [Formatting](#formatting)

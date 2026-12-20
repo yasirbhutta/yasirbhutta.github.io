@@ -3,17 +3,6 @@ layout: page
 title: Python for Loops – Complete Guide with Syntax and Examples
 description: Master Python for loops with this beginner-friendly guide. Learn syntax, how iteration works, loop control statements, and practical examples to build your programming logic.
 keywords: Python for loop, Python loop examples, for loop syntax Python, iteration in Python, loop control Python, beginner Python loops, Python range loop, Python programming basics
-toc: toc/python.html
-prev: /python/docs/if-elif-else/truthy-falsy-values.html
-next: /python/docs/loops-while/
-course: python
-topic: loops-for
-show_toc: true
-show_practice_progress: true
-show_mini_project: false
-breadcrumb: 
-- title: For Loop
-url: /python/docs/loops-for/
 ---
 
 ## Table of Contents
@@ -343,10 +332,10 @@ Enter a number: 5
 ## 📘 **Related Topics**
 
 * **Python while Loops** – A `while` loop in python is a control flow statement that repeatedly executes a block of code until a specified condition is met.
-  👉 [Learn more](../loops-while/)
+  👉 [Learn more](/python/docs/loops-while/)
 * **Python Loop Control Statements** – Learn about Break, Continue & Pass. 
-  👉 [Learn more](../loop-control-statements/)
+  👉 [Learn more](/python/loop-control-statements/)
 * **Python else Clause in Loops** – In Python, the `else` clause can be used with loops (`for` and `while`).
-  👉 [Learn more](../else-clauses-on-loops/)
+  👉 [Learn more](/python/else-clauses-on-loops/)
 * **Match Statement (Python 3.10+)** – Introduced in Python 3.10, **`match-case`** is a modern way to handle data-driven decision-making.
-  👉 [Learn more](../match-statement/)
+  👉 [Learn more](/python/match-statement/)
