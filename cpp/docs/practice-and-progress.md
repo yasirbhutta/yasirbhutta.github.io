@@ -9,29 +9,27 @@ Practice C++ programming topic by topic. Each topic includes three types of acti
 
 ## Contents
 
-- [Basics of C++](#basics)
-- [Input & Output](#input-output)
-- [Conditional Structures](#conditional-structures)
-- [Loops](#loops)
-- [Arrays](#Arrays)
-- [Functions](#functions)
-- [Pointers](#pointers)
+- [Basics of C++](#1-basics-of-c)
+- [Input & Output](#2-input--output)
+- [Conditional Structures](#3-conditional-structures)
+- [Loops](#4-loops)
+- [Arrays](#5-arrays)
+- [Functions](#6-functions-practice-and-progress)
+- [Pointers](#7-pointer-practice-and-progress)
   
 ---
 
-<a id="basics"></a>
 
 ## 1. Basics of C++
 Practice `data types`, `operators`, `comments`, `constants`, `type casting`
 
 | Practice Activity | Description |
 |---|---|
-| [Output Practice](./basics/practice-and-progress/output-practice.md) | Predict the output of C++ programs. |
-| [Find and Fix Mistakes](./basics/practice-and-progress/find-fix-mistakes.md) | Identify and correct mistakes in C++ code. |
-| [Coding Exercises](./basics/practice-and-progress/coding-exercises.md) | Write programs using Basics C++. |
-| [Review Questions](./basics/practice-and-progress/review-questions.md) | Review Questions |
+| [Output Practice](/cpp/basics/practice-and-progress/output-practice) | Predict the output of C++ programs. |
+| [Find and Fix Mistakes](/cpp/basics/practice-and-progress/find-fix-mistakes) | Identify and correct mistakes in C++ code. |
+| [Coding Exercises](/cpp/basics/practice-and-progress/coding-exercises) | Write programs using Basics C++. |
+| [Review Questions](/cpp/basics/practice-and-progress/review-questions) | Review Questions |
 
-<a id="input-output"></a>
 
 ## 2. Input & Output
 
@@ -39,12 +37,11 @@ Practice `cout`, `cin`, `escape sequence` and `manipulators`
 
 | Practice Activity | Description |
 |---|---|
-| [Output Practice](./input-output/practice-and-progress/output-practice.md) | Predict the output of C++ programs. |
-| [Find and Fix Mistakes](./input-output/practice-and-progress/find-fix-mistakes.md) | Identify and correct mistakes in C++ code. |
-| [Coding Exercises](./input-output/practice-and-progress/coding-exercises.md) | Write programs using conditional statements. |
-| [Review Questions](./input-output/practice-and-progress/review-questions.md) | Review Questions |
+| [Output Practice](/cpp/input-output/practice-and-progress/output-practice) | Predict the output of C++ programs. |
+| [Find and Fix Mistakes](/cpp/input-output/practice-and-progress/find-fix-mistakes) | Identify and correct mistakes in C++ code. |
+| [Coding Exercises](/cpp/input-output/practice-and-progress/coding-exercises) | Write programs using conditional statements. |
+| [Review Questions](/cpp/input-output/practice-and-progress/review-questions) | Review Questions |
 
-<a id="conditional-structures"></a>
 
 ## 3. Conditional Structures
 
@@ -52,12 +49,11 @@ Practice `if`, `if-else`, `else-if`, nested `if-else`, and `switch` statements.
 
 | Practice Activity | Description |
 |---|---|
-| [Output Practice](./conditional-structures/practice-and-progress/output-practice.md) | Predict the output of C++ programs. |
-| [Find and Fix Mistakes](./conditional-structures/practice-and-progress/find-fix-mistakes.md) | Identify and correct mistakes in C++ code. |
-| [Coding Exercises](./conditional-structures/practice-and-progress/coding-exercises.md) | Write programs using conditional statements. |
-| [Review Questions](./conditional-structures/practice-and-progress/review-questions.md) | Review Questions |
+| [Output Practice](/cpp/conditional-structures/practice-and-progress/output-practice) | Predict the output of C++ programs. |
+| [Find and Fix Mistakes](/cpp/conditional-structures/practice-and-progress/find-fix-mistakes) | Identify and correct mistakes in C++ code. |
+| [Coding Exercises](/cpp/conditional-structures/practice-and-progress/coding-exercises) | Write programs using conditional statements. |
+| [Review Questions](/cpp/conditional-structures/practice-and-progress/review-questions) | Review Questions |
 
-<a id="loops"></a>
 
 ## 4. Loops
 
@@ -65,12 +61,11 @@ Practice `for`, `while`, and `do-while` loops.
 
 | Practice Activity | Description |
 |---|---|
-| [Output Practice](./loops/practice-and-progress/output-practice.md) | Predict the output of loop-based programs. |
-| [Find and Fix Mistakes](./loops/practice-and-progress/find-fix-mistakes.md) | Identify and correct errors in loops. |
-| [Coding Exercises](./loops/practice-and-progress/coding-exercises.md) | Solve programming problems using loops. |
-| [Review Questions](./loops/practice-and-progress/review-questions.md) | Review Questions |
+| [Output Practice](/cpp/loops/practice-and-progress/output-practice) | Predict the output of loop-based programs. |
+| [Find and Fix Mistakes](/cpp/loops/practice-and-progress/find-fix-mistakes) | Identify and correct errors in loops. |
+| [Coding Exercises](/cpp/loops/practice-and-progress/coding-exercises) | Solve programming problems using loops. |
+| [Review Questions](/cpp/loops/practice-and-progress/review-questions) | Review Questions |
 
-<a id="arrays"></a>
 
 ## 5. Arrays
 
@@ -78,29 +73,27 @@ Practice using one-dimensional and two-dimensional arrays with loops through the
 
 | Practice Activity | Description |
 |---|---|
-| [Multiple Choice Questions (MCQs)](./arrays/practice-and-progress/mcqs.md) |Test your understanding of arrays.|
-| [Output Practice](./arrays/practice-and-progress/output-practice.md) | Predict the output of loop-based programs. |
-| [Find and Fix Mistakes](./arrays/practice-and-progress/find-fix-mistakes.md) | Identify and correct errors in loops. |
-| [Coding Exercises](./arrays/practice-and-progress/coding-exercises.md) | Solve programming problems using loops. |
-| [Review Questions](./arrays/practice-and-progress/review-questions.md) | Review Questions |
+| [Multiple Choice Questions (MCQs)](/cpp/arrays/practice-and-progress/mcqs) |Test your understanding of arrays.|
+| [Output Practice](/cpp/arrays/practice-and-progress/output-practice) | Predict the output of loop-based programs. |
+| [Find and Fix Mistakes](/cpp/arrays/practice-and-progress/find-fix-mistakes) | Identify and correct errors in loops. |
+| [Coding Exercises](/cpp/arrays/practice-and-progress/coding-exercises) | Solve programming problems using loops. |
+| [Review Questions](/cpp/arrays/practice-and-progress/review-questions) | Review Questions |
 
-<a id="functions"></a>
 
-## **5. Functions Practice and Progress**
+## **6. Functions Practice and Progress**
 
 Practice function declaration, definition, parameters, arguments, and return values.
 
 | Practice Activity | Description |
 |---|---|
-| [Multiple Choice Questions (MCQs)](/cpp/functions/practice-and-progress/mcqs.md) |Test your understanding of functions.|
+| [Multiple Choice Questions (MCQs)](/cpp/functions/practice-and-progress/mcqs) |Test your understanding of functions.|
 | [Output Practice](/cpp/functions/practice-and-progress/output-practice) | Trace function code and predict the values it prints. |
 | [Find and Fix Mistakes](/cpp/functions/practice-and-progress/find-fix-mistakes) | Identify and correct common function errors. |
-| [Coding Exercises](/cpp/functions/practice-and-progress/coding-exercises.md) | Write programs using functions. |
-| [Review Questions](/cpp/functions/practice-and-progress/review-questions.md) | Review Questions |
+| [Coding Exercises](/cpp/functions/practice-and-progress/coding-exercises) | Write programs using functions. |
+| [Review Questions](/cpp/functions/practice-and-progress/review-questions) | Review Questions |
 
-<a id="pointers"></a>
 
-## **6. Pointer Practice and Progress**
+## **7. Pointer Practice and Progress**
 
 Practice pointer concepts through quizzes, output tracing, debugging, coding exercises, and review questions.
 
