@@ -1,78 +1,218 @@
 ---
 layout: page
-title: Python Basic Data Types
-description: Master Python data types with this comprehensive guide. Learn about numeric, string, boolean, and collection data types with examples, exercises, and tasks. Perfect for beginners and professionals to enhance their Python programming skills.
-keywords: Python data types, Python numeric types, Python string type, Python boolean type, Python collection types, Python data type examples, Python data type exercises, Python programming for beginners, learn Python data types, Python coding tasks
+title: "Python Basic Data Types: Numbers, Strings, Booleans, and Collections"
+description: Learn Python's basic data types with clear examples of numbers, strings, booleans, lists, tuples, dictionaries, sets, and None. See how to inspect and validate values.
+keywords: Python basic data types, Python data types, int float complex, Python string type, Python bool, Python list tuple dict set, type and isinstance
 toc: toc/python.html
 ---
 
+Python programs work with values such as numbers, text, and collections. Each value has a **type**, which determines what kind of value it is and which operations it supports. In Python, values are objects; variable names refer to objects rather than storing a type themselves. [1], [2]
+
 ## Table of Contents
 
-1. [Numeric Types (int, float, complex)](#1-numeric-types-int-float-complex)
-2. [Text Type (str)](#2-text-type-str)
-3. [Boolean Type (bool)](#3-boolean-type-bool)
-   
-In Python, data types define the kind of value a variable can hold and the operations that can be performed on it. They act as blueprints, specifying how data is stored and manipulated in your programs.
+1. [Learning objectives](#learning-objectives)
+2. [Common built-in data types](#common-built-in-data-types)
+3. [Numeric types](#numeric-types)
+4. [Text and Boolean types](#text-and-boolean-types)
+5. [Collection types](#collection-types)
+6. [The None value](#the-none-value)
+7. [Example 1: Inspect a student record](#example-1-inspect-a-student-record)
+8. [Example 2: Check a value's type with `isinstance()`](#example-2-check-a-values-type-with-isinstance)
+9. [Common mistakes](#common-mistakes)
+10. [Practice questions](#practice-questions)
+11. [Summary](#summary)
+12. [References](#references)
+13. [Related articles](#related-articles)
 
-## 1. **Numeric Types (int, float, complex)**
-    - `int`: Stores whole (non-decimal) numbers, like `10`, `-5`, or `9999`.
-    - `float`: Represents floating-point numbers with decimals, like `3.14`, `-2.5e2` (scientific notation), or `1.2345678901234567` (limited precision).
-    - `complex`: Holds complex numbers with a real and imaginary part, like `3+2j` or `1.5-4.7j`.
+## Learning Objectives
 
-- [Example #1: How to use int variable](https://www.youtube.com/watch?v=t1aQ9igm4gY&list=PLKYRx0Ibk7Vi-CC7ik98qT0VKK0F7ikja&index=101)
-- [Example #2: int variable](https://www.youtube.com/watch?v=Vhrk3vnw-2o&list=PLKYRx0Ibk7Vi-CC7ik98qT0VKK0F7ikja&index=112)
-- [Example #3: float variable](https://www.youtube.com/watch?v=1PdD1ssbgUo&list=PLKYRx0Ibk7Vi-CC7ik98qT0VKK0F7ikja&index=106)
+After this lesson, you should be able to:
+
+- Explain what a Python data type describes.
+- Recognize common numeric, text, Boolean, and collection types.
+- Use `type()` and `isinstance()` to inspect values.
+- Choose a suitable type for simple application data.
+- Avoid common mistakes involving `bool`, `float`, and `None`.
+
+## Common Built-in Data Types
+
+These are common types available in Python without importing a module. [1]
+
+| Type | What it represents | Example | Mutable? |
+| --- | --- | --- | --- |
+| `int` | Whole numbers | `25`, `-4` | No |
+| `float` | Floating-point numbers | `3.5`, `2e3` | No |
+| `complex` | Numbers with real and imaginary parts | `3 + 2j` | No |
+| `str` | Text (a sequence of Unicode code points) | `"Python"` | No |
+| `bool` | A truth value: `True` or `False` | `is_registered = True` | No |
+| `list` | An ordered, changeable sequence | `["CS101", "MTH101"]` | Yes |
+| `tuple` | An ordered, unchangeable sequence | `("A", "B+")` | No |
+| `dict` | Key-value pairs | `{"name": "Amina"}` | Yes |
+| `set` | Unique values, with no indexing by position | `{"Python", "SQL"}` | Yes |
+| `NoneType` | The type of the single value `None`, used for “no value” | `advisor = None` | No |
+
+Python also has other built-in types, including `range`, `bytes`, and `frozenset`. The table focuses on types commonly used in beginner programs. A tuple is immutable, but it can contain a mutable object such as a list; in that case, the list can still change. [1], [2]
+
+## Numeric Types
+
+Python has three built-in numeric types. [1]
+
+- **`int`** represents whole numbers, such as `25`, `0`, and `-4`. Python integers can grow beyond a fixed machine-word size; their practical limit is available memory. [1]
+- **`float`** represents floating-point numbers, such as `3.5` and `-250.0`. Floating-point arithmetic is approximate, so some decimal fractions cannot be represented exactly. Avoid using `float` when exact decimal arithmetic is essential, such as calculating currency totals. The standard library's `decimal.Decimal` supports decimal arithmetic and is often a better fit for accounting calculations. [3], [5]
+- **`complex`** represents a number with real and imaginary parts, such as `3 + 2j`. Python uses `j` for the imaginary unit. Complex numbers are useful in scientific and engineering calculations.
+
+## Text and Boolean Types
+
+### Text: `str`
+
+The `str` type represents text. Write text inside single or double quotation marks. Triple quotes can represent a string that spans multiple lines. Python has no separate character type: a one-character string is still a `str`. Strings are immutable, which means an existing string cannot be changed in place. [1]
+
+### Boolean: `bool`
+
+The `bool` type has two values: `True` and `False`. Boolean values commonly represent the result of a comparison and control `if` statements. In Python, `bool` is a subclass of `int`, so `isinstance(True, int)` is true. Treat a Boolean as a Boolean in application logic instead of relying on its numeric behavior. [1], [4]
+
+## Collection Types
+
+Collections hold multiple values:
+
+- A **list** keeps items in order and can be changed. Use one when items may be added, removed, or updated.
+- A **tuple** keeps items in order and cannot be reassigned item by item after creation. Use one for a fixed group of values.
+- A **dictionary** stores values under keys. It is useful when values need descriptive labels, such as a student's name and semester.
+- A **set** stores unique items and supports membership checks and set operations. It has no position-based indexing, so do not access a set with an index such as `items[0]`.
+
+## The `None` Value
+
+`None` is Python's value for the absence of a value. Its type is `NoneType`. For example, a student record might not have an assigned advisor yet. Check for this value with `advisor is None` or `advisor is not None`.
+
+## Example 1: Inspect a Student's Data Types
+
+### Example: Understand the Concept
+
+A student record uses different types for different information. A name is text, a semester is a whole number, a GPA is a decimal number, and registered courses can be stored in a list. Python's `type()` function lets us inspect the type of each value.
 
 ```python
-# Integer (int) to store age
-age = 25
+# Store a few details about one student.
+student_name = "Amina"
+semester = 3
+gpa = 3.74
+courses = ["CS101", "MTH101"]
 
-# Float (float) to store price with decimals
-price = 14.99
-
-# Complex number (complex) - not as common in everyday use
-complex_num = 3 + 2j  # Imaginary unit represented by j
+print(type(student_name))
+print(type(semester))
+print(type(gpa))
+print(type(courses))
 ```
 
-## 2. **Text Type (str)**
-    - `str`: Represents textual data enclosed in single or double quotes, such as `"Hello, world!"`, `'This is a string'`, or multi-line strings using triple quotes (''' or """).
+Expected output:
+
+```text
+str
+int
+float
+list
+```
+
+This example demonstrates that each value has a type. Inspecting types can help when learning how data is represented or when finding a type-related programming error.
+
+### Understand the Code: Line-by-Line Explanation
+
+1. `# Store a few details about one student.` is a comment. Python ignores it; it gives the reader a short description.
+2. `student_name = "Amina"` creates the name `student_name` and assigns it a string value. Quotation marks show that `Amina` is text.
+3. `semester = 3` assigns the whole number `3` to `semester`, so its type is `int`.
+4. `gpa = 3.74` assigns a number with a decimal point. Python represents this value with the `float` type.
+5. `courses = ["CS101", "MTH101"]` creates a list. Square brackets hold the two course strings.
+6. `type(student_name)` asks Python for the type's short name, `str`. The `print()` function displays that name. The next three `print()` statements do the same for `semester`, `gpa`, and `courses`.
+
+Python runs the statements from top to bottom. The four values are assigned first, then their type names are printed in the same order.
+
+### Modify the Code: Practice Exercise
+
+Change the example above to explore more Python types. Do not replace it with an unrelated program.
+
+- **Add a Boolean value:** Create `is_enrolled` and assign `True`. Print its type. The new output line should be `bool`.
+
+## Example 2: Check a Value's Type with `isinstance()`
+
+### Example: Understand the Concept
+
+The built-in `isinstance()` function checks whether a value belongs to a particular type. For example, a program can check whether a student's age is an integer before using it. In Python, `bool` is a subclass of `int`, so `True` also passes a check for `int`. [1], [4]
 
 ```python
-# String (str) to store a name
-name = "Alice"
+age = 19
+is_enrolled = True
 
-# String with a sentence
-greeting = "Hello, how are you?"
-
-# Multi-line string using triple quotes
-message = """This is a message
-that spans multiple lines."""
+print(isinstance(age, int))
+print(isinstance(age, str))
+print(isinstance(is_enrolled, bool))
+print(isinstance(is_enrolled, int))
 ```
 
-## 3. **Boolean Type (bool)**
-    - `bool`: Represents logical values: `True` or `False`. Used for conditional statements and boolean expressions.
+Expected output:
 
-```python
-# Boolean (bool) for a true/false condition
-is_raining = True
-
-# Using booleans in an if statement
-if is_raining:
-    print("Bring an umbrella!")
+```text
+True
+False
+True
+True
 ```
 
-- [Example #1: Exploring Boolean Values and Type Checking with isinstance() and bool() functions](https://www.youtube.com/watch?v=gR1HrgGHp2Y&list=PLKYRx0Ibk7Vi-CC7ik98qT0VKK0F7ikja&index=36)
+The first two checks show that `age` is an integer and is not a string. The next check confirms that `is_enrolled` is a Boolean. The final check is also `True` because `bool` is a subclass of `int`. Type checks like these can help a program understand the values it receives.
 
-## **Task 1: Type Checking in Python**  
-Write a Python program that:  
-- Declares three different types of numbers: an integer, a float, and a complex number.  
-- Uses the `type()` function to check the data type of each number.  
-- Prints the data type of each number in a descriptive way.  
+### Understand the Code: Line-by-Line Explanation
 
-**Example Output:**  
-```
-The type of variable x is: <class 'int'>  
-The type of variable y is: <class 'float'>  
-The type of variable z is: <class 'complex'>  
-```
----
+1. `age = 19` creates the name `age` and assigns it the integer value `19`.
+2. `is_enrolled = True` creates another name and assigns it the Boolean value `True`.
+3. `isinstance(age, int)` checks whether `age` refers to an integer. The surrounding `print()` displays the result, `True`.
+4. `isinstance(age, str)` checks whether the same value is a string. It is not, so Python displays `False`.
+5. `isinstance(is_enrolled, bool)` checks whether `is_enrolled` is a Boolean. It is, so Python displays `True`.
+6. `isinstance(is_enrolled, int)` checks whether the Boolean value also belongs to the `int` type. It does because `bool` is a subclass of `int`, so the result is `True`.
+
+Python runs the assignments first and then checks each value in order. `isinstance(value, type)` takes the value to check as its first argument and the type to check for as its second argument.
+
+### Modify the Code: Practice Exercise
+
+Make each change in the existing code. Run the program after each change and compare the type checks.
+
+1. **Check a different integer:** Change `age` to `0`. The integer check should still display `True`.
+2. **Compare a number and text:** Change `age` to `"19"`. Check it against both `int` and `str`; the first result should be `False` and the second `True`.
+3. **Check another data type:** Add a variable containing a list of course names and use `isinstance()` to check whether it is a `list`. The check should display `True`.
+
+Try other values, such as `3.5` and `False`, and predict each result before running the check.
+
+## Common Mistakes
+
+- **Thinking a variable has a permanent type:** A name refers to an object. Reassigning the name can make it refer to an object of another type.
+- **Expecting exact decimal arithmetic from `float`:** Floating-point values are approximate. Use an appropriate decimal or integer-based representation when exact currency calculations are required.
+- **Treating `bool` as an ordinary integer:** `True` and `False` have integer behavior in some contexts, but application checks should test for Boolean values intentionally.
+- **Trying to change a string or tuple in place:** These types are immutable. Create a new value or use a [mutable type](/python/data-types/immutable-mutable) such as a list when updates are needed.
+- **Expecting a set to keep a chosen order:** Sets are for unique membership, not position-based access.
+- **Comparing with `None` using `==`:** Prefer `value is None` to test for the `None` singleton.
+- **Confusing a type check with conversion:** `type(value)` and `isinstance(value, int)` inspect a value; `int(value)` attempts a conversion. Conversion rules and errors are covered in [Type Casting in Python](/python/data-types/type-casting).
+
+
+## Summary
+
+- A value's type describes the kind of value and the operations it supports.
+- Common types include numbers, `str`, `bool`, lists, tuples, dictionaries, sets, and `NoneType`.
+- Lists, dictionaries, and sets are mutable; numbers, strings, tuples, Boolean values, and `None` are immutable.
+- `type()` reports a value's type. `isinstance()` checks type membership, including subclasses.
+- Use types that reflect the data and rules in your program.
+
+## References
+
+[1] Python Software Foundation, “Built-in Types,” *Python 3 Documentation*. [Online]. Available: https://docs.python.org/3/library/stdtypes.html. [Accessed: Dec. 21, 2026].
+
+[2] Python Software Foundation, “Objects, Values and Types,” *Python 3 Documentation*. [Online]. Available: https://docs.python.org/3/reference/datamodel.html#objects-values-and-types. [Accessed: Dec. 21, 2026].
+
+[3] Python Software Foundation, “Floating-Point Arithmetic: Issues and Limitations,” *Python Tutorial*. [Online]. Available: https://docs.python.org/3/tutorial/floatingpoint.html. [Accessed: Dec. 21, 2026].
+
+[4] Python Software Foundation, “Built-in Functions,” *Python 3 Documentation*. [Online]. Available: https://docs.python.org/3/library/functions.html. [Accessed: Dec. 21, 2026].
+
+[5] Python Software Foundation, “`decimal` — Decimal fixed-point and floating-point arithmetic,” *Python 3 Documentation*. [Online]. Available: https://docs.python.org/3/library/decimal.html. [Accessed: Dec. 21, 2026].
+
+## Related Articles
+
+- [Python Variables: Assignment and Naming Rules](/python/variables/variables-basics)
+- [Type Casting in Python](/python/data-types/type-casting)
+- [Mutable and Immutable Data Types](/python/data-types/immutable-mutable)
+- [Why Data Types Matter in Python](/python/data-types/why-use-data-types)
