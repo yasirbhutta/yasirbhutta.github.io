@@ -116,10 +116,13 @@ int grid[2, 3];
 
 Correct the indexes to access the first element.
 
+{% raw %}
+
 ```cpp
 int grid[2][3] = {{1, 2, 3}, {4, 5, 6}};
 std::cout << grid[1][1];
 ```
+{% endraw %}
 
 ### 12. Set the Row Loop Bound
 
