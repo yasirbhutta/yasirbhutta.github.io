@@ -158,6 +158,7 @@ for (int row = 0; row < 2; row++)
 
 Make `rowTotal` contain the sum for the current row only.
 
+{% raw %}
 ```cpp
 int grid[2][2] = {{1, 2}, {3, 4}};
 int rowTotal = 0;
@@ -170,11 +171,13 @@ for (int row = 0; row < 2; row++)
     std::cout << rowTotal << " ";
 }
 ```
+{% endraw %}
 
 ### 15. Print Rows on Separate Lines
 
 Fix the output statement so each matrix row appears on its own line.
 
+{% raw %}
 ```cpp
 int grid[2][2] = {{1, 2}, {3, 4}};
 for (int row = 0; row < 2; row++)
@@ -186,7 +189,7 @@ for (int row = 0; row < 2; row++)
     std::cout << " ";
 }
 ```
-
+{% endraw %}
 <details>
 <summary>Show solutions</summary>
 
