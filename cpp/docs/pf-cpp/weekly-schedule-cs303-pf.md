@@ -73,16 +73,16 @@ keywords: CS-303, Programming Fundamentals, C++, weekly teaching schedule, C++ p
 
 ### Week 14
 
-* **Lecture 1:** Functions
-* **Lecture 2:**
-
+* **Lecture 1:** Introduction to Functions in C++
+* **Lecture 2:** Function Parameters and Return Values in C++
+* **Lecture 3:** Function Prototypes, Variable Scope, Parameter Passing and Default Arguments
 
 ### Week 15
 
 * **Lecture 1:** Understand memory, addresses, and pointer declaration
 * **Lecture 2:** Dereferencing, modification, and null pointers 
-* **Lecture 2:** Pointers with functions
-
+* **Lecture 3:** Pointers with functions
+* **Lecture 4:** Static and dynamic memory allocation
 
 
 

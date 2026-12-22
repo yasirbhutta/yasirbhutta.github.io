@@ -19,3 +19,5 @@ Please complete the assigned course(s) and obtain the certificate upon completio
 
 - [C++ Group Presentation Guidelines](presentation-guidelines.md)
 - [C++ Programming Fundamentals Presentation Topics](presentation-topics-cpp.md)
+
+## [Assignment 3: Assignment : C++ Arrays](/cpp/assignments/assign1-cpp.md)
