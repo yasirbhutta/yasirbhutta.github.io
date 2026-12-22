@@ -55,15 +55,18 @@ For each snippet, identify the mistake, write the corrected code, and briefly ex
 
 The goal is to display the first element of the matrix.
 
+{% raw %}
 ```cpp
 int grid[2][3] = {{1, 2, 3}, {4, 5, 6}};
 cout << grid[1][1];
 ```
+{% endraw %}
 
 ### Question 4: Print Matrix Rows on Separate Lines
 
 The goal is to display each matrix row on its own line.
 
+{% raw %}
 ```cpp
 int grid[2][2] = {{1, 2}, {3, 4}};
 for (int row = 0; row < 2; row++)
@@ -75,6 +78,7 @@ for (int row = 0; row < 2; row++)
     cout << " ";
 }
 ```
+{% endraw %}
 
 ## Part C: Write and Run the Programs
 
