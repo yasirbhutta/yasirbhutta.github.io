@@ -18,7 +18,7 @@ keywords: C++ array coding exercises, one-dimensional array exercises, two-dimen
 
 **Exercise ID:** `ARR-COD-030`
 
-**Solution:** [View Solution](../../solutions/loops/for-solutions.md#loop-cod-030)
+**Solution:** [View Solution](/cpp/solutions/loops/for-solutions.md#loop-cod-030)
 
 Write a C++ program that stores 10 integers in the first array. Copy only the even numbers from the first array into a second array.
 
@@ -61,6 +61,65 @@ Write a C++ program that stores 7 integers in the first array and copies all its
 - Use the expression `first[arr_size - 1 - i]` to access elements in reverse order.
 - Store the reversed elements in the second array.
 - Display the second array after copying.
+
+### Problem Statement 3: Sort an Array Using Bubble Sort
+
+Write a C++ program that stores the integers `50`, `20`, `40`, `10`, and `30` in an array. Sort the values in ascending order using Bubble Sort. Compare adjacent elements and swap them when the left element is greater than the right element. Display the sorted array with the label `Sorted Array:`.
+
+**Tasks:**
+
+1. Declare and initialize an integer array with the five values `50`, `20`, `40`, `10`, and `30`.
+2. Use an outer loop to make passes through the array.
+3. Use an inner loop to compare adjacent elements.
+4. Swap adjacent elements when they are out of ascending order.
+5. Display all elements after sorting.
+
+**Requirements:**
+
+- Use a one-dimensional integer array.
+- Implement Bubble Sort with nested `for` loops.
+- Use a temporary variable to swap array elements.
+- Avoid comparing beyond the last valid element.
+- Display the result in ascending order.
+
+**Expected Output:**
+
+```text
+Sorted Array: 10 20 30 40 50
+```
+
+### Problem Statement 4: Search for a Mark in an Array
+
+A teacher stores five students' marks in an array: `75`, `80`, `65`, `90`, and `85`. Write a C++ program that asks the user for a mark and uses a linear search to find it. If the mark is found, display its index; otherwise, display `Element not found`.
+
+**Tasks:**
+
+1. Declare and initialize an integer array with the five marks.
+2. Ask the user to enter a mark to search for.
+3. Use a loop to compare the search value with each array element.
+4. If a match is found, display its zero-based index and stop searching.
+5. If no match is found after checking the array, display `Element not found`.
+
+**Requirements:**
+
+- Use a one-dimensional integer array and a `for` loop.
+- Use a `bool` variable to track whether the mark was found.
+- Do not access an index outside the array's valid range.
+- Report the first matching index if a value appears more than once.
+
+**Sample Output (mark found):**
+
+```text
+Enter marks to search: 90
+Element found at index: 3
+```
+
+**Sample Output (mark not found):**
+
+```text
+Enter marks to search: 70
+Element not found
+```
 
 <a id="cpp-2d-arrays"></a>
   
@@ -196,6 +255,60 @@ Write a C++ program to input and display student marks and calculate the total a
 - Calculate the total marks of each student.
 - Calculate the average marks of each student.
 - Display the results clearly.
+
+### Scenario-Based Assignment: School Results Dashboard
+
+A school records the marks of six students in four subjects. The teacher wants a program that summarizes the class results and identifies the strongest performance in each subject.
+
+**Assignment:** Write a C++ program that stores the marks in a two-dimensional array and displays a results report.
+
+**Tasks:**
+
+1. Declare a two-dimensional integer array for six students and four subjects.
+2. Use nested loops to input each student's marks. Accept marks from `0` to `100` and ask again if an entered mark is outside this range.
+3. Display the marks in a table, with one row per student and one column per subject.
+4. Calculate and display each student's total and average marks.
+5. Calculate and display the average mark for each subject across all six students.
+6. Find and display the highest mark in each subject and the student number who earned it.
+7. Use a one-dimensional array to store the totals or averages for the six students.
+8. Use the array's dimensions or element count consistently in loop bounds so no access goes outside the arrays.
+
+**Requirements:**
+
+- Use a two-dimensional array to store the marks.
+- Use a one-dimensional array for per-student totals or averages.
+- Use nested loops for input and traversing the marks table.
+- Initialize every accumulator before using it.
+- Use zero-based indexes in array accesses and show student and subject numbers starting from 1 in the report.
+- Handle ties for the highest subject mark by displaying every student who earned the top mark.
+
+**Sample Input:**
+
+```text
+Student 1: 80 75 90 85
+Student 2: 65 70 72 68
+Student 3: 92 88 95 90
+Student 4: 78 82 80 84
+Student 5: 88 91 87 89
+Student 6: 70 73 76 71
+```
+
+**Expected Output:**
+
+```text
+Student 1 | Total: 330 | Average: 82.5
+Student 2 | Total: 275 | Average: 68.75
+Student 3 | Total: 365 | Average: 91.25
+Student 4 | Total: 324 | Average: 81
+Student 5 | Total: 355 | Average: 88.75
+Student 6 | Total: 290 | Average: 72.5
+
+Subject averages: 78.83 79.83 83.33 81.17
+Highest marks: Subject 1 = 92 (Student 3)
+               Subject 2 = 91 (Student 5)
+               Subject 3 = 95 (Student 3)
+               Subject 4 = 90 (Student 3)
+```
   
 ## 📘 **Related Topics**
 

@@ -184,9 +184,9 @@ for (int row = 0; row < 2; row++)
 {
     for (int column = 0; column < 2; column++)
     {
-        std::cout << grid[row][column] << " ";
+        cout << grid[row][column] << " ";
     }
-    std::cout << " ";
+    cout << " ";
 }
 ```
 {% endraw %}
