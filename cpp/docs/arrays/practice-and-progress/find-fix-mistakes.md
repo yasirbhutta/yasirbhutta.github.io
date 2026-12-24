@@ -116,13 +116,10 @@ int grid[2, 3];
 
 Correct the indexes to access the first element.
 
-{% raw %}
-
 ```cpp
-int grid[2][3] = {{1, 2, 3}, {4, 5, 6}};
+int grid[2][3] = { {1, 2, 3}, {4, 5, 6} };
 std::cout << grid[1][1];
 ```
-{% endraw %}
 
 ### 12. Set the Row Loop Bound
 
@@ -158,9 +155,8 @@ for (int row = 0; row < 2; row++)
 
 Make `rowTotal` contain the sum for the current row only.
 
-{% raw %}
 ```cpp
-int grid[2][2] = {{1, 2}, {3, 4}};
+int grid[2][2] = { {1, 2}, {3, 4} };
 int rowTotal = 0;
 for (int row = 0; row < 2; row++)
 {
@@ -171,15 +167,13 @@ for (int row = 0; row < 2; row++)
     std::cout << rowTotal << " ";
 }
 ```
-{% endraw %}
 
 ### 15. Print Rows on Separate Lines
 
 Fix the output statement so each matrix row appears on its own line.
 
-{% raw %}
 ```cpp
-int grid[2][2] = {{1, 2}, {3, 4}};
+int grid[2][2] = { {1, 2}, {3, 4} };
 for (int row = 0; row < 2; row++)
 {
     for (int column = 0; column < 2; column++)
@@ -189,7 +183,6 @@ for (int row = 0; row < 2; row++)
     cout << " ";
 }
 ```
-{% endraw %}
 <details>
 <summary>Show solutions</summary>
 

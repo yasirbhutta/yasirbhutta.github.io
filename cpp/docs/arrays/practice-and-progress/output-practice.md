@@ -132,14 +132,14 @@ std::cout << count;
 ### 11. Access a Matrix Element
 
 ```cpp
-int grid[2][2] = {{1, 2}, {3, 4}};
+int grid[2][2] = { {1, 2}, {3, 4} };
 std::cout << grid[1][0];
 ```
 
 ### 12. Display a Matrix with Nested Loops
 
 ```cpp
-int grid[2][3] = {{1, 2, 3}, {4, 5, 6}};
+int grid[2][3] = { {1, 2, 3}, {4, 5, 6} };
 for (int row = 0; row < 2; row++)
 {
     for (int column = 0; column < 3; column++)
@@ -153,7 +153,7 @@ for (int row = 0; row < 2; row++)
 ### 13. Sum Each Row
 
 ```cpp
-int grid[2][3] = {{1, 2, 3}, {4, 5, 6}};
+int grid[2][3] = { {1, 2, 3}, {4, 5, 6} };
 for (int row = 0; row < 2; row++)
 {
     int total = 0;
@@ -175,7 +175,7 @@ std::cout << (sizeof(grid) / sizeof(grid[0][0]));
 ### 15. Update a Matrix Element
 
 ```cpp
-int marks[2][2] = {{70, 80}, {90, 60}};
+int marks[2][2] = { {70, 80}, {90, 60} };
 marks[0][1] += 5;
 std::cout << marks[0][1] << " " << marks[1][0];
 ```
