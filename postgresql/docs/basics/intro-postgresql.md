@@ -5,8 +5,6 @@ description: "Learn what PostgreSQL is, what open source means, and how SQL is u
 keywords: introduction to PostgreSQL, PostgreSQL for beginners, what is PostgreSQL, PostgreSQL RDBMS, PostgreSQL SQL, PostgreSQL version query, PostgreSQL license, PostgreSQL tutorial, pgAdmin, psql
 ---
 
-# Introduction to PostgreSQL
-
 PostgreSQL is an open-source database management system. It stores and manages data, and it supports SQL for defining, retrieving, and changing data. PostgreSQL is commonly described as a relational database management system (RDBMS); the official documentation also describes it as an object-relational DBMS. [1]
 
 ## What does open source mean?

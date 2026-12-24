@@ -5,8 +5,6 @@ description: "Learn how to remove a PostgreSQL database with DROP DATABASE, chec
 keywords: drop PostgreSQL database, DROP DATABASE command, delete PostgreSQL database, PostgreSQL database safety, DROP DATABASE IF EXISTS
 ---
 
-# Drop a Database in PostgreSQL
-
 `DROP DATABASE` permanently removes a database and its contents. Review the database name and confirm that the data is no longer needed before running the command. A database drop cannot be undone through SQL. [1]
 
 ## Before you start

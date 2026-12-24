@@ -5,7 +5,7 @@ description: "Learn how to create a PostgreSQL database with SQL or pgAdmin, che
 keywords: create database PostgreSQL, CREATE DATABASE command, PostgreSQL database tutorial, create database with pgAdmin, verify PostgreSQL database
 ---
 
-# Create a Database in PostgreSQL
+## Create a Database in PostgreSQL
 
 A PostgreSQL database is a named container for database objects such as schemas and tables. Creating a database does not create tables or insert records.
 

@@ -5,7 +5,7 @@ description: "Learn what a database is, how it differs from a DBMS and a spreads
 keywords: what is a database, database definition, database examples, database types, database vs DBMS, database vs spreadsheet, relational database, PostgreSQL database, tables rows columns, database for beginners
 ---
 
-# What Is a Database?
+## What Is a Database?
 
 A **database** is an organized collection of data that can be stored, found, and updated. A database is the data itself. A **database management system (DBMS)** is the software people and applications use to create, manage, and access databases.
 

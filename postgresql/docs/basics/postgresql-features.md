@@ -5,8 +5,6 @@ description: "Explore PostgreSQL features including relational data, constraints
 keywords: PostgreSQL features, PostgreSQL advantages, PostgreSQL transactions, PostgreSQL ACID, PostgreSQL constraints, PostgreSQL JSONB, PostgreSQL roles and privileges, pg_dump, PostgreSQL extensions, open source database
 ---
 
-# PostgreSQL Features and Advantages
-
 PostgreSQL is an open-source object-relational database management system. It supports SQL and provides features for storing, querying, protecting, and maintaining data. Which features matter most depends on the application and how PostgreSQL is configured. [1]
 
 ## Important PostgreSQL features

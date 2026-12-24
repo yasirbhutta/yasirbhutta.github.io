@@ -5,7 +5,7 @@ description: "Learn what a database management system does, how it differs from 
 keywords: what is a DBMS, database management system, DBMS definition, database vs DBMS, DBMS functions, database software, PostgreSQL DBMS, database security, database transactions, DBMS for beginners
 ---
 
-# What Is a Database Management System (DBMS)?
+## What Is a Database Management System (DBMS)?
 
 A **database management system (DBMS)** is software that lets people and applications define, store, find, update, and manage data in a database. Examples include PostgreSQL, MySQL, Microsoft SQL Server, Oracle Database, SQLite, and MongoDB.
 

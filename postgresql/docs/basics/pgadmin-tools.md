@@ -5,8 +5,6 @@ description: "Learn the difference between pgAdmin and psql, open pgAdmin’s Qu
 keywords: pgAdmin tutorial, psql tutorial, PostgreSQL tools, pgAdmin Query Tool, PostgreSQL command line, connect to PostgreSQL, PostgreSQL client tools, run SQL in pgAdmin
 ---
 
-# Using pgAdmin and psql
-
 PostgreSQL is the database server. **pgAdmin** and **psql** are client tools that connect to a server and let users work with databases.
 
 - **pgAdmin** is a graphical administration and development tool for PostgreSQL.
