@@ -1,3 +1,10 @@
+---
+layout: page
+title: "Introduction to Databases and PostgreSQL: Core Concepts and Examples"
+description: "Learn what data, information, databases, DBMSs, and PostgreSQL are. Explore database benefits, relational concepts, and the dvdrental sample database with beginner-friendly examples."
+keywords: introduction to databases, PostgreSQL for beginners, database concepts, data and information, DBMS and RDBMS, relational database basics, PostgreSQL sample database, dvdrental database, database tables rows columns, PostgreSQL tutorial
+---
+
 # Module 1: Introduction to Databases and PostgreSQL
 
 # Lesson 1.1: Introduction to Databases
@@ -283,9 +290,27 @@ D. Windows Explorer
 5. Open the Query Tool.
 6. Execute:
 
+### Example: Understand the Concept
+
+The PostgreSQL `version()` function returns a text description of the connected server version. This helps you identify which PostgreSQL server your query tool is using. [1]
+
 ```sql
 SELECT version();
 ```
+
+Expected result: one row containing the server version as text. The exact value depends on the PostgreSQL server, so it can differ from one installation to another.
+
+### Understand the SQL Query: Line-by-Line Explanation
+
+1. `SELECT` asks PostgreSQL to return a result.
+2. `version()` calls the system information function that describes the PostgreSQL server version.
+3. The semicolon ends the SQL statement.
+
+### Modify the SQL Query: Practice Exercise
+
+1. Run the query in pgAdmin’s Query Tool or in a connected `psql` session. Record the version string returned by your server.
+2. Look up `current_database()` in the PostgreSQL documentation and modify the query to show the connected database name.
+3. Return both the database name and server version in one query, using clear column aliases.
 
 **Activity 2: Explore DVD Rental**
 
@@ -325,3 +350,58 @@ By completing this module, students should understand:
 **Next Module:** Module 2 – Database Management
 
 In the next module, students will learn how to create, connect to, view, rename, and delete databases in PostgreSQL.
+
+## Additional SQL Example: Filter and Sort Student Marks
+
+### Example: Understand the Concept
+
+This query uses PostgreSQL’s `VALUES` clause to create a small temporary set of rows for one query. It selects students with marks of at least 80 and sorts the result from highest mark to lowest. It does not create or change a database table. [2]
+
+```sql
+SELECT student_name, marks
+FROM (VALUES
+    ('Ali', 85),
+    ('Ahmed', 78),
+    ('Sara', 92)
+) AS student_marks(student_name, marks)
+WHERE marks >= 80
+ORDER BY marks DESC;
+```
+
+Expected result:
+
+| student_name | marks |
+|---|---:|
+| Sara | 92 |
+| Ali | 85 |
+
+### Understand the SQL Query: Line-by-Line Explanation
+
+1. `SELECT student_name, marks` chooses the two columns to display.
+2. `VALUES` supplies three rows of sample data. The alias `student_marks` names this temporary result, and the names in parentheses define its columns.
+3. `WHERE marks >= 80` keeps rows whose marks are at least 80. Ahmed’s row is excluded because the mark is 78.
+4. `ORDER BY marks DESC` sorts the remaining rows from the largest mark to the smallest.
+5. The semicolon ends the query. The statement reads data from its temporary values and does not modify a stored table.
+
+### Modify the SQL Query: Practice Exercise
+
+1. Change the filter to show marks of at least 85. Predict which rows remain.
+2. Sort the result in ascending order and compare it with the expected result above.
+3. Add one more student and mark, then choose a filter that includes the new row.
+
+## Related Articles
+
+- [Database Concepts and Structure in PostgreSQL](/postgresql/databases)
+- [Introduction to the DVD Rental Sample Database](/postgresql/dvdrental/dvdrental)
+
+The PostgreSQL documentation explains relational tables and row ordering [3], as well as how constraints restrict accepted data [4].
+
+## References
+
+[1] PostgreSQL Global Development Group, “System Information Functions and Operators,” *PostgreSQL Documentation*. [Online]. Available: https://www.postgresql.org/docs/current/functions-info.html. Accessed: Dec. 24, 2026.
+
+[2] PostgreSQL Global Development Group, “VALUES Lists,” *PostgreSQL Documentation*. [Online]. Available: https://www.postgresql.org/docs/current/queries-values.html. Accessed: Dec. 24, 2026.
+
+[3] PostgreSQL Global Development Group, “Concepts,” *PostgreSQL Documentation*. [Online]. Available: https://www.postgresql.org/docs/current/tutorial-concepts.html. Accessed: Dec. 24, 2026.
+
+[4] PostgreSQL Global Development Group, “Constraints,” *PostgreSQL Documentation*. [Online]. Available: https://www.postgresql.org/docs/current/ddl-constraints.html. Accessed: Dec. 24, 2026.
