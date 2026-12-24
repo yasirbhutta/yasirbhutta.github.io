@@ -240,6 +240,11 @@ Choose a mutable type when the data needs in-place updates. Choose an immutable 
 - A dictionary key must be hashable; not every immutable value is hashable.
 - Mutability by itself does not determine thread safety.
 
+## Related articles
+
+- [Python basic data types](/python/data-types/basic-data-types)
+- [Type hints in Python](/python/data-types/type-hints)
+  
 ## References
 
 [1] Python Software Foundation, “Data model: Objects, values and types,” *Python 3 Documentation*. [Online]. Available: https://docs.python.org/3/reference/datamodel.html#objects-values-and-types. [Accessed: Dec. 22, 2026].
@@ -248,7 +253,4 @@ Choose a mutable type when the data needs in-place updates. Choose an immutable 
 
 [3] Python Software Foundation, “Hashable,” *Python Glossary*. [Online]. Available: https://docs.python.org/3/glossary.html#term-hashable. [Accessed: Dec. 22, 2026].
 
-## Related articles
 
-- [Python basic data types](/python/data-types/basic-data-types)
-- [Type hints in Python](/python/data-types/type-hints)
