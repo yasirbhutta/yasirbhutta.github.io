@@ -5,8 +5,6 @@ description: "Practice common PostgreSQL tasks: create a database and table, ins
 keywords: common PostgreSQL tasks, CREATE DATABASE, CREATE TABLE, INSERT INTO, SELECT query, UPDATE PostgreSQL, DELETE PostgreSQL, SQL CRUD examples, PostgreSQL tutorial for beginners
 ---
 
-# Common Database Tasks in PostgreSQL
-
 PostgreSQL users perform database tasks with SQL and command-line tools. This lesson introduces creating a database, defining a table, inserting and retrieving rows, updating data, and deleting a row.
 
 Use a practice server and database for these exercises. The sample `students` table below is a teaching example. Do not run practice changes against important or production data.

@@ -5,7 +5,7 @@ description: "Learn when PostgreSQL template cloning is suitable, the connection
 keywords: copy PostgreSQL database, clone PostgreSQL database, CREATE DATABASE TEMPLATE, PostgreSQL template database, database copy tutorial
 ---
 
-# Copy a PostgreSQL Database with a Template
+## Copy a PostgreSQL Database with a Template
 
 PostgreSQL can make a copy of a database on the same server by using the source database as a template. This is useful for creating a practice copy when the source is not in use. [1] It is not a general backup or cross-server migration method. For backups and transfers, use PostgreSQL’s dump and restore tools. [2], [3]
 

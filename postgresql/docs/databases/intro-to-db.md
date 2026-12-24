@@ -5,8 +5,6 @@ description: "Learn the difference between data and information, understand basi
 keywords: introduction to databases, PostgreSQL for beginners, data and information, database concepts, DBMS, RDBMS, PostgreSQL version query
 ---
 
-# Introduction to Databases and PostgreSQL
-
 This lesson introduces common database terms and shows how to check which PostgreSQL server is connected to your query tool.
 
 ## Learning objectives

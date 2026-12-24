@@ -5,8 +5,6 @@ description: "Learn how a relational database management system organizes data i
 keywords: what is an RDBMS, relational database management system, relational database, RDBMS meaning, tables rows columns, primary key, foreign key, database relationships, PostgreSQL relational database, RDBMS examples
 ---
 
-# What Is a Relational Database Management System (RDBMS)?
-
 A **relational database management system (RDBMS)** is a database management system built around the relational model. In beginner terms, it organizes much of its data in tables and lets tables be related through defined columns and constraints. PostgreSQL is an RDBMS. [1]
 
 ## Tables, rows, and columns

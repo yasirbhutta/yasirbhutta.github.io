@@ -1,11 +1,9 @@
 ---
 layout: page
-title: "PostgreSQL Database Lessons: Concepts and Management"
+title: "PostgreSQL Database: Concepts and Management"
 description: "Study database fundamentals, DBMS and relational concepts, then learn how to create, copy, rename, and drop PostgreSQL databases."
 keywords: PostgreSQL database lessons, database concepts, DBMS, RDBMS, create PostgreSQL database, copy database, rename database, drop database
 ---
-
-# PostgreSQL Database Concepts and Management
 
 This section introduces database concepts and PostgreSQL database administration tasks. Start with the foundation lessons, then use the management lessons to practise common database operations.
 

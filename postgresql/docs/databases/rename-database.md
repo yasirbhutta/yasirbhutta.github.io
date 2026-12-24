@@ -5,7 +5,7 @@ description: "Rename a PostgreSQL database with ALTER DATABASE, check the requir
 keywords: rename PostgreSQL database, ALTER DATABASE RENAME, PostgreSQL database rename tutorial, rename database pgAdmin
 ---
 
-# Rename a Database in PostgreSQL
+## Rename a Database in PostgreSQL
 
 Use `ALTER DATABASE ... RENAME TO` to change a database name. Before renaming, connect to a different database and make sure the target database has no other active connections.
 
