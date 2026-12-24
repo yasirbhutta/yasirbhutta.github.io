@@ -1,199 +1,81 @@
 ---
 layout: page
-title: Fix 'psql' is not recognized on Windows
-description: Solutions to fix the 'psql' is not recognized error on Windows by adding PostgreSQL to PATH or reinstalling PostgreSQL with psql.
-keywords: psql not recognized, PostgreSQL PATH, Windows environment variables, PostgreSQL installation, pgAdmin, psql windows error
+title: "How to Rename a Database in PostgreSQL"
+description: "Rename a PostgreSQL database with ALTER DATABASE, check the required privileges, and verify the new name safely."
+keywords: rename PostgreSQL database, ALTER DATABASE RENAME, PostgreSQL database rename tutorial, rename database pgAdmin
 ---
 
+# Rename a Database in PostgreSQL
 
-# Renaming a Database in PostgreSQL
+Use `ALTER DATABASE ... RENAME TO` to change a database name. Before renaming, connect to a different database and make sure the target database has no other active connections.
 
-Student Notes | Database Management Systems (DBMS)
+## Requirements
 
-## 1. Introduction
+- The role must own the database or be a superuser. A non-superuser owner also needs the `CREATEDB` privilege. [1]
+- You cannot rename the database to which your current session is connected.
+- Other active sessions can prevent the rename. Close or disconnect clients that use the target database.
+- The new name must not already exist.
 
-Sometimes, we create a database with an incorrect name or want to change its name to something more meaningful.
+## Example: Rename `college` to `university`
 
-PostgreSQL provides the `ALTER DATABASE` command to rename an existing database.
+Connect to another database on the same server, such as `postgres`, and run:
 
-Example:
-
-Suppose we have created a database named:
-
-`college`
-
-Now, we want to change its name to:
-
-`university`
-
-We can rename the database without creating a new one.
-
-## 2. What is ALTER DATABASE?
-
-`ALTER DATABASE` is an SQL command used to modify the properties of an existing database.
-
-We can use this command to:
-
-- Rename a database.
-- Change the database owner.
-- Modify certain database settings.
-
-In this lesson, we will learn how to rename a database.
-
-## 3. SQL Syntax
-
-The general syntax for renaming a database is:
-
-```
-ALTER DATABASE old_database_name
-RENAME TO new_database_name;
-```
-
-Explanation:
-
-| Part                | Description                                |
-| ------------------- | ------------------------------------------ |
-| `ALTER DATABASE`    | Specifies the database we want to modify.  |
-| `old_database_name` | Current name of the database.              |
-| `RENAME TO`         | Specifies that we want to change its name. |
-| `new_database_name` | New name of the database.                  |
-
-## 4. Practical Example
-
-Suppose we have an existing database named `college`.
-
-We want to rename it to `university`.
-
-SQL Command:
-
-```
+```sql
 ALTER DATABASE college
 RENAME TO university;
 ```
 
-Explanation:
+Expected result: the rename succeeds. In `psql`, PostgreSQL reports the command tag `ALTER DATABASE`.
 
-1. `ALTER DATABASE` tells PostgreSQL that we want to modify a database.
+### Understand the SQL command
+
+1. `ALTER DATABASE` changes an existing database’s attributes.
 2. `college` is the current database name.
-3. `RENAME TO` specifies the renaming operation.
-4. `university` is the new database name.
+3. `RENAME TO` begins the rename operation.
+4. `university` is the new name.
+5. The semicolon ends the statement.
 
-Expected Result
+### Modify the command
 
-ALTER DATABASE
+1. Rename a database named `school` to `campus`.
+2. Write a query that checks whether `campus` exists.
+3. Explain why the command must run from a different database connection.
 
-PostgreSQL displays this message when the database is successfully renamed.
+## Verify the new name
 
-## 5. Important Conditions Before Renaming
-
-PostgreSQL has some important restrictions when renaming a database.
-
-1. You must have permission to rename the database.
-2. You cannot rename the database to a name that already exists.
-3. You cannot rename the database while connected to that same database.
-4. Other active connections to the database must be closed before renaming it.
-
-Important: Always connect to another database, such as `postgres`, before renaming your target database.
-
-## 6. Rename a Database Using pgAdmin
-
-We can also rename a database using pgAdmin.
-
-Follow these steps:
-
-[postgresql - How restore a Heroku PG database on a MAC - Stack Overflow](https://images.openai.com/static-rsc-4/_wgpKzr71vBVOKeZ_p01HsaUkZxBNey8KZzau5bJYsvfSe5KS4N3Mhhvo23UsN8NiuJfw0K4pU7KvYD_4YR3kTFT_cpJZy2eqPw7aFL9LjzbMreJUKe-Q5y2Hky-ilV2Riwng35kS8uDm-QMe1UT9zY0pEdjZfMPSwNm7nIZclY?purpose=inline)
-
-[stackoverflow.com](https://stackoverflow.com/questions/49477196/how-restore-a-heroku-pg-database-on-a-mac?utm_source=chatgpt.com)
-
-1. Open pgAdmin.
-2. Connect to your PostgreSQL server.
-3. Expand the Databases section.
-4. Right-click the database you want to rename.
-5. Select Properties.
-
-[How to Rename Databases in PostgreSQL — CommandPrompt Inc.](https://images.openai.com/static-rsc-4/0-UbUHxLQntj9_whyRVkLqYneeL9lg3dJxRMYCDCYFjzpe1OHLN9XE-IyH1NzaLsPnQ3sOzMJe48ddLVh-aojvgK2usToSGj-oUWc-llNsY_sfyW0wTslJUH8EO6OBV_6VsIyVRKwF1TqBBB3Z8U0hyXgLx5vi6Cn0WvqMNIlM0?purpose=inline)
-
-[commandprompt.com](https://www.commandprompt.com/education/rename-databases-postgresql/?utm_source=chatgpt.com)
-
-6. Open the General tab.
-7. Change the database name from `college` to `university`.
-8. Click Save.
-
-Note: If the database has active connections, close those connections before saving the new name.
-
-## 7. Rename a Database Using SQL in pgAdmin
-
-We can also perform this task through the Query Tool.
-
-Step 1: Connect to another database
-
-For example, select the `postgres` database in pgAdmin and open its Query Tool.
-
-Step 2: Execute the following command
-
-```
-ALTER DATABASE college
-RENAME TO university;
-```
-
-Step 3: Verify the result
-
-Execute:
-
-```
+```sql
 SELECT datname
-FROM pg_database;
+FROM pg_database
+WHERE datname IN ('college', 'university')
+ORDER BY datname;
 ```
 
-The database list should now contain `university` instead of `college`.
+After a successful rename, the result contains `university` and no longer contains `college`.
 
-## 8. Common Errors
+## Rename a database in pgAdmin
 
-| Error                                     | Reason                           | Solution                                          |
-| ----------------------------------------- | -------------------------------- | ------------------------------------------------- |
-| Database is being accessed by other users | Active connections exist         | Close other connections                           |
-| Cannot rename the currently open database | Connected to the target database | Connect to `postgres` first                       |
-| Database already exists                   | New name is already in use       | Choose another name                               |
-| Permission denied                         | Insufficient privileges          | Use an authorized database owner or administrator |
+The exact menu labels can vary by pgAdmin version.
 
-## 9. Practice Exercises
+1. Connect to the PostgreSQL server and select a database other than the one being renamed.
+2. In the browser tree, right-click the target database and open **Properties**.
+3. Change the name in the General tab and save the change.
+4. Refresh the database list and confirm the new name.
 
-Exercise 1: Write SQL Commands
+## Common errors
 
-Write SQL commands to perform the following tasks:
+| Problem | Cause | What to check |
+|---|---|---|
+| The target database is currently open | The session is connected to the database being renamed. | Connect to `postgres` or another database first. |
+| The database is being accessed by other users | Other sessions are connected to the target. | Ask clients to disconnect, then retry. |
+| The new name is already in use | Another database already has that name. | Choose a unique name. |
+| Permission denied | The role lacks the required ownership or privilege. | Ask the database owner or administrator to perform the operation. |
 
-1. Rename `school` to `college`.
-2. Rename `college` to `university`.
-3. Rename `student_db` to `students`.
-4. Rename `library` to `central_library`.
+## Related lessons
 
-Exercise 2: Practical Activity
+- [Create a database](/postgresql/databases/create-database)
+- [Copy a database](/postgresql/databases/copy-database)
+- [Drop a database](/postgresql/databases/drop-database)
 
-Perform these tasks using pgAdmin:
+## Official references
 
-1. Create a database named `my_college`.
-2. Connect to the `postgres` database.
-3. Rename `my_college` to `my_university`.
-4. Verify the new database name.
-5. Open the database list and confirm that the old name no longer exists.
-
-## 10. Review Questions
-
-1. Which SQL command is used to rename a database?
-2. What is the purpose of `ALTER DATABASE`?
-3. Write the general syntax for renaming a database.
-4. Can we rename a database while connected to it?
-5. Why should we close active connections before renaming?
-6. How can we verify that a database has been renamed?
-7. What happens if the new database name already exists?
-
-## 11. Quick Revision
-
-| Task            | SQL Command                                    |
-| --------------- | ---------------------------------------------- |
-| Create database | `CREATE DATABASE college;`                     |
-| Rename database | `ALTER DATABASE college RENAME TO university;` |
-| List databases  | `SELECT datname FROM pg_database;`             |
-
-Key Takeaway: The `ALTER DATABASE ... RENAME TO` command is used to change the name of an existing PostgreSQL database. Always connect to a different database, such as `postgres`, before performing the renaming operation.
-
+[1] PostgreSQL Global Development Group, “ALTER DATABASE,” *PostgreSQL Documentation*. [Online]. Available: https://www.postgresql.org/docs/current/sql-alterdatabase.html. Accessed: Dec. 24, 2026.
