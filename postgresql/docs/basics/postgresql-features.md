@@ -1,108 +1,92 @@
-# Lesson 1.6: PostgreSQL Features and Advantages
-
-## 1. Introduction
-
-PostgreSQL provides many features that make it suitable for small applications as well as large database systems.
-
-## 2. Important Features
-
-### 2.1 Open Source
-
-PostgreSQL is available under an open-source license. Organizations can use it without purchasing a commercial PostgreSQL license.
-
-### 2.2 Relational Database Support
-
-It stores structured data in tables and supports relationships between tables.
-
-### 2.3 SQL Support
-
-PostgreSQL supports SQL commands for creating, retrieving, updating, and deleting data.
-
-### 2.4 Data Integrity
-
-PostgreSQL supports constraints such as:
-
-- PRIMARY KEY
-- FOREIGN KEY
-- UNIQUE
-- NOT NULL
-- CHECK
-
-These constraints help maintain accurate and consistent data.
-
-### 2.5 Security
-
-PostgreSQL provides user roles, authentication methods, and permissions to control database access.
-
-### 2.6 Transactions
-
-PostgreSQL supports transactions and ACID properties.
-
-ACID stands for:
-
-- Atomicity
-- Consistency
-- Isolation
-- Durability
-
-These properties help ensure reliable database operations.
-
-### 2.7 Backup and Recovery
-
-PostgreSQL provides tools for backing up and restoring databases.
-
-### 2.8 JSON Support
-
-PostgreSQL supports JSON and JSONB data types for storing and working with JSON documents.
-
-### 2.9 Extensibility
-
-PostgreSQL supports extensions that can add additional features and functionality.
-
-### 2.10 Cross-Platform Support
-
-PostgreSQL runs on major operating systems, including Windows, Linux, and macOS.
-
-## 3. Advantages of PostgreSQL
-
-1. Free and open source.
-2. Reliable data management.
-3. Strong data integrity.
-4. Supports complex SQL queries.
-5. Provides security and permission management.
-6. Supports large databases and multiple users.
-7. Provides advanced data types.
-8. Supports backup and recovery.
-9. Has an active community and documentation.
-10. Can be extended for different requirements.
-
-## 4. PostgreSQL vs MySQL
-
-| Feature | PostgreSQL | MySQL |
-|---|---|---|
-| Type | Relational DBMS | Relational DBMS |
-| License | Open source | Open source with commercial editions |
-| SQL Support | Extensive SQL support | Extensive SQL support |
-| JSON Support | JSON and JSONB | JSON |
-| Extensibility | Strong extension support | Extensible through various mechanisms |
-| Common Usage | Complex applications and data systems | Web applications and business systems |
-
-Both are widely used database systems. The appropriate choice depends on application requirements.
-
-## 5. Quick Summary
-
-- PostgreSQL is open-source database software.
-- It supports SQL, transactions, security, and data integrity.
-- It supports JSON and advanced data types.
-- It can be used for many types of applications.
-
-## Practice Questions
-
-1. Write five features of PostgreSQL.
-2. What is data integrity?
-3. What are ACID properties?
-4. Does PostgreSQL support JSON?
-5. Write five advantages of PostgreSQL.
-6. Give two differences between PostgreSQL and MySQL.
-
 ---
+layout: page
+title: "PostgreSQL Features and Advantages: Integrity, SQL, and JSON"
+description: "Explore PostgreSQL features including relational data, constraints, transactions, access control, JSON, extensions, and backup tools, with notes on when these capabilities help."
+keywords: PostgreSQL features, PostgreSQL advantages, PostgreSQL transactions, PostgreSQL ACID, PostgreSQL constraints, PostgreSQL JSONB, PostgreSQL roles and privileges, pg_dump, PostgreSQL extensions, open source database
+---
+
+# PostgreSQL Features and Advantages
+
+PostgreSQL is an open-source object-relational database management system. It supports SQL and provides features for storing, querying, protecting, and maintaining data. Which features matter most depends on the application and how PostgreSQL is configured. [1]
+
+## Important PostgreSQL features
+
+### Open-source license
+
+PostgreSQL is released under the PostgreSQL License. The license permits use, copying, modification, and distribution under its stated terms. Read the license before redistributing PostgreSQL or bundling it with another product. [2]
+
+### Relational data and SQL
+
+PostgreSQL organizes relational data in tables with rows and columns. SQL can define database objects, query data, and make changes. PostgreSQL also provides features beyond the basic relational model.
+
+### Data types and constraints
+
+PostgreSQL supports many built-in data types. Constraints such as `PRIMARY KEY`, `FOREIGN KEY`, `UNIQUE`, `NOT NULL`, and `CHECK` let a database enforce specified rules when data is inserted or updated. Constraints improve consistency for those rules, but cannot guarantee that all facts are correct. [3]
+
+### Transactions
+
+A transaction groups database operations into a unit that can be committed or rolled back. PostgreSQL provides transaction behavior associated with ACID: atomicity, consistency, isolation, and durability. Applications still need to use transactions appropriately. [4]
+
+### Roles and privileges
+
+PostgreSQL uses roles and privileges to control who can connect to databases and work with database objects. Administrators must configure access according to the application’s security needs. [5]
+
+### JSON and JSONB
+
+PostgreSQL provides `json` and `jsonb` data types for JSON values in table columns. This lets a relational database store and query some document-shaped data; it does not turn PostgreSQL into a document database management system. [6]
+
+### Extensions
+
+Extensions can add features to PostgreSQL. Availability and behavior depend on the extension and the PostgreSQL installation. An extension may need to be installed and enabled by an administrator.
+
+### Backup and restore tools
+
+`pg_dump` can export one PostgreSQL database in a SQL script or archive format. `pg_restore` can restore an archive created by `pg_dump`. These tools are part of a backup strategy, but organizations need to plan storage, retention, recovery goals, and restore testing. They are not a complete backup plan by themselves. [7], [8]
+
+## Why teams choose PostgreSQL
+
+PostgreSQL may be a good fit when a project needs relational tables, SQL, defined data rules, transactions, configurable access control, JSON types, or extension support. It is used in web applications, business systems, education, analytics, and other domains.
+
+No database product is the best choice for every project. Consider data shape, workload, integrations, operational expertise, security requirements, and the support model before choosing a system.
+
+## Summary
+
+- PostgreSQL is open-source object-relational database software.
+- It supports SQL, relational tables, constraints, and transactions.
+- Roles and privileges provide configurable access control.
+- `json` and `jsonb` support JSON values in table columns.
+- Backup tools are useful parts of a recovery plan, which should be tested.
+
+## Practice questions
+
+1. What does PostgreSQL’s open-source license permit?
+2. How can a `CHECK` constraint help protect data?
+3. What does a transaction group together?
+4. What is one difference between `json` and `jsonb` that you would investigate in the documentation?
+5. What does `pg_dump` export, and why should restores be tested?
+6. Name two project requirements that could influence a database choice.
+
+## Related articles
+
+- [Introduction to PostgreSQL](/postgresql/basics/intro-postgresql)
+- [Common Database Tasks in PostgreSQL](/postgresql/basics/common-tasks)
+- [Database Management Systems](/postgresql/databases/dbms)
+- [PostgreSQL database backup and restore](/postgresql/backup-restore)
+
+## Official references
+
+[1] PostgreSQL Global Development Group, “What Is PostgreSQL?,” *PostgreSQL Documentation*. [Online]. Available: https://www.postgresql.org/docs/current/intro-whatis.html. Accessed: Dec. 24, 2026.
+
+[2] PostgreSQL Global Development Group, “License.” [Online]. Available: https://www.postgresql.org/about/licence/. Accessed: Dec. 24, 2026.
+
+[3] PostgreSQL Global Development Group, “Constraints,” *PostgreSQL Documentation*. [Online]. Available: https://www.postgresql.org/docs/current/ddl-constraints.html. Accessed: Dec. 24, 2026.
+
+[4] PostgreSQL Global Development Group, “Transactions,” *PostgreSQL Documentation*. [Online]. Available: https://www.postgresql.org/docs/current/tutorial-transactions.html. Accessed: Dec. 24, 2026.
+
+[5] PostgreSQL Global Development Group, “Database Roles,” *PostgreSQL Documentation*. [Online]. Available: https://www.postgresql.org/docs/current/user-manag.html. Accessed: Dec. 24, 2026.
+
+[6] PostgreSQL Global Development Group, “JSON Types,” *PostgreSQL Documentation*. [Online]. Available: https://www.postgresql.org/docs/current/datatype-json.html. Accessed: Dec. 24, 2026.
+
+[7] PostgreSQL Global Development Group, “pg_dump,” *PostgreSQL Documentation*. [Online]. Available: https://www.postgresql.org/docs/current/app-pgdump.html. Accessed: Dec. 24, 2026.
+
+[8] PostgreSQL Global Development Group, “pg_restore,” *PostgreSQL Documentation*. [Online]. Available: https://www.postgresql.org/docs/current/app-pgrestore.html. Accessed: Dec. 24, 2026.
