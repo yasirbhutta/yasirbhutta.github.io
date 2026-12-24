@@ -1,3 +1,10 @@
+---
+layout: page
+title: "Introduction to Databases and PostgreSQL: Core Concepts and Examples"
+description: "Learn what data, information, databases, DBMSs, and PostgreSQL are. Explore database benefits, relational concepts, and the dvdrental sample database with beginner-friendly examples."
+keywords: introduction to databases, PostgreSQL for beginners, database concepts, data and information, DBMS and RDBMS, relational database basics, PostgreSQL sample database, dvdrental database, database tables rows columns, PostgreSQL tutorial
+---
+
 # Module 1: Introduction to Databases and PostgreSQL
 
 # Lesson 1.1: Introduction to Databases
