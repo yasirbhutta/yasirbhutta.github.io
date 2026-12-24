@@ -1,50 +1,58 @@
-# Lesson 1.5: Introduction to PostgreSQL
+---
+layout: page
+title: "Introduction to PostgreSQL: What It Is and How to Start"
+description: "Learn what PostgreSQL is, what open source means, and how SQL is used with PostgreSQL. Try beginner-friendly queries and find related lessons."
+keywords: introduction to PostgreSQL, PostgreSQL for beginners, what is PostgreSQL, PostgreSQL RDBMS, PostgreSQL SQL, PostgreSQL version query, PostgreSQL license, PostgreSQL tutorial, pgAdmin, psql
+---
 
-## 1. What Is PostgreSQL?
+# Introduction to PostgreSQL
 
-PostgreSQL is a powerful, open-source relational database management system (RDBMS).
+PostgreSQL is an open-source database management system. It stores and manages data, and it supports SQL for defining, retrieving, and changing data. PostgreSQL is commonly described as a relational database management system (RDBMS); the official documentation also describes it as an object-relational DBMS. [1]
 
-It is used to store, organize, retrieve, and manage data.
+## What does open source mean?
 
-PostgreSQL uses SQL (Structured Query Language) to communicate with relational databases.
+Open-source software is released under a license that explains how people may use, study, modify, and distribute it. PostgreSQL is released under the PostgreSQL License, which permits these activities under its stated terms. [2]
 
-In simple words:
+## What is SQL?
 
-**PostgreSQL is database software that helps us create databases and manage information using SQL.**
+**SQL** stands for **Structured Query Language**. It is used to work with relational databases. With SQL, you can:
 
-## 2. What Does Open Source Mean?
+- Create databases and tables.
+- Insert, retrieve, update, and delete records.
+- Define constraints and relationships.
+- Manage permissions.
 
-Open-source software is software whose source code is available under a license that allows users to use, study, modify, and distribute it according to the license terms.
+PostgreSQL implements SQL and also provides PostgreSQL-specific features. Use the PostgreSQL documentation when checking exact syntax and behavior.
 
-PostgreSQL is available free of charge under the PostgreSQL License, a permissive open-source license.
+## First PostgreSQL queries
 
-## 3. What Is SQL?
+You can run SQL after connecting to a PostgreSQL server, for example through pgAdmin’s Query Tool or the `psql` command-line client.
 
-SQL stands for **Structured Query Language**.
+### Example: Check the Server Version
 
-It is used to communicate with relational database systems.
-
-Using SQL, we can:
-
-- Create databases.
-- Create tables.
-- Insert records.
-- Retrieve records.
-- Update records.
-- Delete records.
-- Manage database permissions.
-
-## 4. First PostgreSQL Query
-
-After connecting to a PostgreSQL database, we can execute an SQL command.
+The PostgreSQL `version()` function returns text describing the server version. This query helps you identify the PostgreSQL server your client is connected to. [3]
 
 ```sql
 SELECT version();
 ```
 
-This command displays information about the installed PostgreSQL version.
+Expected result: one row containing a text description of the connected server’s version. The exact text depends on the server.
 
-Another simple query is:
+### Understand the SQL Query: Line-by-Line Explanation
+
+1. `SELECT` asks PostgreSQL to return a result.
+2. `version()` calls a PostgreSQL system information function. Its result is text.
+3. The semicolon ends the SQL statement.
+
+### Modify the SQL Query: Practice Exercise
+
+1. Run the query using your PostgreSQL connection and write down the version string it returns.
+2. Find the `current_database()` function in the PostgreSQL documentation and write a query that shows the connected database name.
+3. Return both the database name and server version in one query. Give each result a clear column alias.
+
+### Example: Return a Text Value
+
+A `SELECT` statement can return an expression even when no table is named. Here, PostgreSQL returns a text value. This is a small way to confirm that a query can run and produce a result. [4]
 
 ```sql
 SELECT 'Hello, PostgreSQL!';
@@ -56,42 +64,62 @@ Expected result:
 |---|
 | Hello, PostgreSQL! |
 
-## 5. Understanding the Query
+### Understand the SQL Query: Line-by-Line Explanation
 
-```sql
-SELECT 'Hello, PostgreSQL!';
-```
+1. `SELECT` begins a query that returns a result.
+2. `'Hello, PostgreSQL!'` is a text literal. Single quotes mark a string value in SQL.
+3. PostgreSQL gives the result column a default name, `?column?`, because the query does not assign an alias.
+4. The semicolon ends the statement.
 
-- `SELECT` is an SQL command used to retrieve or calculate a result.
-- `'Hello, PostgreSQL!'` is a text value.
-- `;` marks the end of the SQL statement.
+### Modify the SQL Query: Practice Exercise
 
-## 6. PostgreSQL Applications
+1. Change the message so it greets PostgreSQL beginners. Predict the returned text.
+2. Add an alias such as `message` to the output column and note how the result heading changes.
+3. Write a query that returns two text values with separate, descriptive column aliases.
 
-PostgreSQL is used in:
+## Where PostgreSQL is used
 
-- Web applications
-- University management systems
-- Banking and financial systems
-- E-commerce websites
-- Business applications
-- Data analysis systems
-- Geographic information systems
+PostgreSQL can support many kinds of applications, including:
 
-## 7. Quick Summary
+- Web and mobile applications.
+- University and student management systems.
+- Banking and financial software.
+- E-commerce and business systems.
+- Data analysis and reporting tools.
+- Geographic information systems, often with the PostGIS extension.
 
-- PostgreSQL is an open-source relational DBMS.
-- It stores and manages data.
-- It uses SQL to communicate with databases.
-- It supports a wide range of applications.
+Whether PostgreSQL is suitable depends on the project’s requirements and how the system is designed and operated.
 
-## Practice Questions
+## Summary
+
+- PostgreSQL is an open-source object-relational database management system.
+- It stores and manages data and supports SQL.
+- The PostgreSQL License allows use, modification, and distribution under its terms.
+- `SELECT` can return data from tables or evaluate expressions.
+- `version()` returns information about the connected PostgreSQL server.
+
+## Practice questions
 
 1. What is PostgreSQL?
-2. What does RDBMS stand for?
-3. What does open-source mean?
-4. What does SQL stand for?
-5. Write two examples of applications that can use PostgreSQL.
-6. What is the purpose of `SELECT version();`?
+2. What does open source mean, and where can you read PostgreSQL’s license terms?
+3. What does SQL stand for?
+4. What does `SELECT version();` return?
+5. Give two examples of applications that could use PostgreSQL.
 
----
+## Related articles
+
+- [What Is a Database?](/postgresql/databases/what-db)
+- [Database Management Systems](/postgresql/databases/dbms)
+- [Relational Database Management Systems](/postgresql/databases/rdbms)
+- [PostgreSQL Features](/postgresql/basics/postgresql-features)
+- [Getting Started with psql](/postgresql/psql)
+
+## Official references
+
+[1] PostgreSQL Global Development Group, “What Is PostgreSQL?,” *PostgreSQL Documentation*. [Online]. Available: https://www.postgresql.org/docs/current/intro-whatis.html. Accessed: Dec. 24, 2026.
+
+[2] PostgreSQL Global Development Group, “License.” [Online]. Available: https://www.postgresql.org/about/licence/. Accessed: Dec. 24, 2026.
+
+[3] PostgreSQL Global Development Group, “System Information Functions and Operators,” *PostgreSQL Documentation*. [Online]. Available: https://www.postgresql.org/docs/current/functions-info.html. Accessed: Dec. 24, 2026.
+
+[4] PostgreSQL Global Development Group, “SELECT,” *PostgreSQL Documentation*. [Online]. Available: https://www.postgresql.org/docs/current/sql-select.html. Accessed: Dec. 24, 2026.
