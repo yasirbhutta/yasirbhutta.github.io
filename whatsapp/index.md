@@ -8,7 +8,7 @@ keywords: whatsapp, articles, use, effects, filters
 
 **Articles:**
 
-1. [How to use effects, filters, and backgrounds (Android)](docs/whatsapp-effects-filters-background.md) 
+1. [How to use effects, filters, and backgrounds (Android)](/whatsapp/use-effects-filters-backgrounds-android/)
 
 **Popular Articles**
 
