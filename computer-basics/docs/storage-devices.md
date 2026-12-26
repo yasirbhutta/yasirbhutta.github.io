@@ -31,13 +31,14 @@ keywords: storage devices, types of storage devices, HDD vs SSD, USB flash drive
   - [Multiple Choice (Select the best answer)](#multiple-choice-select-the-best-answer)
   - [Exercises](#exercises)
   - [Review Questions](#review-questions)
+  - [Related Articles](#related-articles)
   - [References and Bibliography](#references-and-bibliography)
 
 ## Data Storage Device
 
-- A data storage device is a device for storing information (data).
+- A data storage device is a device for storing information (data) [1].
 
-**Computer data Storage:** Capability of the computer to remember data is called computer data storage or memory.
+**Computer data Storage:** Capability of the computer to remember data is called computer data storage or memory [1].
 
 ## Hierarchy of storage
 
@@ -51,7 +52,7 @@ keywords: storage devices, types of storage devices, HDD vs SSD, USB flash drive
 - It is also called main memory or Direct Access Memory.
 - A program must be loaded into RAM before execution.
 - It is the only one directly accessible to the CPU. CPU continuously reads instructions stored there and executes them.
-- RAM is a volatile memory as the information or instructions stored in it will be lost if the power is switched off.
+- RAM is a volatile memory as the information or instructions stored in it will be lost if the power is switched off [2].
 RAM
 
 ![ram](/images/content/computer-basics/ram_512x.jpg)
@@ -72,7 +73,7 @@ Image by [Pixabay](https://www.pexels.com/photo/pen-technology-computer-pc-40879
 
 - Secondary memory (or secondary storage) is the slowest and cheapest form from primary memory.
 - It cannot be processed directly by the CPU. It must first be copied into primary storage (also known as RAM).
-- Secondary memory devices include magnetic disks like hard disks and floppy disks ; optical disks such as CDROMs and DVD; and magnetic tapes.
+- Secondary memory devices include magnetic disks like hard disks and floppy disks; optical disks such as CD-ROMs and DVDs; and magnetic tapes [1], [3].
   
 **Reason To USE Storage Devices:**
 
@@ -122,7 +123,7 @@ Flash memory devices use `electronic circuits` to store data. These devices incl
 ##### solid-state drive (SSD)
 
 - A solid-state drive (SSD) is a new generation of storage device that replaces a traditional hard disk drive (HDD).
-- SSDs use flash memory, which is much faster than the magnetic platters used in HDDs.
+- SSDs use flash memory and have no moving parts. They can provide faster access than HDDs for many common tasks [4].
 - This makes SSDs ideal for applications that require fast access to data, such as operating systems, applications, and games.
 
 ![ssd](/images/content/computer-basics/ssd.png)
@@ -358,16 +359,20 @@ Overall, flash memory is a versatile and reliable storage solution for various e
 - Explain the concept of optical storage devices and their utilization in computer systems. Provide examples and describe their capacities.
 - How does flash memory technology revolutionize data storage compared to traditional magnetic storage? Discuss the benefits and applications of flash memory devices such as USB flash drives and solid-state drives (SSDs).
 
+## Related Articles
+
+- [What is a computer?](/computer-basics/docs/computer.html) — Review how a computer processes and stores data.
+- [Computer hardware components](/computer-basics/docs/hardware.html) — Learn about RAM, processors, and other hardware used with storage devices.
+- [Number systems and bit patterns](/computer-basics/docs/number-systems.html) — Explore how computers represent data with bits and binary patterns.
+
 ## References and Bibliography
 
-[1] GeeksforGeeks, “Secondary Memory,” *GeeksforGeeks*. [Online]. Available: [https://www.geeksforgeeks.org/secondary-memory/](https://www.geeksforgeeks.org/secondary-memory/). [Accessed: Dec. 5, 2026].
+[1] S. Susnjara, M. Goodwin, and I. Smalley, “What is data storage?,” *IBM Think*, Jun. 8, 2021, updated Jul. 13, 2026. [Online]. Available: [https://www.ibm.com/think/topics/data-storage](https://www.ibm.com/think/topics/data-storage). [Accessed: Dec. 24, 2026].
 
-[2] IBM, “What Is Computer Data Storage?” *IBM*. [Online]. Available: [https://www.ibm.com/think/topics/data-storage](https://www.ibm.com/think/topics/data-storage). [Accessed: Dec. 5, 2026].
+[2] OpenStax, “1.2 Computer Hardware and Networks,” in *Workplace Software and Skills*. [Online]. Available: [https://openstax.org/books/workplace-software-skills/pages/1-2-computer-hardware-and-networks](https://openstax.org/books/workplace-software-skills/pages/1-2-computer-hardware-and-networks). [Accessed: Dec. 24, 2026].
 
-[3] Western Digital, “What Is an SSD?” *Western Digital*. [Online]. Available: [https://www.westerndigital.com/solutions/ssd](https://www.westerndigital.com/solutions/ssd). [Accessed: Dec. 5, 2026].
+[3] GeeksforGeeks, “Secondary Memory,” *GeeksforGeeks*, updated Sep. 23, 2025. [Online]. Available: [https://www.geeksforgeeks.org/computer-science-fundamentals/secondary-memory/](https://www.geeksforgeeks.org/computer-science-fundamentals/secondary-memory/). [Accessed: Dec. 24, 2026].
 
-[4] Encyclopaedia Britannica, “Computer Memory,” *Britannica*. [Online]. Available: [https://www.britannica.com/technology/computer-memory](https://www.britannica.com/technology/computer-memory). [Accessed: Dec. 5, 2026].
-
-[5] Y. Bhutta, “Storage Devices Explained: Types, Examples & Uses (HDD, SSD, USB, Cloud),” *Computer Basics*, Yasir Bhutta. [Online]. Available: [https://www.yasirbhutta.com/computer-basics/storage-devices](https://www.yasirbhutta.com/computer-basics/storage-devices). [Accessed: Dec. 5, 2026].
+[4] Western Digital, “HDD vs SSD: Choosing the Right Drive for Your Data,” *Western Digital*. [Online]. Available: [https://www.westerndigital.com/solutions/hdd-vs-ssd](https://www.westerndigital.com/solutions/hdd-vs-ssd). [Accessed: Dec. 24, 2026].
 
 
