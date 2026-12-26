@@ -781,3 +781,10 @@ Isosceles triangle
 
 ### Further reading
 [Python comparison operators](https://docs.python.org/3/library/stdtypes.html#comparisons)
+
+## Related Articles
+
+- [Python if, elif, and else statements](/python/if-elif-else/if-elif-else)
+- [Nested conditions in Python](/python/if-elif-else/nested-conditions)
+- [Truthy and falsy values in Python](/python/if-elif-else/truthy-falsy-values)
+- [Python operators and expressions](/python/operators)
