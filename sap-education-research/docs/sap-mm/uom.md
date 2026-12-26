@@ -15,7 +15,7 @@ breadcrumb:
 url: /sap-education-research/docs/sap-mm/
 ---
 
-In **SAP**, a **measuring unit** (also called **unit of measure**, or **UoM**) is used to define **how quantities of materials are measured and managed** in business processes such as purchasing, inventory management, sales, and production.
+In **SAP**, a **measuring unit** (also called **unit of measure**, or **UoM**) defines how material quantities are measured and managed in business processes such as purchasing, inventory management, sales, and production [1], [2].
 
 ---
 
@@ -30,7 +30,7 @@ For example:
 * 10 **L** (liters)
 * 100 **M** (meters)
 
-SAP supports multiple units for a single material (e.g., base unit, alternative units).
+SAP supports multiple units for a single material, such as a base unit and alternative units [1].
 
 ---
 
@@ -70,14 +70,28 @@ SAP supports multiple units for a single material (e.g., base unit, alternative 
 
 ### 🔧 SAP Table Reference:
 
-* **T006** – Standard SAP table that stores all units of measure.
-* **CUNI** – Transaction code to view/edit units of measure in SAP.
+* **T006** – SAP table used for unit-of-measure data [3].
+* **CUNI** – Transaction code used to maintain units of measure in SAP [3].
 
 ---
 
 ### 📝 How to Use/Assign in SAP:
 
-When creating or updating a material master (TCode: **MM01**, **MM02**, **MM03**), you define:
+When creating or updating a material master (TCode: **MM01**, **MM02**, **MM03**), you define the base unit and any additional units with conversion factors [1], [2]:
 
 * Base Unit of Measure
 * Any additional units (with conversion factors)
+
+## Related Articles
+
+- [SAP material types](/sap-education-research/docs/sap-mm/material-types.html) — Learn how material categories affect procurement and inventory management.
+- [Material, equipment, and asset differences in SAP](/sap-education-research/docs/sap-mm/material-equipment-assets.html) — Understand how a material master record differs from equipment and fixed assets.
+- [NLAG material type in SAP](/sap-education-research/docs/sap-mm/nlag-material.html) — Review how non-stock materials are handled in SAP MM.
+
+## References
+
+[1] SAP SE, “Units of Measure in Inventory Management,” *SAP Help Portal*, SAP S/4HANA, version 2025 FPS02, Oct. 2026. [Online]. Available: [https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/91b21005dded4984bcccf4a69ae1300c/f962bd534f22b44ce10000000a174cb4.html](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/91b21005dded4984bcccf4a69ae1300c/f962bd534f22b44ce10000000a174cb4.html). [Accessed: Dec. 24, 2026].
+
+[2] SAP SE, “Units of Measure and Quantity Specifications,” *SAP Help Portal*. [Online]. Available: [https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/7b24a64d9d0941bda1afa753263d9e39/138bc95360267214e10000000a174cb4.html](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/7b24a64d9d0941bda1afa753263d9e39/138bc95360267214e10000000a174cb4.html). [Accessed: Dec. 24, 2026].
+
+[3] SAP SE, “CDS DDL - DDIC-Based View, Unit and Currency Conversion Functions,” *ABAP Keyword Documentation*, SAP Help Portal. [Online]. Available: [https://help.sap.com/docs/abap-cloud/abap-keywords-standard-abap/cds-ddl-ddic-based-view-unit-and-currency-conversion-functions](https://help.sap.com/docs/abap-cloud/abap-keywords-standard-abap/cds-ddl-ddic-based-view-unit-and-currency-conversion-functions). [Accessed: Dec. 24, 2026].
