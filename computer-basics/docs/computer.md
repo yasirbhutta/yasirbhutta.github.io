@@ -12,6 +12,7 @@ keywords: what is a computer, computer definition, computer basics, how computer
   - [Applications of Computers](#applications-of-computers)
   - [Data, Processing, and Information](#data-processing-and-information)
   - [How a Computer Processes Data](#how-a-computer-processes-data)
+- [Related Articles](#related-articles)
 - [Multiple-Choice Questions](#multiple-choice-questions)
 - [Review Questions](#review-questions)
 - [References](#references)
@@ -26,11 +27,13 @@ keywords: what is a computer, computer definition, computer basics, how computer
 
 ### What Is a Computer?
 
-A computer is a programmable electronic system that follows instructions to accept input, process data, store data or results, and produce output. Output may be displayed, printed, saved, sent to another system, or used to control a device. Computers include personal computers, laptops, servers, smartphones, and computers built into other devices. [^1][^2]
+A computer is an electronic device that follows stored instructions to accept data, process it, store data or results for later use, and produce output [1], [2].
+
+Another concise definition from *Encyclopaedia Britannica* is: “Computer, device for processing, storing, and displaying information” [3].
 
 ![Personal computer system](https://cdn.britannica.com/61/74061-004-9EAD20C7/computer-peripherals-images-laser-printer-inkjet-layout.jpg?s=1500x700&q=85)
 
-*Image: A personal computer and its peripherals. Source: [Encyclopaedia Britannica](https://www.britannica.com/technology/computer).*
+*Image: A personal computer and its peripherals. Source: [Encyclopaedia Britannica](https://www.britannica.com/technology/computer) [3].*
 
 ### Applications of Computers
 
@@ -57,7 +60,7 @@ Processing means carrying out operations on data, such as calculating, comparing
 
 #### Information
 
-Information is data organized or interpreted in a context that helps answer a question or support a decision. The distinction is not absolute: information from one task can become input data for another task. [^3]
+Information is data organized or interpreted in a context that helps answer a question or support a decision. The distinction is not absolute: information from one task can become input data for another task [4].
 
 #### Example: Calculate daily sales
 
@@ -68,21 +71,9 @@ Information is data organized or interpreted in a context that helps answer a qu
 | Storage | Save the figures and total in a spreadsheet for later use |
 | Output information | 37 items were sold in total |
 
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1602443888929206"
-     crossorigin="anonymous"></script>
-<ins class="adsbygoogle"
-     style="display:block; text-align:center;"
-     data-ad-layout="in-article"
-     data-ad-format="fluid"
-     data-ad-client="ca-pub-1602443888929206"
-     data-ad-slot="6296238623"></ins>
-<script>
-     (adsbygoogle = window.adsbygoogle || []).push({});
-</script>
-
 ### How a Computer Processes Data
 
-The information-processing cycle is a useful model for describing how a computer handles a task. One common sequence is input, processing, storage, and output. In practice, data and results may be stored or retrieved at different points. [^2]
+The information-processing cycle is a useful model for describing how a computer handles a task. One common sequence is input, processing, storage, and output. In practice, data and results may be stored or retrieved at different points [1].
 
 1. **Input:** Data and instructions enter the computer, for example when a user enters sales figures in a spreadsheet.
 2. **Processing:** A program performs operations on the data, such as adding the figures.
@@ -99,19 +90,6 @@ A **command** is an instruction given to a computer system, often through a comm
 | Program | Stored instructions run by the computer | A spreadsheet program can store sales figures, calculate a total, and display the result. |
 
 Command names and behavior can vary by operating system and command interpreter. Common programs include word processors, web browsers, image editors, media players, and games.
-
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1602443888929206"
-     crossorigin="anonymous"></script>
-<ins class="adsbygoogle"
-     style="display:block; text-align:center;"
-     data-ad-layout="in-article"
-     data-ad-format="fluid"
-     data-ad-client="ca-pub-1602443888929206"
-     data-ad-slot="6296238623"></ins>
-<script>
-     (adsbygoogle = window.adsbygoogle || []).push({});
-</script>
-
 
 ## Multiple-Choice Questions
 
@@ -173,8 +151,19 @@ Command names and behavior can vary by operating system and command interpreter.
 - How does a command differ from a program? Give one example of each.
 - List three fields where computers are used and describe one task they support in each field.
 
+## Related Articles
+
+- [Computer hardware components](/computer-basics/docs/hardware.html) — Learn about the physical parts of a computer and their functions.
+- [Computer software](/computer-basics/docs/software.html) — Review system software, application software, and common examples.
+- [Computer storage devices](/computer-basics/docs/storage-devices.html) — Compare memory and storage devices used to keep data.
+- [Computer networks](/computer-basics/docs/networks.html) — Learn how computers connect and share data and resources.
+
 ### References
 
-- [^1]: [Computer](https://www.oxfordlearnersdictionaries.com/definition/english/computer), Oxford Advanced Learner’s Dictionary.
-- [^2]: [Computer Hardware and Networks](https://openstax.org/books/workplace-software-skills/pages/1-2-computer-hardware-and-networks), *Workplace Software and Skills*, OpenStax.
-- [^3]: [Introduction to Information Systems](https://openstax.org/books/foundations-information-systems/pages/1-1-introduction-to-information-systems), *Foundations of Information Systems*, OpenStax.
+[1] OpenStax, “1.2 Computer Hardware and Networks,” in *Workplace Software and Skills*. [Online]. Available: [https://openstax.org/books/workplace-software-skills/pages/1-2-computer-hardware-and-networks](https://openstax.org/books/workplace-software-skills/pages/1-2-computer-hardware-and-networks). [Accessed: Dec. 24, 2026].
+
+[2] National Council of Educational Research and Training, *Computer Science—Class XI*, ch. 1, “Computer System,” reprint 2026–27. [Online]. Available: [https://ncert.nic.in/textbook/pdf/kecs101.pdf](https://ncert.nic.in/textbook/pdf/kecs101.pdf). [Accessed: Dec. 24, 2026].
+
+[3] Encyclopaedia Britannica, “Computer,” *Encyclopaedia Britannica*. [Online]. Available: [https://www.britannica.com/technology/computer](https://www.britannica.com/technology/computer). [Accessed: Dec. 24, 2026].
+
+[4] OpenStax, “1.1 Introduction to Information Systems,” in *Foundations of Information Systems*. [Online]. Available: [https://openstax.org/books/foundations-information-systems/pages/1-1-introduction-to-information-systems](https://openstax.org/books/foundations-information-systems/pages/1-1-introduction-to-information-systems). [Accessed: Dec. 24, 2026].

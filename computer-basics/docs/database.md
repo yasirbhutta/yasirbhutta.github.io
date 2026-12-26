@@ -3,15 +3,6 @@ layout: page
 title: "Database Basics: Introduction to Databases for Beginners | Computer Basics"
 description: Learn the fundamentals of databases, including types, uses, and basic concepts. Perfect for beginners exploring computer basics. Start mastering databases today!
 keywords: database basics, introduction to databases, what is a database, types of databases, database management system, SQL basics, computer fundamentals, database for beginners, relational database, NoSQL database, DBMS tutorial, learn databases, data storage, database concepts, structured data
-author: Muhammad Yasir Bhutta
-course: python
-topic: database
-toc: toc/computer-basics.html
-prev: /python/docs/quick-guide.html
-next: /computer-basics/docs/networks.html
-breadcrumb: 
-- title: Computer Basics
-url: /computer-basics/
 ---
 
 - [Download PDF](https://yasirbhutta.github.io/computer-basics/docs/database.pdf)

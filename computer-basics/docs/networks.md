@@ -3,15 +3,6 @@ layout: page
 title: "Computer Networks Explained: Types, Topologies & Protocols (LAN, WAN, TCP/IP)"
 description: Learn about computer networks - types (LAN/WAN), topologies, protocols (TCP/IP), and how they work. Essential guide for networking beginners with diagrams.
 keywords: computer networks, types of networks, LAN vs WAN, network topologies, TCP/IP protocol, networking basics, what is a computer network, network devices, router vs switch, OSI model, internetworking, wireless networks, network security basics, networking for beginners, how networks work, network architecture
-author: Muhammad Yasir Bhutta
-course: computer-basics
-topic: hardware
-toc: toc/computer-basics.html
-prev: /computer-basics/docs/database.html
-next: /google-workspace/docs/gmail/
-breadcrumb: 
-- title: Computer Basics
-url: /computer-basics/
 ---
 
 # Computer Basics: Networking Basics

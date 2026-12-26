@@ -3,20 +3,7 @@ layout: page
 title: "Understanding Number Systems in Computer Basics - Binary, Decimal, Hex & More"
 description: Learn about different number systems (Binary, Decimal, Hexadecimal) in computer science. Essential guide for beginners with conversion methods & examples.
 keywords: number systems in computer, binary number system, decimal number system, hexadecimal conversion, computer basics number systems, binary to decimal conversion, types of number systems, computer science number systems, octal number system, number system conversion, base-2 system, base-10 system, base-16 system, digital number systems, binary arithmetic, number representation in computers
-author: Muhammad Yasir Bhutta
-course: computer-basics
-topic: number-systems
-toc: toc/computer-basics.html
-prev: /computer-basics/docs/computer.html
-next: /computer-basics/docs/hardware.html
-breadcrumb: 
-- title: Computer Basics
-url: /computer-basics/
 ---
-
-- [Download PDF](https://yasirbhutta.github.io/computer-basics/docs/number-systems.pdf)
-- To access the updated handouts, please click on the following link:
-[https://yasirbhutta.github.io/computer-basics/docs/number-systems.html](https://yasirbhutta.github.io/computer-basics/docs/number-systems.html)
 
 - [Number System](#number-system)
   - [Module 1: Bits](#module-1-bits)
@@ -45,23 +32,12 @@ url: /computer-basics/
   - [Multiple Choice (Select the best answer)](#multiple-choice-select-the-best-answer)
   - [Review Questions](#review-questions)
   - [Excercises](#excercises)
+  - [Related Articles](#related-articles)
   - [References](#references)
-
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1602443888929206"
-     crossorigin="anonymous"></script>
-<ins class="adsbygoogle"
-     style="display:block; text-align:center;"
-     data-ad-layout="in-article"
-     data-ad-format="fluid"
-     data-ad-client="ca-pub-1602443888929206"
-     data-ad-slot="6296238623"></ins>
-<script>
-     (adsbygoogle = window.adsbygoogle || []).push({});
-</script>
 
 ## Module 1: Bits
 
-A bit is the smallest unit of information in a computer. It can be either 0 or 1. Bits are used to represent all of the data that is stored and processed on a computer, including text, images, audio, and video.
+A bit is the smallest unit of information in a computer. It can be either 0 or 1. Bits are used to represent all of the data that is stored and processed on a computer, including text, images, audio, and video [1].
 
 - What is a bit?
 - How are bits represented?
@@ -127,7 +103,7 @@ Here are some examples of how bits are used in the real world:
 
 - A bit pattern is a sequence of bits, which are the smallest unit of data in computing. A bit can have two values: 0 or 1. Bit patterns are used to represent all kinds of data, including numbers, letters, symbols, and images.
 
-- Bit patterns can be of any length, but they are typically represented as strings of binary digits. For example, the bit pattern "01000001" represents the letter "A" in ASCII code. [^1]
+- Bit patterns can be of any length, but they are typically represented as strings of binary digits. For example, the bit pattern "01000001" represents the letter "A" in ASCII code [2].
 
 - Bit patterns are used in a wide variety of computing applications. For example, they are used to store and transmit data, to encode and decode information, and to perform mathematical and logical operations.
 
@@ -144,7 +120,7 @@ Bit patterns are a powerful tool for representing and manipulating information i
 
 ## ASCII code
 
-- ASCII stands for American Standard Code for Information Interchange. It is a character encoding system that uses a 7-bit or 8-bit binary code to represent characters.
+- ASCII stands for American Standard Code for Information Interchange. It is a 7-bit character encoding that defines 128 codes. These codes can be stored in 8-bit bytes; the original ASCII standard specifies that the high-order bit is 0 [3].
 - ASCII is used in most computers and electronic devices to represent text, numbers, and other symbols.
 
 Each ASCII character is assigned a unique code. For example, the ASCII code for the letter "A" is 65. The ASCII code for the space character is 32.
@@ -177,7 +153,7 @@ The following table shows some common ASCII characters and their binary codes:
 | ...       | ...        | ...         |
 | ~         | 126        | 1111110     |
 
-click on the following link to view complete table: [ASCII, decimal, hexadecimal, octal, and binary conversion table - IBM](https://www.ibm.com/docs/en/aix/7.3?topic=adapters-ascii-decimal-hexadecimal-octal-binary-conversion-table)
+Click the following link to view the [ASCII, decimal, hexadecimal, octal, and binary conversion table from IBM](https://www.ibm.com/docs/en/aix/7.3?topic=adapters-ascii-decimal-hexadecimal-octal-binary-conversion-table) [2].
 
 **Convert decimal code to binary code:**
 
@@ -746,6 +722,16 @@ The value \( 255 \) is the largest number that can be represented using an 8-bit
 6. Write down the ASCII code for the numbers 0 to 9.
 7. Write down the ASCII code for the following symbols: !, @, #, and $.
 
+## Related Articles
+
+- [What is a computer?](/computer-basics/docs/computer.html) — Review how computers accept, process, store, and output data.
+- [Computer hardware components](/computer-basics/docs/hardware.html) — Learn about the components that store and process bit patterns.
+- [Computer storage devices](/computer-basics/docs/storage-devices.html) — Explore memory and storage devices used to keep digital data.
+
 ## References
 
-[^1] [ASCII, decimal, hexadecimal, octal, and binary conversion table - IBM](https://www.ibm.com/docs/en/aix/7.3?topic=adapters-ascii-decimal-hexadecimal-octal-binary-conversion-table)
+[1] OpenStax, “5.3 Machine-Level Information Representation,” in *Introduction to Computer Science*. [Online]. Available: [https://openstax.org/books/introduction-computer-science/pages/5-3-machine-level-information-representation](https://openstax.org/books/introduction-computer-science/pages/5-3-machine-level-information-representation). [Accessed: Dec. 24, 2026].
+
+[2] IBM, “ASCII, decimal, hexadecimal, octal, and binary conversion table,” *IBM Documentation*. [Online]. Available: [https://www.ibm.com/docs/en/aix/7.3.0?topic=adapters-ascii-decimal-hexadecimal-octal-binary-conversion-table](https://www.ibm.com/docs/en/aix/7.3.0?topic=adapters-ascii-decimal-hexadecimal-octal-binary-conversion-table). [Accessed: Dec. 24, 2026].
+
+[3] V. G. Cerf, “ASCII format for Network Interchange,” RFC 20, Oct. 16, 1969. [Online]. Available: [https://www.rfc-editor.org/rfc/rfc20](https://www.rfc-editor.org/rfc/rfc20). [Accessed: Dec. 24, 2026].
