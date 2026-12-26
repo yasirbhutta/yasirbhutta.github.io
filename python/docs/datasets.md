@@ -1,254 +1,159 @@
 ---
 layout: page
-title: Datasets in Python
-description: Learn Python variables with this beginner-friendly guide. Understand variable naming rules, assignments, and operations with examples and exercises. Perfect for students and professionals starting their Python journey.
-keywords: Python variables, Python variable examples, Python variable exercises, Python variable naming rules, Python variable assignment, Python beginner tutorials, Python programming basics, learn Python variables, Python coding exercises
+title: "Python Datasets: Built-In Examples and Data Sources"
+description: "Explore sample datasets in scikit-learn, Seaborn, statsmodels, and TensorFlow. Learn how to load local CSV files and download datasets for Python practice."
+keywords: "Python datasets, sample datasets for Python, scikit-learn datasets, Seaborn datasets, statsmodels datasets, TensorFlow datasets, Kaggle datasets, pandas read_csv, Python data analysis"
 toc: toc/python.html
 ---
 
-In Python, several built-in libraries provide datasets for practice, making it easy to access and work with various datasets directly in your code. Here are some popular options:
+Python datasets are collections of related values that you can inspect, clean, visualize, and use in programs. They may be included with a library, downloaded from an online repository, or stored in files such as CSV and Excel workbooks.
 
-1. Scikit-learn Datase
+This guide introduces common dataset sources and shows how to load their data with Python. Before using a dataset in a project, check who published it, when it was collected, what each column means, and what license or use restrictions apply.
 
-Scikit-learn offers several well-known datasets that are built-in for practicing data analysis, machine learning, and classification tasks.
+## Sample Datasets Included with Python Libraries
 
-Iris Dataset: Perfect for classification tasks and basic exploratory data analysis.
+Several Python libraries provide small datasets for tutorials and practice. Some are available with the package; others are downloaded when requested.
 
+### scikit-learn datasets
+
+scikit-learn includes small, standard datasets that can be loaded without fetching a file from another website. These are useful for learning and demonstrations; small teaching datasets may not represent the full range of data found in real applications [1].
+
+| Dataset | Example use |
+|---|---|
+| Iris | Practice classification and exploratory analysis with flower measurements. |
+| Wine | Practice classification with chemical measurements. |
+| Diabetes | Practice regression with a quantitative disease-progression target. |
+| Breast cancer | Practice binary classification with tumor measurements. |
+
+```python
 from sklearn.datasets import load_iris
-iris = load_iris()
-print(iris.data)
 
-Wine Dataset: Useful for classification problems in machine learning.
+iris = load_iris(as_frame=True)
+print(iris.data.head())
+```
 
-from sklearn.datasets import load_wine
-wine = load_wine()
-print(wine.data)
+`load_iris()` returns the Iris data. The `as_frame=True` argument asks scikit-learn to provide the features as a pandas DataFrame. `head()` displays the first five rows.
 
-Diabetes Dataset: A small dataset for regression tasks related to diabetes progression.
+**Note:** The Boston Housing loader was deprecated in scikit-learn 1.0 and removed in 1.2. Scikit-learn maintainers discourage using this dataset except when teaching its ethical problems. Use a maintained alternative for ordinary regression practice [2].
 
-from sklearn.datasets import load_diabetes
-diabetes = load_diabetes()
-print(diabetes.data)
+### Seaborn example datasets
 
-Breast Cancer Dataset: Suitable for binary classification tasks.
+Seaborn offers datasets such as Titanic, Tips, Flights, and Penguins. Its `load_dataset()` function reads an example dataset from Seaborn's online repository, so the first load generally needs an internet connection. The function can cache data locally for later use [3].
 
-from sklearn.datasets import load_breast_cancer
-cancer = load_breast_cancer()
-print(cancer.data)
-
-Boston Housing Dataset (deprecated): Previously used for regression analysis, but now deprecated due to ethical concerns.
-
-
-2. Seaborn Datasets
-
-Seaborn provides a variety of datasets for visualization and analysis, which can be easily loaded.
-
-Titanic Dataset: Useful for classification and visualization tasks.
-
+```python
 import seaborn as sns
-titanic = sns.load_dataset('titanic')
-print(titanic.head())
 
-Tips Dataset: Ideal for regression analysis and exploratory data visualization.
-
-tips = sns.load_dataset('tips')
-print(tips.head())
-
-Flights Dataset: Time series data showing monthly passengers.
-
-flights = sns.load_dataset('flights')
-print(flights.head())
-
-Penguins Dataset: A dataset for classification and visualization tasks related to penguin species.
-
-penguins = sns.load_dataset('penguins')
+penguins = sns.load_dataset("penguins")
 print(penguins.head())
+```
 
+This loads the Penguins sample as a pandas DataFrame and displays its first five rows. If the download cannot run, check your internet connection or use a local copy of the data.
 
-3. Statsmodels Datasets
+### statsmodels datasets
 
-Statsmodels provides access to real-world datasets for statistical analysis.
+statsmodels provides datasets for examples, tutorials, and statistical modeling. Its dataset loaders can return data in pandas objects [4].
 
-Heart Disease Dataset: For binary classification and logistic regression tasks.
-
+```python
 import statsmodels.api as sm
-heart = sm.datasets.heart.load_pandas().data
-print(heart.head())
 
-Fair’s Affairs Dataset: Useful for logistic regression and social science analysis.
+longley = sm.datasets.longley.load_pandas().data
+print(longley.head())
+```
 
-fair = sm.datasets.fair.load_pandas().data
-print(fair.head())
+Here, `load_pandas()` loads the Longley dataset with pandas support, and `.data` accesses its DataFrame.
 
-US States Dataset: Data on the population and area of US states for regression tasks.
+### TensorFlow datasets
 
-states = sm.datasets.statecrime.load_pandas().data
-print(states.head())
+TensorFlow includes loaders for datasets used in machine-learning examples. MNIST contains handwritten digit images, while CIFAR-10 contains small color images grouped into ten classes [5], [6].
 
+```python
+import tensorflow as tf
 
-4. Pandas Built-in Datasets
+(x_train, y_train), (x_test, y_test) = tf.keras.datasets.mnist.load_data()
+print(x_train.shape, x_test.shape)
+```
 
-Pandas itself doesn’t have built-in datasets, but you can easily load datasets from CSV, Excel, or other formats.
+The loader returns training and test images with their labels. The expected image shapes are `(60000, 28, 28)` for training and `(10000, 28, 28)` for testing [5]. Loading the dataset may download it the first time and store it in the local Keras cache.
 
-Reading from a URL (e.g., Titanic Dataset):
+## Load a Dataset from a Local File
+
+Pandas does not provide a built-in collection of sample datasets. It provides functions for reading data from files and other sources. For example, `read_csv()` reads comma-separated values into a DataFrame [7].
+
+```python
+from io import StringIO
 
 import pandas as pd
-url = "https://raw.githubusercontent.com/datasciencedojo/datasets/master/titanic.csv"
-titanic = pd.read_csv(url)
-print(titanic.head())
 
+csv_text = StringIO("""student_id,name,score
+101,Amina,87
+102,Usman,91
+""")
 
-5. Kaggle Datasets via Python API
+students = pd.read_csv(csv_text)
+print(students)
+```
 
-You can use the Kaggle API to download datasets from Kaggle directly into your environment.
+Expected output:
 
-1. Install the Kaggle package:
+```text
+   student_id   name  score
+0         101  Amina     87
+1         102  Usman     91
+```
 
-pip install kaggle
+`StringIO` lets this short example treat text as if it were a file. In a project, you can replace `csv_text` with a file path such as `"data/students.csv"`:
 
+```python
+students = pd.read_csv("data/students.csv")
+```
 
-2. Download a dataset:
+The CSV file must exist at that path. See [Loading and Handling Datasets in Pandas](/python/pandas/loading-handling-datasets-pandas) for more file formats and loading options.
 
-!kaggle datasets download -d shivamb/netflix-shows
+## Download a Dataset from Kaggle
 
+Kaggle hosts datasets published by its community. You can use the Kaggle command-line tool to download a dataset. Install the tool and sign in first; Kaggle requires authentication for API access, and some datasets also have access conditions [8].
 
+```bash
+python -m pip install kaggle
+kaggle auth login
+kaggle datasets download -d owner/dataset-name
+```
 
-6. TensorFlow Datasets (for deep learning)
+Replace `owner/dataset-name` with the dataset identifier shown on its Kaggle page. Review the dataset's license and terms before using or sharing its files. Keep API credentials private.
 
-TensorFlow provides datasets for machine learning and deep learning tasks.
+## Dataset Ideas for Practice
 
-MNIST Dataset: A collection of handwritten digits for image classification.
+The following names can help you find datasets for different kinds of analysis. A name may refer to several versions from different publishers, so inspect the specific dataset page before downloading it.
 
-import tensorflow as tf
-mnist = tf.keras.datasets.mnist
-(x_train, y_train), (x_test, y_test) = mnist.load_data()
-print(x_train.shape)
+| Practice area | Dataset ideas |
+|---|---|
+| Classification and prediction | Titanic passengers, employee attrition, credit-card fraud, heart disease, student performance |
+| Regression and forecasting | California housing, retail sales, COVID-19 case records, Uber pickup records |
+| Exploration and clustering | NYC Airbnb listings, World Happiness data, mall customers, Superstore sales, Global Terrorism Database |
+| Text and recommendation | Netflix movies and TV shows, Amazon product reviews |
 
-CIFAR-10 Dataset: Image dataset for object recognition tasks.
+When selecting a dataset, check its source, collection date, column definitions, missing values, license, and whether the data contains personal or sensitive information. A dataset that works well for a classroom example may not be suitable for making real-world decisions.
 
-cifar10 = tf.keras.datasets.cifar10
-(x_train, y_train), (x_test, y_test) = cifar10.load_data()
-print(x_train.shape)
+## Related Articles
 
+- [Load CSV, Excel, JSON, SQL, and other data into pandas](/python/pandas/loading-handling-datasets-pandas)
+- [Data Visualization in Python](/python/data-visualization)
+- [Introduction to Regression and Regression Models](/python/statistics/regression-model)
 
-These built-in datasets in Python libraries provide excellent starting points for learning data analysis, machine learning, and visualization skills. You can access them without needing to download any external data.
+## References
 
-There are several popular datasets that are excellent for learning data analysis. Here are some of the best options:
+[1] scikit-learn developers, “Toy datasets,” *scikit-learn Documentation*. [Online]. Available: https://scikit-learn.org/stable/datasets/toy_dataset.html. [Accessed: Dec. 26, 2026].
 
-1. Iris Dataset: This classic dataset contains 150 observations of iris flowers, with features like petal length, petal width, sepal length, and sepal width. It's widely used for beginners in data analysis and machine learning.
+[2] scikit-learn developers, “sklearn.datasets.load_boston,” *scikit-learn Documentation*, version 1.1. [Online]. Available: https://scikit-learn.org/1.1/modules/generated/sklearn.datasets.load_boston.html. [Accessed: Dec. 26, 2026].
 
-Source: UCI Machine Learning Repository
+[3] seaborn developers, “seaborn.load_dataset,” *seaborn Documentation*. [Online]. Available: https://seaborn.pydata.org/generated/seaborn.load_dataset.html. [Accessed: Dec. 26, 2026].
 
+[4] statsmodels developers, “The Datasets Package,” *statsmodels Documentation*. [Online]. Available: https://www.statsmodels.org/stable/datasets/index.html. [Accessed: Dec. 26, 2026].
 
+[5] TensorFlow, “tf.keras.datasets.mnist.load_data,” *TensorFlow API Documentation*. [Online]. Available: https://www.tensorflow.org/api_docs/python/tf/keras/datasets/mnist/load_data. [Accessed: Dec. 26, 2026].
 
-2. Titanic Dataset: This dataset from Kaggle contains information about passengers on the Titanic and whether they survived. It’s often used to practice data cleaning, exploratory data analysis, and classification tasks.
+[6] TensorFlow, “tf.keras.datasets.cifar10.load_data,” *TensorFlow API Documentation*. [Online]. Available: https://www.tensorflow.org/api_docs/python/tf/keras/datasets/cifar10/load_data. [Accessed: Dec. 26, 2026].
 
-Source: Kaggle Titanic Dataset
+[7] pandas development team, “pandas.read_csv,” *pandas Documentation*. [Online]. Available: https://pandas.pydata.org/docs/reference/api/pandas.read_csv.html. [Accessed: Dec. 26, 2026].
 
-
-
-3. California Housing Dataset: This dataset contains information about house prices in different districts of California and is great for learning regression techniques.
-
-Source: Kaggle California Housing Prices
-
-
-
-4. Retail Sales Dataset: This dataset provides transactional data for retail stores and is ideal for practicing time series analysis, forecasting, and sales trend analysis.
-
-Source: Kaggle Retail Sales Data
-
-
-
-5. NYC Airbnb Dataset: This dataset contains Airbnb listings in New York City and is perfect for learning about exploratory data analysis and visualization.
-
-Source: Kaggle NYC Airbnb Open Data
-
-
-
-6. World Happiness Report Dataset: This dataset contains survey results from people across the world about their happiness levels, life expectancy, and GDP. It is good for correlation analysis and visualization.
-
-Source: Kaggle World Happiness Report
-
-
-
-
-These datasets are freely available and provide diverse contexts for practicing essential data analysis skills such as data cleaning, visualization, and statistical analysis.
-
-Here are more datasets to help you practice and enhance your data analysis skills:
-
-7. Employee Attrition Dataset: This dataset contains employee data and is used to predict employee attrition (turnover) in an organization, making it ideal for HR analytics and classification tasks.
-
-Source: Kaggle IBM HR Analytics
-
-
-
-8. Netflix Movies and TV Shows Dataset: This dataset contains information on all movies and TV shows on Netflix, including ratings, genres, and release dates. It's great for content recommendation system practice.
-
-Source: Kaggle Netflix Movies and TV Shows
-
-
-
-9. COVID-19 Dataset: This dataset tracks COVID-19 cases, recoveries, deaths, and more. It's perfect for time-series analysis, predictive modeling, and visualization.
-
-Source: Kaggle COVID-19 Dataset
-
-
-
-10. Credit Card Fraud Detection Dataset: This dataset contains transactions made by European cardholders, with labeled fraud cases. It's great for practicing classification and anomaly detection.
-
-
-
-Source: Kaggle Credit Card Fraud Detection
-
-
-11. Mall Customers Dataset: This dataset includes information about customer segmentation in a mall based on annual income, spending scores, and gender. It’s used for clustering and segmentation analysis.
-
-
-
-Source: Kaggle Mall Customers
-
-
-12. Global Terrorism Database: This comprehensive dataset records incidents of terrorism worldwide. It’s useful for geographical analysis and understanding global security trends.
-
-
-
-Source: Global Terrorism Database
-
-
-13. Superstore Sales Dataset: This dataset contains transactional data from a hypothetical store and is used for sales analysis, identifying trends, and forecasting.
-
-
-
-Source: Kaggle Superstore Dataset
-
-
-14. Heart Disease Dataset: This dataset contains medical data related to heart disease, and it’s often used for predicting heart conditions using classification algorithms.
-
-
-
-Source: UCI Machine Learning Repository Heart Disease Dataset
-
-
-15. Uber Pickup Data: This dataset contains information about Uber pickups in New York City. It’s great for geographical and time-series analysis.
-
-
-
-Source: Kaggle Uber Pickup Data
-
-
-16. Students Performance Dataset: This dataset contains student exam scores, gender, parental education, and more, making it perfect for educational analysis and statistical insights.
-
-
-
-Source: Kaggle Students Performance
-
-
-17. Amazon Product Reviews Dataset: This dataset includes product reviews and ratings from Amazon customers. It’s ideal for sentiment analysis and recommendation systems.
-
-
-
-Source: Kaggle Amazon Product Reviews
-
-
-These datasets cover a wide range of industries and analysis techniques, making them great resources for gaining hands-on experience in data analysis.
-
+[8] Kaggle, “Getting Started on Kaggle.” [Online]. Available: https://www.kaggle.com/docs/api. [Accessed: Dec. 26, 2026].

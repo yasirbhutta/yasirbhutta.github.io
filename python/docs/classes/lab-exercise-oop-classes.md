@@ -1,3 +1,9 @@
+---
+layout: page
+title: "Python Classes Tutorial – Create, Use & Master Object-Oriented Programming (OOP)"
+description: "Learn how to create and use classes in Python with practical examples. Master constructors, methods, attributes, and OOP principles for efficient coding."
+keywords: Python classes, Python OOP, class in Python, Python objects, init method, Python class attributes, Python instance methods, inheritance Python, Python constructor, object-oriented programming Python
+---
 
 ## Task: Design and Implementation of a Dog Class Using Object-Oriented Programming in Python
 
@@ -77,4 +83,4 @@ Buddy says Woof!
 Write the Python code to define a class named `Student` with a constructor that initializes three attributes: `name`, `age`, and `grade`. Add a method named `info()` that prints the student's details. Create two objects:
 •	`student1` with name "Hamza", age 8, grade 3
 •	`student2` with name "Muhammad", age 15, grade 10
-Print the `name` of the first student and call the `info()` method for both objects. 
+Print the `name` of the first student and call the `info()` method for both objects.

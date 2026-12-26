@@ -1,8 +1,8 @@
 ---
 layout: page
-title: **Python 3.12 F-String Enhancements (PEP 701) - Beginner's Guide**
-description: F-strings (formatted string literals) are Python's way of embedding expressions inside string literals, introduced in Python 3.6. They are prefixed wi...
-keywords: python, strings, behavior, hello, print
+title: "Python 3.12 F-Strings: PEP 701 Enhancements and Examples"
+description: "Explore the f-string syntax changes introduced in Python 3.12 by PEP 701, including reused quote types, multiline expressions, and backslashes in replacement fields."
+keywords: Python 3.12 f-strings, PEP 701, Python formatted string literals, f-string examples, multiline f-strings, Python string formatting
 ---
 # **Python 3.12 F-String Enhancements (PEP 701) - Beginner's Guide**
 

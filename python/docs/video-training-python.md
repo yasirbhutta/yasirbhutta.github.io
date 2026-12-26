@@ -1,9 +1,8 @@
 ---
 layout: page
-title: Video Training Python
-description: Learn Python basics with beginner-friendly tutorials, examples, and exercises. Master Python programming concepts like print function, variables, comments, indentation and more. Perfect for students and professionals starting their Python journey.
-keywords: Python basics, Python tutorials for beginners, Python examples, Python exercises, Python print function, python comments Python variables, Python data types, Python programming for beginners, learn Python, Python coding exercises
-toc: toc/python.html
+title: "Python Video Training: Tutorials for Beginners and Core Topics"
+description: "Learn Python with video tutorials on syntax, variables, data types, operators, functions, control flow, collections, classes, modules, and coding examples."
+keywords: "Python video tutorials, Python video training, Python tutorials for beginners, learn Python programming, Python basics videos, Python variables, Python data types, Python operators, Python functions, Python control flow, Python lists and dictionaries, Python classes, Python coding examples, Python exercises"
 ---
 
 - [Python Playlist on Youtube](https://www.youtube.com/playlist?list=PLKYRx0Ibk7Vi-CC7ik98qT0VKK0F7ikja)
@@ -21,7 +20,7 @@ toc: toc/python.html
 
 ## Python Language Basics
 
-- [Handouts - Python Language Basics](docs/basics.md)
+- [Handouts - Python Language Basics](/python/basics.md)
   
 **Print() Function:**
 
@@ -53,7 +52,7 @@ toc: toc/python.html
 
 ## Data Types
 
-- [Handouts: Data Types](docs/data-types.md)
+- [Handouts: Data Types](/python/data-types.md)
 
 **str:**
 
@@ -88,7 +87,7 @@ toc: toc/python.html
 
 ## Operators
 
-- [Handouts: Operators](docs/operators.md)
+- [Handouts: Operators](/python/operators.md)
 
 **1. Arithmetic Operators:**
 
