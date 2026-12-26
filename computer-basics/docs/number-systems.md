@@ -710,8 +710,6 @@ The value \( 255 \) is the largest number that can be represented using an 8-bit
    2. Computer programming  
 - (b) Explain how Boolean operations are used in search engines to refine search results.  
 
-
-
 ## Excercises
 
 1. Research the [ASCII code table](https://www.ibm.com/docs/en/aix/7.3?topic=adapters-ascii-decimal-hexadecimal-octal-binary-conversion-table) and find the bit patterns for the letters "G", "o", "o", "d".
