@@ -1,3 +1,10 @@
+---
+layout: page
+title: "Python Class and Instance Attributes: Student Class Lab Exercise"
+description: "Practice Python classes, constructors, class attributes, and instance attributes by building a student information program. Learn how shared class data differs from per-object data."
+keywords: Python class attributes exercise, Python instance attributes exercise, Student class Python, Python constructor practice, Python OOP lab, class vs instance attributes, Python classes for students
+---
+
 # Problem Statement: Python Class and Instance Attributes
 
 Create a Python program to manage student information using **class attributes** and **instance attributes**.

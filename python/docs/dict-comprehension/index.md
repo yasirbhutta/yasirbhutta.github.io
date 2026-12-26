@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Dictionary comprehensions are a powerful and concise way to create dictionaries in Python.
-description: Dictionary comprehensions are a powerful and concise way to create dictionaries in Python. Syntax: {keyexpression: valueexpression for item in iterabl...
-keywords: list, item, answer, expression, create
+title: "Python Dictionary Comprehensions: Syntax and Examples"
+description: "Learn Python dictionary comprehension syntax and how to create dictionaries from iterables, with optional conditions and clear examples."
+keywords: Python dictionary comprehension, dictionary comprehension syntax, create dictionaries in Python, Python dict comprehension examples, comprehension with condition
 ---
 
 ## Dict Comprehension

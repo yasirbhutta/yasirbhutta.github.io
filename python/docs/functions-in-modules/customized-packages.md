@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Customized Packages in Python: A Complete Guide
-description: A customized package is a collection of Python modules organized in a directory hierarchy that you create to solve specific problems or implement part...
-keywords: import, return, package, def, init
+title: "Create Custom Python Packages: Structure, Imports, and Best Practices"
+description: "Learn how to organize Python modules into reusable packages, use package and relative imports, and follow practical package design and distribution basics."
+keywords: custom Python packages, Python package structure, Python modules and packages, __init__.py, relative imports Python, reusable Python code, Python package best practices
 ---
 # Customized Packages in Python: A Complete Guide
 

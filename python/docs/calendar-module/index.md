@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Index
-description: - Print the calendar for a specific month
-keywords: index, print, calendar, specific, month
+title: "Python calendar Module: Print a Monthly Calendar"
+description: "Learn how to use Python's calendar module to display a calendar for a selected month, with a short tutorial video and example."
+keywords: Python calendar module, print calendar in Python, Python monthly calendar, calendar.month(), Python standard library calendar
 ---
 ### calendar
 
