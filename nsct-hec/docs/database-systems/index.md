@@ -5,6 +5,11 @@ description: "Explore the HEC NSCT 2027 Database Systems course, including outco
 keywords: "database systems, database systems course, HEC NSCT 2027, DBMS course outline, relational data model, relational algebra, SQL, normalization, ER diagrams, concurrency control, database recovery"
 ---
 
-## [Course Overview]
+## Course Overview
 
-- [Course Contents](/nsct-hec/programming-fundamentals/contents.md)
+- [Course Contents](/nsct-hec/database-systems/contents.md)
+
+## Key Concepts, Terms and Definitions
+
+- [Database approach vs. file-based systems](/nsct-hec/database-systems/database-file-based-approach.md)
+- 
