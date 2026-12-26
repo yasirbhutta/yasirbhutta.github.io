@@ -3,16 +3,6 @@ layout: page
 title: "Bar Chart in Python — Matplotlib Examples & Best Practices"
 description: Learn how to create clear, publication-ready bar charts in Python using Matplotlib, pandas and Seaborn. Includes examples for vertical, horizontal, grouped and stacked bars, CSV input, labeling, and best practices for layout and annotations.
 keywords: bar chart, bar charts, bar graph, grouped bar, stacked bar, horizontal bar, Python, Matplotlib, pandas, Seaborn, data visualization, tutorial, example, CSV, charts
-author: Muhammad Yasir Bhutta
-course: python
-topic: plots-python
-show_toc: null
-toc: toc/python.html
-show_practice_progress: null
-show_mini_project: null
-breadcrumb: 
-- title: Python Visualization
-url: /python/lesson-plans/100-data-viz-python.html
 ---
 
 ## What is a Bar Chart?
