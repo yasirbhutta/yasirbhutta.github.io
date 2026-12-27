@@ -152,9 +152,37 @@ Write a C++ program to determine whether a student is eligible for university ad
    - Marks of 60 or above with an approved exemption but no valid entry test result.
    - Marks of 60 or above with neither a valid entry test result nor an approved exemption.
 
+### Problem Statement 14: Check Whether a Number Is Positive or Negative
+
+Write a program that takes an integer as input and determines whether the given number is positive, negative, or zero.
+
+**Tasks**
+
+- Read an integer from the user.
+- Display `Positive` if the number is greater than zero.
+- Display `Negative` if the number is less than zero.
+- Display `Zero` if the number is equal to zero.
+
+**Input Format**
+
+A single integer.
+
+**Output Format**
+
+Display `Positive`, `Negative`, or `Zero` based on the given number.
+
+**Requirements**
+
+- Use an integer variable to store the input.
+- Use `if-else` conditional statements.
+- Ensure the output matches the expected format exactly.
+- Do not display any additional messages or input prompts.
+
+**Note:** The zero case has been added because zero is neither positive nor negative.
+
 ## `switch` Statement
 
-### Problem Statement 14: Day Type Checker Using `switch`
+### Problem Statement 15: Day Type Checker Using `switch`
 
 Write a C++ program that asks the user to enter a day number from 1 to 7. Use a `switch` statement to determine whether the entered day is a Weekday or a Weekend.
 
@@ -185,7 +213,7 @@ Invalid day number
 
 ---
 
-### Problem Statement 15: Simple Calculator Using `switch`
+### Problem Statement 16: Simple Calculator Using `switch`
 
 Write a C++ program that asks the user to enter two numbers of type `double` and an arithmetic operator (`+`, `-`, `*`, `/`, or `%`). Use a `switch` statement to perform the selected arithmetic operation and display the result.
 
@@ -247,7 +275,7 @@ Invalid operator
 
 ---
 
-### Problem Statement 16: Vowel Checker Using `switch`
+### Problem Statement 17: Vowel Checker Using `switch`
 
 Write a C++ program that asks the user to enter a single character. Use a `switch` statement to check whether the entered character is a vowel (`a`, `e`, `i`, `o`, or `u`). The program should recognize both lowercase and uppercase vowels.
 
@@ -287,7 +315,7 @@ Not a vowel
 
 ---
 
-### Problem Statement 17: Student Management System Using `switch`
+### Problem Statement 18: Student Management System Using `switch`
 
 Write a C++ program to display a menu for a simple Student Management System. Ask the user to enter a choice from the menu and use a `switch` statement to perform the corresponding action.
 
@@ -344,7 +372,7 @@ Invalid choice.
 
 ---
 
-### Problem Statement 18: Grade Evaluation Using `switch`
+### Problem Statement 19: Grade Evaluation Using `switch`
 
 Write a C++ program that asks the user to enter a letter grade (`A`, `B`, `C`, `D`, or `F`). Use a `switch` statement to display the corresponding performance message.
 
@@ -382,7 +410,7 @@ Invalid grade
 ```
 ---
 
-### Problem Statement 19: Number of Days in a Month Using `switch`
+### Problem Statement 20: Number of Days in a Month Using `switch`
 
 Write a C++ program that asks the user to enter a month number (1–12). Use a `switch` statement to display the number of days in the corresponding month.
 
@@ -427,7 +455,7 @@ Invalid month number
 
 ---
 
-### Problem Statement 20: ATM Menu System Using `switch`
+### Problem Statement 21: ATM Menu System Using `switch`
 
 **Difficulty Level:** Advanced
 
