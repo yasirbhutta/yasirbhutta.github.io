@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Python Basics: Fill in the Blanks
+title: "Python Basics: Fill in the Blanks"
 description: "Challenge your Python knowledge with engaging fill-in-the-blank exercises on basic concepts. Ideal for beginners to practice and solidify their understanding."
-keywords: "answer, python, used, print, function, code, file, script"
+keywords: "Python Basics: Fill in the Blanks, Python practice and progress, Python review questions, Python tutorial"
 toc: toc/python.html
 course: python
 topic: basics
@@ -11,7 +11,7 @@ show_practice_progress: true
 show_mini_project: false
 breadcrumb: 
 - title: Basics
-url: /python/docs/basics/
+url: /python/basics/
 ---
 
 # Fill in the Blanks: Python Basics
@@ -86,3 +86,13 @@ url: /python/docs/basics/
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+
+## Related Articles
+
+- [Python Basics: Coding Exercises](/python/basics/practice-and-progress/coding-exercises-basics)
+- [Python Basics: Find and Fix Mistakes](/python/basics/practice-and-progress/find-fix-mistakes-basics)
+- [Python Basics MCQs: Test Your Knowledge](/python/basics/practice-and-progress/mcqs-basics)
+
+## References
+
+[1] Python Software Foundation, “An Informal Introduction to Python,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/introduction.html>.

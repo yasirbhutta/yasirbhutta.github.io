@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Python Projects
-description: Learn Python variables with this beginner-friendly guide. Understand variable naming rules, assignments, and operations with examples and exercises. Perfect for students and professionals starting their Python journey.
-keywords: Python variables, Python variable examples, Python variable exercises, Python variable naming rules, Python variable assignment, Python beginner tutorials, Python programming basics, learn Python variables, Python coding exercises
+title: "Python Projects"
+description: "Learn Python variables with this beginner-friendly guide. Understand variable naming rules, assignments, and operations with examples and exercises. Perfect for students and professionals starting their Python journey."
+keywords: "Python variables, Python variable examples, Python variable exercises, Python variable naming rules, Python variable assignment, Python beginner tutorials, Python programming basics, learn Python variables, Python coding exercises"
 toc: toc/python.html
 ---
 
@@ -60,5 +60,12 @@ toc: toc/python.html
 - **Objective:** The objective of this project is to build a web application that classifies animals into species based on their images. Leveraging machine learning and image processing techniques, you can train a model to recognize and predict the species of various animals based on distinctive features in their images. This project is ideal for anyone interested in exploring image classification and web development.
 - **Project Details:** [Click here to learn more](/python/projects/python-project5)
 
+## Related Articles
 
+- [Python Performance](/python/best-practices)
+- [Python List, Set and Dict Comprehensions](/python/comprehensions)
+- [Data Visualization in Python](/python/data-visualization)
 
+## References
+
+[1] Python Software Foundation, “The Python Tutorial,” Python Documentation. [Online]. Available: <https://docs.python.org/3/tutorial/>.

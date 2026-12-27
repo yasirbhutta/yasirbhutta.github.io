@@ -1,14 +1,14 @@
 ---
 layout: page
 title: "Installing & Using External Libraries in Python with `pip`"
-description: Learn how to install and use external Python libraries with pip – a beginner-friendly guide with practical examples. Discover essential pip commands, popular libraries like requests, matplotlib, and beautifulsoup4, and best practices for dependency management.
-keywords: Python pip tutorial, install Python libraries, pip commands, Python package manager, how to use pip, Python requests, matplotlib tutorial, beautifulsoup web scraping, Python virtual environments, pip install examples, Python for beginners, external libraries Python
+description: "Learn how to install and use external Python libraries with pip – a beginner-friendly guide with practical examples. Discover essential pip commands, popular libraries like requests, matplotlib, and beautifulsoup4, and best practices for dependency management."
+keywords: "Python pip tutorial, install Python libraries, pip commands, Python package manager, how to use pip, Python requests, matplotlib tutorial, beautifulsoup web scraping, Python virtual environments, pip install examples, Python for beginners, external libraries Python"
 author: Muhammad Yasir Bhutta
 course: python
 topic: pandas
 toc: toc/python.html
-prev: /python/docs/modules/numpy.html
-next: /python/docs/modules/scipy.html
+prev: /python/modules/numpy
+next: /python/modules/scipy
 breadcrumb: 
 - title: Python
 url: /python/
@@ -241,3 +241,13 @@ pip install -r requirements.txt
 ## Conclusion
 
 Using external libraries with `pip` greatly expands what you can do with Python. Start with simple libraries like `requests` or `matplotlib`, and gradually explore more specialized ones as you need them for your projects.
+
+## Related Articles
+
+- [Python Performance](/python/best-practices)
+- [Python List, Set and Dict Comprehensions](/python/comprehensions)
+- [Data Visualization in Python](/python/data-visualization)
+
+## References
+
+[1] Python Software Foundation, “Modules,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/modules.html>.

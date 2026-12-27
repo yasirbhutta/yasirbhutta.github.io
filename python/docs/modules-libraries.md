@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Modules and Libraries in Python
-description: Learn Python variables with this beginner-friendly guide. Understand variable naming rules, assignments, and operations with examples and exercises. Perfect for students and professionals starting their Python journey.
-keywords: Python variables, Python variable examples, Python variable exercises, Python variable naming rules, Python variable assignment, Python beginner tutorials, Python programming basics, learn Python variables, Python coding exercises
+title: "Modules and Libraries in Python"
+description: "Learn Python variables with this beginner-friendly guide. Understand variable naming rules, assignments, and operations with examples and exercises. Perfect for students and professionals starting their Python journey."
+keywords: "Python variables, Python variable examples, Python variable exercises, Python variable naming rules, Python variable assignment, Python beginner tutorials, Python programming basics, learn Python variables, Python coding exercises"
 toc: toc/python.html
 ---
 
@@ -91,3 +91,13 @@ toc: toc/python.html
    - Create a Python file named `mymodule.py`.
    - In this file, define a function `is_prime(n)` that returns `True` if the number is prime and `False` otherwise.
    - In your main script, import the module and test the `is_prime()` function with a few numbers.
+
+## Related Articles
+
+- [Python Performance](/python/best-practices)
+- [Python List, Set and Dict Comprehensions](/python/comprehensions)
+- [Data Visualization in Python](/python/data-visualization)
+
+## References
+
+[1] Python Software Foundation, “Modules,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/modules.html>.

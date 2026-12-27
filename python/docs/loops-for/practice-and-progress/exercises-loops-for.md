@@ -1,20 +1,20 @@
 ---
 layout: page
-title: Python for Loop Exercises – Practice Iteration with Coding Tasks
-description: Sharpen your Python skills with beginner-friendly for loop exercises. Practice iteration, range, nested loops, and real coding tasks to master Python loops step-by-step.
-keywords: Python for loop exercises, for loop practice Python, Python iteration tasks, beginner Python loops, Python range examples, coding exercises Python, loop logic Python, Python loop challenges
+title: "Python for Loop Exercises – Practice Iteration with Coding Tasks"
+description: "Sharpen your Python skills with beginner-friendly for loop exercises. Practice iteration, range, nested loops, and real coding tasks to master Python loops step-by-step."
+keywords: "Python for loop exercises, for loop practice Python, Python iteration tasks, beginner Python loops, Python range examples, coding exercises Python, loop logic Python, Python loop challenges"
 author: Muhammad Yasir Bhutta
 toc: toc/python.html
 topic: loops-for
 course: python
-prev: "/python/docs/loops-for/practice-and-progress/find-fix-mistakes-loops-for.html"
-next: "/python/docs/loops-for/practice-and-progress/mini-projects-loops-for.html"
+prev: "/python/loops-for/practice-and-progress/find-fix-mistakes-loops-for"
+next: "/python/loops-for/practice-and-progress/mini-projects-loops-for"
 show_practice_progress: true
 show_mini_project:
 show_toc: true
 breadcrumb:
 - title: For Loop
-url: "/python/docs/loops-for/"
+url: "/python/loops-for/"
 ---
 
 ## Coding Exercises
@@ -706,3 +706,13 @@ Harmonic sum is 1 + 1/2 + 1/3 + ... + 1/n
 **Difficulty:** advanced
 
 **Further reading:** []()
+
+## Related Articles
+
+- [Python for Loops – Fill in the Blanks Exercises for Beginners](/python/loops-for/practice-and-progress/fill-blanks-loops-for)
+- [Find and Fix Mistakes – Python for Loops Debugging Practice](/python/loops-for/practice-and-progress/find-fix-mistakes-loops-for)
+- [Python for Loops MCQs – Multiple Choice Questions for Practice](/python/loops-for/practice-and-progress/mcqs-loops-for)
+
+## References
+
+[1] Python Software Foundation, “More Control Flow Tools,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/controlflow.html>.

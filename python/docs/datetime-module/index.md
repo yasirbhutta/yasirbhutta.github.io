@@ -1,14 +1,14 @@
 ---
 layout: page
 title: "The `datetime` Module in Python"
-description: Learn about Python's datetime module with common methods, syntax examples, and real-life applications. Perfect for beginners to master date and time manipulation in Python programming.
-keywords: Python datetime module, datetime methods, Python date and time, datetime examples, Python datetime tutorial, datetime strftime, datetime strptime, timedelta Python, Python date manipulation, Python time handling, beginner Python datetime, real-world datetime examples
+description: "Learn about Python's datetime module with common methods, syntax examples, and real-life applications. Perfect for beginners to master date and time manipulation in Python programming."
+keywords: "Python datetime module, datetime methods, Python date and time, datetime examples, Python datetime tutorial, datetime strftime, datetime strptime, timedelta Python, Python date manipulation, Python time handling, beginner Python datetime, real-world datetime examples"
 author: Muhammad Yasir Bhutta
 course: python
 topic: pandas
 toc: toc/python.html
-prev: /python/docs/modules/numpy.html
-next: /python/docs/modules/scipy.html
+prev: /python/modules/numpy
+next: /python/modules/scipy
 breadcrumb: 
 - title: Python
 url: /python/
@@ -217,3 +217,13 @@ for event, event_time in events.items():
 ```
 
 The datetime module is essential for any Python application that needs to work with dates and times, from simple logging to complex scheduling systems. It provides a robust set of tools for date and time manipulation that can handle most common use cases.
+
+## Related Articles
+
+- [Python Performance](/python/best-practices)
+- [Python List, Set and Dict Comprehensions](/python/comprehensions)
+- [Data Visualization in Python](/python/data-visualization)
+
+## References
+
+[1] Python Software Foundation, “datetime — Basic date and time types,” Python Documentation. [Online]. Available: <https://docs.python.org/3/library/datetime.html>.

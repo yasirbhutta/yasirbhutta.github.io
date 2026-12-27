@@ -1,11 +1,11 @@
 ---
 layout: page
-title: Python else Clause in Loops - Master for and while else with Examples
-description: Learn how to use the else clause with Python loops. Explore for and while else with examples, syntax, and practical use cases for better control flow understanding..
-keywords: Python for loop, Python loop examples, for loop syntax Python, iteration in Python, loop control Python, beginner Python loops, Python range loop, Python programming basics
+title: "Python else Clause in Loops - Master for and while else with Examples"
+description: "Learn how to use the else clause with Python loops. Explore for and while else with examples, syntax, and practical use cases for better control flow understanding.."
+keywords: "Python for loop, Python loop examples, for loop syntax Python, iteration in Python, loop control Python, beginner Python loops, Python range loop, Python programming basics"
 toc: toc/python.html
-prev: /python/docs/control-flow/
-next: /python/docs/match-statement/
+prev: /python/control-flow/
+next: /python/match-statement/
 course: python
 topic: else-clauses-on-loops
 show_toc: true
@@ -13,7 +13,7 @@ show_practice_progress: true
 show_mini_project: false
 breadcrumb: 
 - title: Control Flow Statements
-url: /python/docs/python/docs/control-flow/
+url: /python/control-flow
 ---
 ## Table of Contents
 
@@ -130,10 +130,20 @@ else:
 ## 📘 **Related Topics**
 
 * **Python FOR Loops** – A `for` loop in Python is a programming statement that repeats a block of code a fixed number of times.
-  👉 [Learn more](../loops-for/)
+  👉 [Learn more](/python/loops-for)
 * **Python while Loops** – A `while` loop in python is a control flow statement that repeatedly executes a block of code until a specified condition is met.
-  👉 [Learn more](../loops-while/)
+  👉 [Learn more](/python/loops-while)
 * **Python Loop Control Statements** – Learn about Break, Continue & Pass. 
-  👉 [Learn more](../loop-control-statements/)
+  👉 [Learn more](/python/loop-control-statements)
 * **Match Statement (Python 3.10+)** – Introduced in Python 3.10, **`match-case`** is a modern way to handle data-driven decision-making.
-  👉 [Learn more](../match-statement/)
+  👉 [Learn more](/python/match-statement)
+
+## Related Articles
+
+- [Python Performance](/python/best-practices)
+- [Python List, Set and Dict Comprehensions](/python/comprehensions)
+- [Data Visualization in Python](/python/data-visualization)
+
+## References
+
+[1] Python Software Foundation, “The Python Tutorial,” Python Documentation. [Online]. Available: <https://docs.python.org/3/tutorial/>.

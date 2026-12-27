@@ -1,20 +1,20 @@
 ---
 layout: page
-title: Python List Exercises – Practice Questions for Beginners
-description: Practice Python list concepts with beginner-friendly exercises. Strengthen your understanding of list creation, indexing, slicing, and manipulation with hands-on coding problems and solutions.
-keywords: Python list exercises, Python list practice questions, list manipulation Python, beginner Python list problems, Python list coding exercises, list slicing Python, Python list indexing practice, hands-on Python list practice
+title: "Python List Exercises – Practice Questions for Beginners"
+description: "Practice Python list concepts with beginner-friendly exercises. Strengthen your understanding of list creation, indexing, slicing, and manipulation with hands-on coding problems and solutions."
+keywords: "Python list exercises, Python list practice questions, list manipulation Python, beginner Python list problems, Python list coding exercises, list slicing Python, Python list indexing practice, hands-on Python list practice"
 author: Muhammad Yasir Bhutta
 toc: toc/python.html
 topic: lists
 course: python
-prev: "/python/docs/lists/practice-and-progress/find-fix-mistakes-lists.html"
-next: "/python/docs/lists/practice-and-progress/mini-projects-lists.html"
+prev: "/python/lists/practice-and-progress/find-fix-mistakes-lists"
+next: "/python/lists/practice-and-progress/mini-projects-lists"
 show_practice_progress: true
 show_mini_project:
 show_toc: true
 breadcrumb:
 - title: lists
-url: "/python/docs/lists/"
+url: "/python/lists/"
 ---
 
 ## Coding Exercises
@@ -155,3 +155,13 @@ Final list: [2, 200, 10, 20, 30, 40, 50]
 **Difficulty:** hard
 
 **Further reading:** [Python List Operations](https://realpython.com/python-lists-tuples/)
+
+## Related Articles
+
+- [Python Lists Fill in the Blanks – Practice Exercises for Beginners](/python/lists/practice-and-progress/fill-blanks-lists)
+- [Find and Fix Mistakes in Python Lists – Practice Debugging Exercises](/python/lists/practice-and-progress/find-fix-mistakes-lists)
+- [Python Lists MCQs – Multiple Choice Questions for Practice](/python/lists/practice-and-progress/mcqs-lists)
+
+## References
+
+[1] Python Software Foundation, “Data Structures,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/datastructures.html>.

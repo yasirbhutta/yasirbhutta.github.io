@@ -1,13 +1,13 @@
 ---
 layout: page
-title: Python Classes Fill-in-the-Blanks Practice.
-description: Test your knowledge of Python classes and objects with these fill-in-the-blank exercises. Learn key concepts like attributes, methods, and the __init__ method with answers provided for self-assessment.
-keywords: "assign, topic, classes, practice-and-progress, docs"
+title: "Python Classes Fill-in-the-Blanks Practice."
+description: "Test your knowledge of Python classes and objects with these fill-in-the-blank exercises. Learn key concepts like attributes, methods, and the __init__ method with answers provided for self-assessment."
+keywords: "Python Classes Fill-in-the-Blanks Practice., Python practice and progress, Python practice exercises, Python tutorial"
 toc: toc/python.html
 topic: "classes"
 course: "python"
-prev: /python/docs/classes/practice-and-progress/true-false-classes.html
-next: /python/docs/classes/practice-and-progress/mcqs-classes.html
+prev: /python/classes/classes-objects/practice-and-progress/true-false-classes
+next: /python/classes/classes-objects/practice-and-progress/mcqs-classes
 ---
 
 
@@ -177,4 +177,14 @@ update
 
 ## Related Resources
 
-- [Learn Classes and Objects](https://yasirbhutta.github.io/python/docs/classes.html)
+- [Learn Classes and Objects](/python/classes/classes-objects)
+
+## References
+
+[1] Python Software Foundation, “Classes,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/classes.html>.
+
+## Related Articles
+
+- [Python Exercises for Beginners - Classes and Objects](/python/classes/classes-objects/practice-and-progress/exercises-classes)
+- [Find and Fix Mistakes in Python Classes - Common Errors Explained.](/python/classes/classes-objects/practice-and-progress/find-fix-mistakes-classes)
+- [Python Classes MCQs - Test Your Knowledge of Object-Oriented Programming.](/python/classes/classes-objects/practice-and-progress/mcqs-classes)

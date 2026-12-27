@@ -1,20 +1,20 @@
 ---
 layout: page
-title: Python Tuples Exercises – Practice Questions for Beginners
-description: Strengthen your understanding of Python tuples with beginner-friendly exercises. Practice tuple creation, indexing, unpacking, and immutability through hands-on coding questions.
-keywords: Python tuple exercises, tuples practice questions, Python tuple coding tasks, beginner Python tuples, tuple operations in Python, Python data structure practice, immutable types Python, Python tuple indexing
+title: "Python Tuples Exercises – Practice Questions for Beginners"
+description: "Strengthen your understanding of Python tuples with beginner-friendly exercises. Practice tuple creation, indexing, unpacking, and immutability through hands-on coding questions."
+keywords: "Python tuple exercises, tuples practice questions, Python tuple coding tasks, beginner Python tuples, tuple operations in Python, Python data structure practice, immutable types Python, Python tuple indexing"
 author: Muhammad Yasir Bhutta
 toc: toc/python.html
 topic: tuples
 course: python
-prev: "/python/docs/tuples/practice-and-progress/find-fix-mistakes-tuples.html"
-next: "/python/docs/tuples/practice-and-progress/mini-projects-tuples.html"
+prev: "/python/tuples/practice-and-progress/find-fix-mistakes-tuples"
+next: "/python/tuples/practice-and-progress/mini-projects-tuples"
 show_practice_progress: true
 show_mini_project:
 show_toc: true
 breadcrumb:
 - title: tuples
-url: "/python/docs/tuples/"
+url: "/python/tuples/"
 ---
 
 ## Coding Exercises
@@ -312,3 +312,13 @@ Create a new tuple by repeating the tuple (1, 2) three times.
 The * operator works with sequences
 
 **Difficulty:** easy
+
+## Related Articles
+
+- [Python Tuples – Fill in the Blanks Exercises for Beginners](/python/tuples/practice-and-progress/fill-blanks-tuples)
+- [Find and Fix Mistakes – Python Tuples Practice for Beginners](/python/tuples/practice-and-progress/find-fix-mistakes-tuples)
+- [Python Tuples MCQs – Multiple Choice Questions for Practice](/python/tuples/practice-and-progress/mcqs-tuples)
+
+## References
+
+[1] Python Software Foundation, “Data Structures,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/datastructures.html>.

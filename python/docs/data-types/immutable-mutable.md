@@ -1,8 +1,8 @@
 ---
 layout: page
 title: "Python Mutable vs Immutable Objects: Types and Examples"
-description: Learn how Python mutable and immutable objects behave, how assignment and nested values work, and how lists, dictionaries, sets, strings, and tuples differ.
-keywords: Python mutable vs immutable, mutable objects in Python, immutable objects in Python, Python object mutability, list vs tuple, Python assignment, hashable dictionary keys
+description: "Learn how Python mutable and immutable objects behave, how assignment and nested values work, and how lists, dictionaries, sets, strings, and tuples differ."
+keywords: "Python mutable vs immutable, mutable objects in Python, immutable objects in Python, Python object mutability, list vs tuple, Python assignment, hashable dictionary keys"
 ---
 
 ## Table of Contents

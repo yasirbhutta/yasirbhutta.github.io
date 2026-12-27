@@ -1,14 +1,14 @@
 ---
 layout: page
-title: Multiple Choice Questions (MCQs) on polymorphism in Python – OOP Practice
-description: Boost your Python skills with these MCQs on Object-Oriented Programming and polymorphism. Ideal for beginners, students, and job seekers to test and strengthen their understanding of Python OOP concepts.
-keywords: Python polymorphism MCQs, OOP MCQ Python, multiple choice questions Python polymorphism, Python class and object quiz, object oriented programming Python MCQs, Python OOP practice test, Python polymorphism quiz questions, Python interview questions OOP, Python MCQ with answers, polymorphism concepts in Python
+title: "Multiple Choice Questions (MCQs) on polymorphism in Python – OOP Practice"
+description: "Boost your Python skills with these MCQs on Object-Oriented Programming and polymorphism. Ideal for beginners, students, and job seekers to test and strengthen their understanding of Python OOP concepts."
+keywords: "Python polymorphism MCQs, OOP MCQ Python, multiple choice questions Python polymorphism, Python class and object quiz, object oriented programming Python MCQs, Python OOP practice test, Python polymorphism quiz questions, Python interview questions OOP, Python MCQ with answers, polymorphism concepts in Python"
 author: Muhammad Yasir Bhutta
 toc: toc/python.html
 topic: "oop-polymorphism"
 course: "python"
-prev: /python/docs/oop-polymorphism/practice-and-progress/true-false-oop-polymorphism.html
-next: /python/docs/oop-polymorphism/practice-and-progress/find-fix-mistakes-oop-polymorphism.html
+prev: /python/oop-polymorphism/practice-and-progress/true-false-oop-polymorphism
+next: /python/oop-polymorphism/practice-and-progress/find-fix-mistakes-oop-polymorphism
 ---
 
 
@@ -319,7 +319,7 @@ travel(Car())
 ---
 
 [1]: https://www.geeksforgeeks.org/python/polymorphism-in-python/?utm_source=chatgpt.com "Polymorphism in Python - GeeksforGeeks"
-[2]: https://yasirbhutta.github.io/python/docs/oop-polymorphism/?utm_source=chatgpt.com "Python Polymorphism Explained – Types & Examples (OOP Guide) | Learn with Yasir"
+[2]: /python/oop-polymorphism "Python Polymorphism Explained – Types & Examples (OOP Guide) | Learn with Yasir"
 
 ## Mcqs from Course Data
 
@@ -367,4 +367,14 @@ The `type()` function is used to determine the type of an object in Python.
 
 ## Related Resources
 
-- [Learn Polymorphism in Python](https://yasirbhutta.github.io/python/docs/oop-polymorphism.html)
+- [Learn Polymorphism in Python](/python/oop-polymorphism)
+
+## References
+
+[1] Python Software Foundation, “Classes,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/classes.html>.
+
+## Related Articles
+
+- [Python OOP polymorphism Coding Exercises for Beginners](/python/oop-polymorphism/practice-and-progress/exercises-oop-polymorphism)
+- [Fill in the Blanks – Python polymorphism Practice Questions](/python/oop-polymorphism/practice-and-progress/fill-blanks-oop-polymorphism)
+- [Find and Fix Mistakes – Python polymorphism Practice Questions.](/python/oop-polymorphism/practice-and-progress/find-fix-mistakes-oop-polymorphism)

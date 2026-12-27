@@ -1,20 +1,20 @@
 ---
 layout: page
 title: "Python Lists Fill in the Blanks – Practice Exercises for Beginners"
-description: Sharpen your Python list skills with fill-in-the-blank exercises. Practice indexing, slicing, list methods, and more to reinforce your understanding of core list operations in Python.
-keywords: Python list fill in the blanks, Python list practice, beginner Python list exercises, Python list operations quiz, list methods Python practice, fill in the blanks Python lists, Python coding exercises, learn Python list manipulation
+description: "Sharpen your Python list skills with fill-in-the-blank exercises. Practice indexing, slicing, list methods, and more to reinforce your understanding of core list operations in Python."
+keywords: "Python list fill in the blanks, Python list practice, beginner Python list exercises, Python list operations quiz, list methods Python practice, fill in the blanks Python lists, Python coding exercises, learn Python list manipulation"
 author: "Muhammad Yasir Bhutta"
 toc: toc/python.html
 topic: "lists"
 course: "python"
-prev: /python/docs/lists/practice-and-progress/true-false-lists.html
-next: /python/docs/lists/practice-and-progress/mcqs-lists.html
+prev: /python/lists/practice-and-progress/true-false-lists
+next: /python/lists/practice-and-progress/mcqs-lists
 show_practice_progress: true
 show_mini_project: null
 show_toc: true
 breadcrumb: 
 - title: lists
-url: /python/docs/lists/
+url: /python/lists/
 ---
 
 
@@ -201,3 +201,13 @@ append
 
 append() adds an element to the end of the list
 </details>
+
+## Related Articles
+
+- [Python List Exercises – Practice Questions for Beginners](/python/lists/practice-and-progress/exercises-lists)
+- [Find and Fix Mistakes in Python Lists – Practice Debugging Exercises](/python/lists/practice-and-progress/find-fix-mistakes-lists)
+- [Python Lists MCQs – Multiple Choice Questions for Practice](/python/lists/practice-and-progress/mcqs-lists)
+
+## References
+
+[1] Python Software Foundation, “Data Structures,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/datastructures.html>.

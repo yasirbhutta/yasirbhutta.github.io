@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Here's a 15-week teaching schedule for Data Visualization using Python with three lectures per week.
-description: Here's a 15-week teaching schedule for Data Visualization using Python with three lectures per week. Course Title: Data Visualization using Python Dur...
-keywords: lecture, data, week, lab, plots
+title: "Here's a 15-week teaching schedule for Data Visualization using Python with three lectures per week."
+description: "Here's a 15-week teaching schedule for Data Visualization using Python with three lectures per week."
+keywords: "Here's a 15-week teaching schedule for Data Visualization using Python with three lectures per week., Python ., Python tutorial"
 ---
 Here's a 15-week teaching schedule for Data Visualization using Python with three lectures per week.
 
@@ -349,3 +349,13 @@ Here’s a **revised 15-week schedule** with a stronger emphasis on **hands-on p
 - **Tools**: GitHub Classroom, Kaggle datasets, real-world APIs.  
 
 Let me know if you’d like to tweak specific weeks! 🚀
+
+## Related Articles
+
+- [Python Performance](/python/best-practices)
+- [Python List, Set and Dict Comprehensions](/python/comprehensions)
+- [Data Visualization in Python](/python/data-visualization)
+
+## References
+
+[1] Python Software Foundation, “The Python Tutorial,” Python Documentation. [Online]. Available: <https://docs.python.org/3/tutorial/>.

@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Regular Expressions in Python: Coding Exercises
-description: Write a Python program that asks the user to enter a password and checks whether it is valid based on the following rules: 1. The password must be at...
-keywords: least, contain, one, letter, python
+title: "Regular Expressions in Python: Coding Exercises"
+description: "Practice Regular Expressions in Python: Coding with focused Python questions and exercises. Review key concepts, test your understanding, and build confidence through hands-on tasks."
+keywords: "Regular Expressions in Python Coding Exercises, Python exercises, Python tutorial"
 ---
 # Regular Expressions in Python: Coding Exercises
 
@@ -25,3 +25,11 @@ Write a function that extracts all phone numbers from a given string. Assume pho
 ## Exercise #3 
 
 Create a program that validates a given username. The username must start with a letter and contain only letters, digits, and underscores.
+
+## Related Articles
+
+- [Top Python Exercises for Beginners to Practice and Improve Coding Skills](/python/exercises)
+
+## References
+
+[1] Python Software Foundation, “re — Regular expression operations,” Python Documentation. [Online]. Available: <https://docs.python.org/3/library/re.html>.

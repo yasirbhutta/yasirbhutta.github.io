@@ -1,14 +1,14 @@
 ---
 layout: page
-title: Python Lambda Debugging Exercises - Find & Fix Mistakes in Lambda Functions
-description: Sharpen your Python skills with hands-on lambda debugging exercises. Identify and correct common errors in lambda functions with practical examples and solutions.
-keywords: Python lambda debugging, fix lambda mistakes, Python error correction exercises, lambda function debugging, Python code fixing practice, common lambda errors, Python anonymous function mistakes, lambda syntax correction, Python debugging exercises, functional programming fixes, Python practice problems, lambda error detection, Python coding challenges, find bugs in lambda, Python lambda best practices
+title: "Python Lambda Debugging Exercises - Find & Fix Mistakes in Lambda Functions"
+description: "Sharpen your Python skills with hands-on lambda debugging exercises. Identify and correct common errors in lambda functions with practical examples and solutions."
+keywords: "Python lambda debugging, fix lambda mistakes, Python error correction exercises, lambda function debugging, Python code fixing practice, common lambda errors, Python anonymous function mistakes, lambda syntax correction, Python debugging exercises, functional programming fixes, Python practice problems, lambda error detection, Python coding challenges, find bugs in lambda, Python lambda best practices"
 author: Muhammad Yasir Bhutta.
 toc: toc/python.html
 topic: "lambda"
 course: "python"
-prev: /python/docs/lambda/practice-and-progress/true-false-lambda.html
-next: /python/docs/lambda/practice-and-progress/exercises-lambda.html
+prev: /python/lambda/practice-and-progress/true-false-lambda
+next: /python/lambda/practice-and-progress/exercises-lambda
 mini_project: false
 ---
 
@@ -110,3 +110,13 @@ Identify and fix the mistake in the following code:
 </details>
 
 **Difficulty:** easy
+
+## Related Articles
+
+- [Python Lambda Function Exercises - Practice Problems with Solutions](/python/lambda/practice-and-progress/exercises-lambda)
+- [Python Lambda Fill-in-the-Blank Exercises | Hands-On Practice Problems](/python/lambda/practice-and-progress/fill-blanks-lambda)
+- [Python Lambda Functions MCQ Quiz - Test Your Knowledge with Practice Questions](/python/lambda/practice-and-progress/mcqs-lambda)
+
+## References
+
+[1] Python Software Foundation, “More Control Flow Tools,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/controlflow.html>.

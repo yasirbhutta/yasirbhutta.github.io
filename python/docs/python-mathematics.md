@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Python Programming for Mathematics
-description: Learn Python variables with this beginner-friendly guide. Understand variable naming rules, assignments, and operations with examples and exercises. Perfect for students and professionals starting their Python journey.
-keywords: Python variables, Python variable examples, Python variable exercises, Python variable naming rules, Python variable assignment, Python beginner tutorials, Python programming basics, learn Python variables, Python coding exercises
+title: "Python Programming for Mathematics"
+description: "Learn Python variables with this beginner-friendly guide. Understand variable naming rules, assignments, and operations with examples and exercises. Perfect for students and professionals starting their Python journey."
+keywords: "Python variables, Python variable examples, Python variable exercises, Python variable naming rules, Python variable assignment, Python beginner tutorials, Python programming basics, learn Python variables, Python coding exercises"
 toc: toc/python.html
 ---
 
@@ -63,7 +63,7 @@ The `math` library offers functions for more advanced calculations like square r
    sin_val = math.sin(math.pi / 2)  # sine of 90 degrees
    ```
 
-[Learn more ...](math-module/)
+[Learn more ...](/python/math-module)
 
 ### 4. **Linear Algebra with NumPy**
    For higher-level math, such as linear algebra, the `NumPy` library is very useful. It can handle matrices, arrays, and operations on them.
@@ -81,7 +81,7 @@ The `math` library offers functions for more advanced calculations like square r
    inverse = np.linalg.inv(A)     # Inverse of a matrix
    ```
 
-[Learn more ...](numpy-module/)
+[Learn more ...](/python/numpy-module)
 
 ### 5. **Plotting and Data Visualization**
 
@@ -128,7 +128,7 @@ For advanced statistical and probability functions, the `SciPy` library provides
    median_val = np.median(data)
    mode_val = stats.mode(data)
    ```
-[Learn more ...](scipy-module/)
+[Learn more ...](/python/scipy-module)
 
 ### 7. **Symbolic Mathematics with SymPy**
    For symbolic computation (e.g., solving equations, differentiation, and integration), the `SymPy` library is ideal.
@@ -147,7 +147,7 @@ For advanced statistical and probability functions, the `SciPy` library provides
    integral_eq = integrate(x ** 2 + 3 * x, x)
    ```
 
-[Learn more ...](sympy-module/)
+[Learn more ...](/python/sympy-module)
 
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1602443888929206"
      crossorigin="anonymous"></script>
@@ -165,6 +165,16 @@ For advanced statistical and probability functions, the `SciPy` library provides
 ## 📘 **Related Topics**
 
 * **45-Days Beginner-Friendly Python Learning Plan**
-  👉 [Learn more](/python/lesson-plans/45-days-beginners-friendly-python.html)
+  👉 [Learn more](/python/lesson-plans/45-days-beginners-friendly-python)
 * **45-Days Beginner-Friendly Python Learning Plan**
-  👉 [Learn more](/python/lesson-plans/45-days-beginners-friendly-python.html)
+  👉 [Learn more](/python/lesson-plans/45-days-beginners-friendly-python)
+
+## Related Articles
+
+- [Python Performance](/python/best-practices)
+- [Python List, Set and Dict Comprehensions](/python/comprehensions)
+- [Data Visualization in Python](/python/data-visualization)
+
+## References
+
+[1] Python Software Foundation, “The Python Tutorial,” Python Documentation. [Online]. Available: <https://docs.python.org/3/tutorial/>.

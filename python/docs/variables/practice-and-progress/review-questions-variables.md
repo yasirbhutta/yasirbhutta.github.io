@@ -1,8 +1,8 @@
 ---
 layout: page
 title: "Review Questions on Python Variables | Master Fundamentals"
-description: Reinforce your Python variable knowledge with targeted review questions. Test declaration, naming conventions, assignment, scope, and debugging via easy-to-follow quizzes.
-keywords: python review questions variables, python variable review quiz, python variables fundamentals, review python variables, python variable questions, python variables review exercises, test python variables, python variables basics review, python coding review variables, python quick review variables
+description: "Reinforce your Python variable knowledge with targeted review questions. Test declaration, naming conventions, assignment, scope, and debugging via easy-to-follow quizzes."
+keywords: "python review questions variables, python variable review quiz, python variables fundamentals, review python variables, python variable questions, python variables review exercises, test python variables, python variables basics review, python coding review variables, python quick review variables"
 author: Muhammad Yasir Bhutta
 course: python
 topic: variables
@@ -10,11 +10,11 @@ show_toc: false
 toc: toc/python.html
 show_practice_progress: false
 show_mini_project: false
-prev: /python/docs/variables/practice-and-progress/fill-blanks-variables.html
-next: /python/docs/variables/practice-and-progress/mcqs-variables.html
+prev: /python/variables/practice-and-progress/fill-blanks-variables
+next: /python/variables/practice-and-progress/mcqs-variables
 breadcrumb: 
 - title: Variables
-url: /python/docs/variables/
+url: /python/variables/
 ---
 
 
@@ -38,7 +38,7 @@ A variable is a named storage location in a computer's memory that is used to ho
 
 **Related resources**
 
-- [Python Variables](https://yasirbhutta.github.io/python/docs/variables/variables-basics.html#1-what-are-variables)
+- [Python Variables](/python/variables/variables-basics#1-what-are-variables)
 
 ### 2. What is the purpose of using variables in programming?
 
@@ -54,7 +54,7 @@ Variables provide a way to store and manage data that can be used and manipulate
 
 **Related resources**
 
-- [Why Use Variables](https://yasirbhutta.github.io/python/docs/variables/variables-basics.html)
+- [Why Use Variables](/python/variables/variables-basics)
 
 ### 3. What is the difference between declaring and initializing a variable?
 
@@ -76,4 +76,14 @@ message = "Hello"  # String
 
 **Related resources**
 
-- [Variable Declaration](https://yasirbhutta.github.io/python/docs/variables/variables-basics.html)
+- [Variable Declaration](/python/variables/variables-basics)
+
+## Related Articles
+
+- [Python Variable Exercises | Hands-On Practice & Progress](/python/variables/practice-and-progress/exercises-variables)
+- [Fill-in-the-Blanks Variables in Python | Practice & Progress](/python/variables/practice-and-progress/fill-blanks-variables)
+- [Find & Fix Variable Mistakes in Python | Practice & Progress](/python/variables/practice-and-progress/find-fix-mistakes-variables)
+
+## References
+
+[1] Python Software Foundation, “Built-in Types,” Python Documentation. [Online]. Available: <https://docs.python.org/3/library/stdtypes.html>.

@@ -1,20 +1,20 @@
 ---
 layout: page
 title: "Python Loop Control – Review Questions & Answers"
-description: Reinforce your understanding of Python loop control with review questions. Practice concepts like break and continue through thoughtful Q&A.
-keywords: Python loop review questions, break continue practice, Python Q&A, loop control statements, Python loop questions, Python revision, programming review questions, Python coding concepts
+description: "Reinforce your understanding of Python loop control with review questions. Practice concepts like break and continue through thoughtful Q&A."
+keywords: "Python loop review questions, break continue practice, Python Q&A, loop control statements, Python loop questions, Python revision, programming review questions, Python coding concepts"
 author: "Muhammad Yasir Bhutta"
 toc: toc/python.html
 course: "python"
 topic: "loop-control-statements"
-prev: /python/docs/lists/practice-and-progress/mini-projects-lists.html
-next: /python/docs/functions.html
+prev: /python/lists/practice-and-progress/mini-projects-lists
+next: /python/functions
 show_practice_progress: true
 show_mini_project: null
 show_toc: true
 breadcrumb: 
 - title: loop-control-statements
-url: /python/docs/loop-control-statements/
+url: /python/loop-control-statements/
 ---
 
 
@@ -81,3 +81,13 @@ break: Immediately exits the entire loop continue: Skips the current iteration a
 **Related resources**
 
 - [Loop Control Statements](https://docs.python.org/3/tutorial/controlflow.html#break-and-continue-statements-and-else-clauses-on-loops)
+
+## Related Articles
+
+- [Python Loop Control Exercises – Practice with Code](/python/loop-control-statements/practice-and-progress/exercises-loop-control-statements)
+- [Python Loop Control – Fill in the Blanks Exercise](/python/loop-control-statements/practice-and-progress/fill-blanks-loop-control-statements)
+- [Python Loop Control – Find & Fix Code Errors](/python/loop-control-statements/practice-and-progress/find-fix-mistakes-loop-control-statements)
+
+## References
+
+[1] Python Software Foundation, “Classes,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/classes.html>.

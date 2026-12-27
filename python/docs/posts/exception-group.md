@@ -1,8 +1,8 @@
 ---
 layout: page
-title: "Raise a group of exceptions"
-description: "In Python 3.11+, ExceptionGroup and except were introduced to simplify handling multiple exceptions raised concurrently** (e.g., in parallel tasks or..."
-keywords: "errors, except, exceptions, valueerror, print, data, multiple, typeerror"
+title: "Python Exception Groups and `except*`: A Practical Guide"
+description: "Learn how Python 3.11 introduced ExceptionGroup and `except*` for handling multiple exceptions, especially when concurrent tasks raise errors."
+keywords: "Python ExceptionGroup, except* Python, Python 3.11 exceptions, handle multiple exceptions, concurrent Python errors"
 ---
 
 ## **What Are Exception Groups and `except*`?**  

@@ -1,20 +1,20 @@
 ---
 layout: page
 title: "Python Tuples Tutorial for Beginners | Learn Tuple Basics with Examples"
-description: Explore the basics of Python tuples in this beginner-friendly tutorial. Learn tuple creation, properties, and usage with clear examples to enhance your Python skills.
-keywords: Python tuples, Python tuple tutorial, Python tuple basics, tuples in Python, learn Python tuples, tuple examples Python, Python data structures, Python tutorial for beginners, immutable data types Python, how to use tuples in Python
+description: "Explore the basics of Python tuples in this beginner-friendly tutorial. Learn tuple creation, properties, and usage with clear examples to enhance your Python skills."
+keywords: "Python tuples, Python tuple tutorial, Python tuple basics, tuples in Python, learn Python tuples, tuple examples Python, Python data structures, Python tutorial for beginners, immutable data types Python, how to use tuples in Python"
 author: Muhammad Yasir Bhutta
 course: python
 topic: tuples
 toc: toc/python.html
-prev: /python/docs/tuples/
-next: /python/docs/tuples/tuples-slicing.html
+prev: /python/tuples/
+next: /python/tuples/tuples-slicing
 show_toc: true
 show_practice_progress: true
 show_mini_project: false
 breadcrumb: 
 - title: Tuples
-url: /python/docs/tuples/
+url: /python/tuples/
 ---
 
 ## Table of the Contents
@@ -26,7 +26,7 @@ url: /python/docs/tuples/
 
 ## **1. Tuple in Python**
 
-- In python, a tuple is an [immutable](/python/data-types/immutable-mutable) sequence of elements. it is similar to a list, but the elements of a tuple cannot be modified once they are created.
+- In python, a tuple is an [immutable](/python/data-types/immutable-mutable-mutable) sequence of elements. it is similar to a list, but the elements of a tuple cannot be modified once they are created.
 - Tuple is a collection data type in python. It is useful for storing multiple related values as a single unit.
 - Sequence types in python - list, tuple and range
 
@@ -173,9 +173,9 @@ print(color1, color2, color3)  # Output: red green blue
 
 ---
 
-**Tuples are [immutable](/python/data-types/immutable-mutable)**, meaning once created, their elements cannot be changed, added, or removed. However, **they can store mutable objects** (like lists or dictionaries), which *can* be modified.
+**Tuples are [immutable](/python/data-types/immutable-mutable-mutable)**, meaning once created, their elements cannot be changed, added, or removed. However, **they can store mutable objects** (like lists or dictionaries), which *can* be modified.
 
-for more details, see [Mutable vs Immutable Data Types: Key Differences & Examples (2025 Guide)](/python/data-types/immutable-mutable)
+for more details, see [Mutable vs Immutable Data Types: Key Differences & Examples (2025 Guide)](/python/data-types/immutable-mutable-mutable)
 
 ### Example:
 
@@ -320,3 +320,12 @@ print(f"Swapped x: {swapped_x}, y: {swapped_y}")
 
 [Click here to see the solution ✨](/python/videos/tuples-swap-variables)
 
+## Related Articles
+
+- [How to Use the tuple in python](/python/tuples)
+- [Python Tuple Methods - Complete Guide with Examples](/python/tuples/tuples-methods)
+- [Python Tuple Slicing: A Complete Guide with Examples](/python/tuples/tuples-slicing)
+
+## References
+
+[1] Python Software Foundation, “Data Structures,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/datastructures.html>.

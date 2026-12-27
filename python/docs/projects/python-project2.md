@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Python Project: Customer Sales Analysis for a Retail Company
-description: Project Title: Customer Sales Analysis for a Retail Company Project Domain / Category: Data Analysis / Business Intelligence The goal of this project...
-keywords: sales, data, analysis, customer, trends
+title: "Python Project: Customer Sales Analysis for a Retail Company"
+description: "Project Domain / Category: Data Analysis / Business Intelligence"
+keywords: "Python Project Customer Sales Analysis for a Retail Company, Python projects, Python tutorial"
 ---
 # Python Project: Customer Sales Analysis for a Retail Company
 
@@ -69,3 +69,13 @@ These datasets include information about products, customers, sales transactions
 ---
 
 This project will allow you to practice data analysis techniques using Pandas and NumPy for data manipulation, and Matplotlib for visualization. It’s also an excellent project to demonstrate business insights and recommendations based on data analysis.
+
+## Related Articles
+
+- [Python Project: Movie Ratings Analysis and Insights for a Streaming Service](/python/projects/python-project1)
+- [Python Project: IoT Sensor Data Analysis and Anomaly Detection using Machine Learning](/python/projects/python-project3)
+- [Python Project: Network Intrusion Detection System using Machine Learning](/python/projects/python-project4)
+
+## References
+
+[1] Python Software Foundation, “The Python Tutorial,” Python Documentation. [Online]. Available: <https://docs.python.org/3/tutorial/>.

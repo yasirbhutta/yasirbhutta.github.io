@@ -1,20 +1,20 @@
 ---
 layout: page
 title: "Python Sets Review Questions – Practice and Test Your Understanding"
-description: Review and test your knowledge of Python sets with comprehensive questions and answers. Practice set operations, membership, and manipulation to strengthen your Python programming skills. Ideal for beginners and students preparing for exams or interviews.
-keywords: Python sets review questions, Python sets practice, Python set operations, Python set questions and answers, Python programming review, Python set membership, Python set manipulation, Python exercises, beginner Python sets, Python interview questions
+description: "Review and test your knowledge of Python sets with comprehensive questions and answers. Practice set operations, membership, and manipulation to strengthen your Python programming skills. Ideal for beginners and students preparing for exams or interviews."
+keywords: "Python sets review questions, Python sets practice, Python set operations, Python set questions and answers, Python programming review, Python set membership, Python set manipulation, Python exercises, beginner Python sets, Python interview questions"
 author: "Muhammad Yasir Bhutta"
 toc: toc/python.html
 course: python
 topic: sets
-prev: /python/docs/lists/practice-and-progress/mini-projects-lists.html
-next: /python/docs/functions.html
+prev: /python/lists/practice-and-progress/mini-projects-lists
+next: /python/functions
 show_practice_progress: true
 show_mini_project: null
 show_toc: true
 breadcrumb: 
 - title: Sets
-url: /python/docs/sets/
+url: /python/sets/
 ---
 
 
@@ -147,3 +147,13 @@ What are the differences between remove(), discard(), and pop() methods for sets
 **Related resources**
 
 - [Python Set Methods](https://docs.python.org/3/library/stdtypes.html#set-types-set-frozenset)
+
+## Related Articles
+
+- [Python Sets Exercises – Practice Problems and Solutions for Beginners](/python/sets/practice-and-progress/exercises-sets)
+- [Python Sets Fill in the Blanks – Interactive Exercises for Beginners](/python/sets/practice-and-progress/fill-blanks-sets)
+- [Python Sets Debugging – Find and Fix Mistakes Exercises for Beginners](/python/sets/practice-and-progress/find-fix-mistakes-sets)
+
+## References
+
+[1] Python Software Foundation, “Data Structures,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/datastructures.html>.

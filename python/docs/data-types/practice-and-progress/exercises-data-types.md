@@ -57,3 +57,13 @@ True
 ```text
 No advisor assigned
 ```
+
+## Related Articles
+
+- [Python Data Types Fill-in-the-Blanks Practice](/python/data-types/practice-and-progress/fill-blanks-data-types)
+- [Python Data Types Debugging Exercises: Find and Fix Mistakes](/python/data-types/practice-and-progress/find-fix-mistakes-data-types)
+- [Python Data Types MCQs: Test Your Knowledge](/python/data-types/practice-and-progress/mcqs-data-types)
+
+## References
+
+[1] Python Software Foundation, “Built-in Types,” Python Documentation. [Online]. Available: <https://docs.python.org/3/library/stdtypes.html>.

@@ -1,8 +1,8 @@
 ---
 layout: page
-title: **Beware of Mutable Default Arguments in Python – A Common Mistake Explained!**
-description: One common mistake in Python is using a mutable default argument like a list (`[]`). When a mutable object is used as a default parameter, it persists...
-keywords: apple, cart, banana, call, data
+title: "Python Mutable Default Arguments: Why They Cause Bugs"
+description: "Learn why a mutable default argument is reused across function calls, how this can cause unexpected behavior, and how to use `None` as a safer default."
+keywords: "Python mutable default arguments, mutable default list bug, Python function defaults, avoid shared state, Python None default"
 ---
 # **Beware of Mutable Default Arguments in Python – A Common Mistake Explained!**
 

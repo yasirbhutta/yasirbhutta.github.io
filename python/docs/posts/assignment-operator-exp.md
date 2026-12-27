@@ -1,8 +1,8 @@
 ---
 layout: page
-title: **Why Can’t the Assignment Operator (`=`) Be Used in Expressions in Python?**
-description: In Python, the assignment operator (`=`) is not an expression but a statement. This means it does not return a value, so using it inside expressions (...
-keywords: data, print, input, num, operator
+title: "Python Assignment vs. Assignment Expressions: `=` and `:=`"
+description: "Learn why Python’s `=` assignment is a statement, not an expression, and when the walrus operator (`:=`) can assign a value inside an expression."
+keywords: "Python assignment operator, assignment statement vs expression, walrus operator Python, Python syntax, assignment expression examples"
 ---
 # **Why Can’t the Assignment Operator (`=`) Be Used in Expressions in Python?**  
 

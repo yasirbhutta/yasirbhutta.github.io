@@ -1,20 +1,20 @@
 ---
 layout: page
 title: "Python Lists True or False Questions – Practice for Beginners"
-description: Test your knowledge of Python lists with true or false practice questions. Strengthen your understanding of list operations, indexing, slicing, and common methods with instant feedback.
-keywords: Python lists true or false, Python list quiz, list operations Python, Python beginner list practice, Python true false quiz, Python list questions and answers, Python MCQs lists, learn Python lists
+description: "Test your knowledge of Python lists with true or false practice questions. Strengthen your understanding of list operations, indexing, slicing, and common methods with instant feedback."
+keywords: "Python lists true or false, Python list quiz, list operations Python, Python beginner list practice, Python true false quiz, Python list questions and answers, Python MCQs lists, learn Python lists"
 author: "Muhammad Yasir Bhutta"
 toc: toc/python.html
 topic: "lists"
 course: "python"
-prev: /python/docs/lists/
-next: /python/docs/lists/practice-and-progress/fill-blanks-lists.html
+prev: /python/lists/
+next: /python/lists/practice-and-progress/fill-blanks-lists
 show_practice_progress: true
 show_mini_project: null
 show_toc: true
 breadcrumb: 
 - title: Lists
-url: /python/docs/lists/
+url: /python/lists/
 ---
 
 
@@ -211,3 +211,13 @@ clear() modifies the existing list object, while assigning [] creates a new list
 </details>
 
 **Difficulty:** hard
+
+## Related Articles
+
+- [Python List Exercises – Practice Questions for Beginners](/python/lists/practice-and-progress/exercises-lists)
+- [Python Lists Fill in the Blanks – Practice Exercises for Beginners](/python/lists/practice-and-progress/fill-blanks-lists)
+- [Find and Fix Mistakes in Python Lists – Practice Debugging Exercises](/python/lists/practice-and-progress/find-fix-mistakes-lists)
+
+## References
+
+[1] Python Software Foundation, “Data Structures,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/datastructures.html>.

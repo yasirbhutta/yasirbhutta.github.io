@@ -1,19 +1,19 @@
 ---
 layout: page
 title: "String Manipulations"
-description: Master Python strings with this guide. Learn string manipulations, methods, slicing with examples to improve your Python coding skills fast.
-keywords: ​Python strings, string manipulation, Python tutorial, string methods, Python basics, string operations, beginner Python, Python string examples, Python string functions, learn with yasir
+description: "Master Python strings with this guide. Learn string manipulations, methods, slicing with examples to improve your Python coding skills fast."
+keywords: "​Python strings, string manipulation, Python tutorial, string methods, Python basics, string operations, beginner Python, Python string examples, Python string functions, learn with yasir"
 toc: toc/python.html
 topic: "strings"
 course: "python"
-prev: /python/docs/strings.html
-next: /python/docs/strings/strings-formatting.html
+prev: /python/strings
+next: /python/strings/strings-formatting
 show_practice_progress: true
 show_mini_project: null
 show_toc: true
 breadcrumb: 
 - title: Strings
-url: /python/docs/strings/
+url: /python/strings/
 ---
 
 ## Table of Contents
@@ -96,6 +96,11 @@ Enter any word or sentence and find out how many characters it contains.
 
 ---
 
+## Related Articles
 
+- [Python String Tutorial: Learn String Methods & Formatting](/python/strings)
+- [Formatting Strings](/python/strings/strings-formatting)
 
+## References
 
+[1] Python Software Foundation, “Built-in Types,” Python Documentation. [Online]. Available: <https://docs.python.org/3/library/stdtypes.html>.

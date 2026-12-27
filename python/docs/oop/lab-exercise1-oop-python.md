@@ -2,13 +2,13 @@
 layout: page
 title: "OOP Lab Exercise in Python: Build a Library Management System"
 description: "Master Python Object-Oriented Programming with this hands-on lab exercise. Build a Library Management System to learn encapsulation, inheritance, and polymorphism through practical coding examples."
-keywords: Python OOP lab exercise, library management system Python, encapsulation inheritance polymorphism, Python class exercise, object oriented programming tutorial, Python beginner project, OOP pillars Python, Python coding practice
+keywords: "Python OOP lab exercise, library management system Python, encapsulation inheritance polymorphism, Python class exercise, object oriented programming tutorial, Python beginner project, OOP pillars Python, Python coding practice"
 author: Muhammad Yasir Bhutta
 course: python
-prev: /python/docs/oop-encapsulation/
+prev: /python/oop-encapsulation/
 breadcrumb: 
 - title: OOP
-url: /python/docs/oop-encapsulation/
+url: /python/oop-encapsulation/
 ---
 
 This lab practical is designed to reinforce the three pillars of Object-Oriented Programming (OOP) by building a **Library Management System**. 
@@ -100,3 +100,13 @@ for book in library:
 1.  **Modify** the `Book` class to include a private attribute `__is_checked_out` (boolean).
 2.  **Create** a method `toggle_checkout()` that flips this boolean.
 3.  **Override** the `get_details()` method in a new subclass called `ReferenceBook` which always returns "Cannot be checked out" regardless of the status.
+
+## Related Articles
+
+- [Object-Oriented Programming in Python (OOP): Tutorial](/python/oop)
+- [OOP Lab Exercise in Python | University Portal System](/python/oop/lab-exercise2-oop-python)
+- [What Does Protected Access Level Mean in Python?](/python/oop/protected)
+
+## References
+
+[1] Python Software Foundation, “Classes,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/classes.html>.

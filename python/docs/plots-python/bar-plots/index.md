@@ -1,8 +1,8 @@
 ---
 layout: page
 title: "Bar Chart in Python — Matplotlib Examples & Best Practices"
-description: Learn how to create clear, publication-ready bar charts in Python using Matplotlib, pandas and Seaborn. Includes examples for vertical, horizontal, grouped and stacked bars, CSV input, labeling, and best practices for layout and annotations.
-keywords: bar chart, bar charts, bar graph, grouped bar, stacked bar, horizontal bar, Python, Matplotlib, pandas, Seaborn, data visualization, tutorial, example, CSV, charts
+description: "Learn how to create clear, publication-ready bar charts in Python using Matplotlib, pandas and Seaborn. Includes examples for vertical, horizontal, grouped and stacked bars, CSV input, labeling, and best practices for layout and annotations."
+keywords: "bar chart, bar charts, bar graph, grouped bar, stacked bar, horizontal bar, Python, Matplotlib, pandas, Seaborn, data visualization, tutorial, example, CSV, charts"
 ---
 
 ## What is a Bar Chart?
@@ -328,5 +328,15 @@ API → JSON Data → Python Lists → Bar Chart
 
 ## 📘 **Related Topics**
 
-- [100 Ways to Visualize Data Using Python — Complete Guide](python/lesson-plans/100-data-viz-python.md)
+- [100 Ways to Visualize Data Using Python — Complete Guide](/python/lesson-plans/100-data-viz-python.md)
 - [Pie Chart in Python — Matplotlib Examples & Best Practices](../../03-pie-donut-charts/pie-chart/)
+
+## Related Articles
+
+- [Create Grouped Bar Charts in Python](/python/plots-python/bar-plots/grouped-bar)
+- [Create Bar Charts with Plotly in Python](/python/plots-python/bar-plots/plotly-bar)
+- [Create Bar Plots with Seaborn in Python](/python/plots-python/bar-plots/seaborn-barplot)
+
+## References
+
+[1] Matplotlib, “User Guide,” [Online]. Available: <https://matplotlib.org/stable/users/index.html>.

@@ -1,11 +1,11 @@
 ---
 layout: page
 title: "Shallow Copy in Python – Explained with Examples and Use Cases"
-description: Understand what a shallow copy is in Python, how to create one, and when to use it. Learn with beginner-friendly examples and comparisons to deep copy for nested objects.
-keywords: shallow copy in Python, Python copy vs deepcopy, shallow copy example, Python copy module, copy() method Python, Python list shallow copy, shallow copy dictionary Python, when to use shallow copy, Python object reference copy
+description: "Understand what a shallow copy is in Python, how to create one, and when to use it. Learn with beginner-friendly examples and comparisons to deep copy for nested objects."
+keywords: "shallow copy in Python, Python copy vs deepcopy, shallow copy example, Python copy module, copy() method Python, Python list shallow copy, shallow copy dictionary Python, when to use shallow copy, Python object reference copy"
 toc: toc/python.html
-prev: /python/docs/dss.html
-next: /python/docs/lists/lists-basics.html
+prev: /python/dss
+next: /python/lists/lists-basics
 course: python
 topic: lists
 show_toc: true
@@ -13,7 +13,7 @@ show_practice_progress: true
 show_mini_project: false
 breadcrumb: 
 - title: Lists
-url: /python/docs/lists/
+url: /python/lists/
 ---
 
 ## Table of Contents
@@ -159,5 +159,12 @@ Use shallow copy when:
 * **What is a Deep Copy in Python?** – A deep copy creates a completely independent copy of an object and all nested objects inside it.
   👉 [Learn more](/python/lists/deep-copy)
 
+## Related Articles
 
+- [Deep Copy in Python – Explained with Examples and Comparison](/python/lists/deep-copy)
+- [Python Lists: Index Method](/python/lists/index-method)
+- [Python Lists Tutorial for Beginners | Learn with Examples](/python/lists)
 
+## References
+
+[1] Python Software Foundation, “Data Structures,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/datastructures.html>.

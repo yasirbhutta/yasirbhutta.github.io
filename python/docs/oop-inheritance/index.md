@@ -2,18 +2,18 @@
 layout: page
 title: "Python Inheritance - Beginner's Guide with Examples"
 description: "Learn Python OOP inheritance with Beginner's examples! Understand parent & child classes, method overriding, `super()`, and multilevel inheritance."
-keywords: Python inheritance tutorial, Python OOP inheritance, parent and child classes in Python, method overriding in Python, Python `super()` example, multilevel inheritance Python, Python OOP basics, Python programming for beginners, Python class inheritance examples
+keywords: "Python inheritance tutorial, Python OOP inheritance, parent and child classes in Python, method overriding in Python, Python `super()` example, multilevel inheritance Python, Python OOP basics, Python programming for beginners, Python class inheritance examples"
 toc: toc/python.html
 topic: "oop-inheritance"
 course: "python"
-prev: /python/docs/classes.html
-next: /python/docs/oop-polymorphism/
+prev: /python/classes/classes-objects
+next: /python/oop-polymorphism/
 show_practice_progress: true
 show_mini_project: null
 show_toc: true
 breadcrumb: 
 - title: OOP in Python
-url: /python/docs/oop/
+url: /python/oop/
 ---
 
 ## Table of Contents
@@ -28,9 +28,9 @@ url: /python/docs/oop/
 ## 🔷 What is Inheritance?
 
 **Inheritance** is a way to create a new class from an existing class.  
-It helps us **reuse code**, **extend functionality**, and follow the **[DRY (Don't Repeat Yourself)](../../posts/dry-principal-software-dev.md)** principle.
+It helps us **reuse code**, **extend functionality**, and follow the **[DRY (Don't Repeat Yourself)](/python/posts/dry-principal-software-dev)** principle.
 
-For more details about DRY principle, see [DRY Principle in Software Development: Avoid Code Repetition](../../posts/dry-principal-software-dev.md)
+For more details about DRY principle, see [DRY Principle in Software Development: Avoid Code Repetition](/python/posts/dry-principal-software-dev)
 
 ![inheritance](/assets/images/python/inheritance.png)
 
@@ -451,3 +451,8 @@ This example mirrors real-world systems like Shopify or WooCommerce, where inher
 
 - [What is Method Resolution Order (MRO) in Python?](/python/oop-inheritance/what-is-mro)
 - [Multiple Inheritance in Python: Child Class with More Than One Parent](/python/oop-inheritance/multiple-inheritance)
+
+## Related Articles
+
+- [Python Multiple Inheritance – OOP Explained with Examples](/python/oop-inheritance/multiple-inheritance)
+- [Python MRO (Method Resolution Order) – OOP Guide](/python/oop-inheritance/what-is-mro)

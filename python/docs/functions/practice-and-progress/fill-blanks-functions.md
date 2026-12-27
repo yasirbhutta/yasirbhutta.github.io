@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Fill in the Blanks: Python Functions - Test Your Knowledge
-description: Test your understanding of Python functions with these fill-in-the-blank exercises. Perfect for beginners and intermediates to practice key concepts and improve coding skills.
-keywords: "function, answer, used, python, keyword, arguments, default, code"
+title: "Fill in the Blanks: Python Functions - Test Your Knowledge"
+description: "Test your understanding of Python functions with these fill-in-the-blank exercises. Perfect for beginners and intermediates to practice key concepts and improve coding skills."
+keywords: "Fill in the Blanks: Python Functions - Test Your Knowledge, Python practice and progress, Python review questions, Python tutorial"
 ---
 
 ### Fill in the Blanks: Functions in Python
@@ -66,3 +66,13 @@ keywords: "function, answer, used, python, keyword, arguments, default, code"
 
 20. The __________ keyword is used to define a function in Python.  
     **Answer:** `def`
+
+## Related Articles
+
+- [Python functions Exercises – Practice Problems and Solutions for Beginners](/python/functions/practice-and-progress/exercises-functions)
+- [Python functions Debugging – Find and Fix Mistakes Exercises for Beginners](/python/functions/practice-and-progress/find-fix-mistakes-functions)
+- [Python Functions MCQs – Multiple Choice Questions for Practice and Learning](/python/functions/practice-and-progress/mcqs-functions)
+
+## References
+
+[1] Python Software Foundation, “More Control Flow Tools,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/controlflow.html>.

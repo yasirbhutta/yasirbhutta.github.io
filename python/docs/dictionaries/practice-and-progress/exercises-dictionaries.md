@@ -1,20 +1,20 @@
 ---
 layout: page
-title: Python Dictionaries Exercises – Practice Problems and Solutions for Beginners
-description: Sharpen your Python skills with beginner-friendly dictionaries exercises. Practice key-value operations, dictionary methods, and data manipulation with interactive problems and solutions. Perfect for students and developers learning Python dictionaries.
-keywords: Python dictionaries exercises, Python dictionary practice, Python dictionary problems, Python dictionary solutions, learn Python dictionaries, Python key-value pairs, Python dictionary methods, Python programming exercises, beginner Python dictionaries
+title: "Python Dictionaries Exercises – Practice Problems and Solutions for Beginners"
+description: "Sharpen your Python skills with beginner-friendly dictionaries exercises. Practice key-value operations, dictionary methods, and data manipulation with interactive problems and solutions. Perfect for students and developers learning Python dictionaries."
+keywords: "Python dictionaries exercises, Python dictionary practice, Python dictionary problems, Python dictionary solutions, learn Python dictionaries, Python key-value pairs, Python dictionary methods, Python programming exercises, beginner Python dictionaries"
 author: Muhammad Yasir Bhutta
 toc: toc/python.html
 topic: dictionaries
 course: python
-prev: "/python/docs/dictionaries/practice-and-progress/find-fix-mistakes-dictionaries.html"
-next: "/python/docs/dictionaries/practice-and-progress/mini-projects-dictionaries.html"
+prev: "/python/dictionaries/practice-and-progress/find-fix-mistakes-dictionaries"
+next: "/python/dictionaries/practice-and-progress/mini-projects-dictionaries"
 show_practice_progress: true
 show_mini_project:
 show_toc: true
 breadcrumb:
 - title: Dictionaries
-url: "/python/docs/dictionaries/"
+url: "/python/dictionaries/"
 ---
 
 ## Coding Exercises
@@ -186,3 +186,13 @@ Use get() method with default for safe access
 **Difficulty:** hard
 
 **Further reading:** [Recursive Dictionary Access](https://realpython.com/python-recursion/)
+
+## Related Articles
+
+- [Python Dictionaries Fill in the Blanks – Interactive Exercises for Beginners](/python/dictionaries/practice-and-progress/fill-blanks-dictionaries)
+- [Python Dictionaries Debugging – Find and Fix Mistakes Exercises for Beginners](/python/dictionaries/practice-and-progress/find-fix-mistakes-dictionaries)
+- [Python Dictionaries MCQs – Multiple Choice Questions for Practice and Learning](/python/dictionaries/practice-and-progress/mcqs-dictionaries)
+
+## References
+
+[1] Python Software Foundation, “Data Structures,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/datastructures.html>.

@@ -1,8 +1,8 @@
 ---
 layout: page
 title: "SymPy Python: Master Symbolic Math for Algebra & Calculus (2025)"
-description: Complete SymPy tutorial for symbolic mathematics in Python. Solve equations, simplify expressions, perform calculus & algebra with practical examples. Perfect for STEM applications.
-keywords: sympy python, symbolic math python, computer algebra system python,
+description: "Complete SymPy tutorial for symbolic mathematics in Python. Solve equations, simplify expressions, perform calculus & algebra with practical examples. Perfect for STEM applications."
+keywords: "sympy python, symbolic math python, computer algebra system python,"
 author: Muhammad Yasir Bhutta
 course: python
 topic: sympy-module
@@ -12,7 +12,7 @@ show_practice_progress: false
 show_mini_project: false
 breadcrumb: 
 - title: Math
-url: /python/docs/python-mathematics.html
+url: /python/python-mathematics
 ---
 
 ## SymPy in Python
@@ -256,6 +256,16 @@ SymPy integrates with Matplotlib to enable symbolic plotting.
 ## 📘 **Related Topics**
 
 * **Numerical Computing with NumPy** Learn about numpy
-  👉 [Learn more](/python/docs/numpy-module)
+  👉 [Learn more](/python/numpy-module)
 * **Scientific Computing with SciPy** Learn about SciPy
-  👉 [Learn more](/python/docs/scipy-module)
+  👉 [Learn more](/python/scipy-module)
+
+## Related Articles
+
+- [Python Performance](/python/best-practices)
+- [Python List, Set and Dict Comprehensions](/python/comprehensions)
+- [Data Visualization in Python](/python/data-visualization)
+
+## References
+
+[1] Python Software Foundation, “The Python Tutorial,” Python Documentation. [Online]. Available: <https://docs.python.org/3/tutorial/>.

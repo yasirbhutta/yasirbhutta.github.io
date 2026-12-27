@@ -1,14 +1,14 @@
 ---
 layout: page
 title: "CSV Handling in Python"
-description: Learn how to use the Pandas module in Python for data analysis. Explore functions, examples, and best practices for efficient data manipulation.
-keywords: Python Pandas, Pandas module, Pandas tutorial, Python data analysis, Pandas DataFrame, Python data manipulation, Pandas functions, Python library, Pandas examples
+description: "Learn how to use the Pandas module in Python for data analysis. Explore functions, examples, and best practices for efficient data manipulation."
+keywords: "Python Pandas, Pandas module, Pandas tutorial, Python data analysis, Pandas DataFrame, Python data manipulation, Pandas functions, Python library, Pandas examples"
 author: Muhammad Yasir Bhutta
 course: python
 topic: pandas
 toc: toc/python.html
-prev: /python/docs/modules/numpy.html
-next: /python/docs/modules/scipy.html
+prev: /python/modules/numpy
+next: /python/modules/scipy
 breadcrumb: 
 - title: Python
 url: /python/
@@ -208,4 +208,11 @@ df.to_csv('updated_employees.csv', index=False)  # index=False avoids extra colu
 - Use **Pandas** (`pd.read_csv()`, `df.to_csv()`) for advanced data manipulation.
 - **Real-world applications** include HR records, inventory, sales data, and more.
 
+## Related Articles
 
+- [File Modes in Python: Explained](/python/files-handling/file-modes)
+- [Reading and Writing Files in Python | Beginner's Guide](/python/files-handling/reading-writing-files)
+
+## References
+
+[1] Python Software Foundation, “Input and Output,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/inputoutput.html>.

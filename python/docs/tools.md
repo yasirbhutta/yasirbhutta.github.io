@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Python Tools & Utilities – Essential Developer Resources
-description: Discover must-have Python tools and utilities for developers. Enhance productivity with debugging, testing, and automation tools in Python.
-keywords: Python tools, Python utilities, Python developer tools, best Python tools, Python debugging tools, Python testing tools, Python automation tools, Python libraries, Python IDE, Python productivity tools
+title: "Python Tools & Utilities – Essential Developer Resources"
+description: "Discover must-have Python tools and utilities for developers. Enhance productivity with debugging, testing, and automation tools in Python."
+keywords: "Python tools, Python utilities, Python developer tools, best Python tools, Python debugging tools, Python testing tools, Python automation tools, Python libraries, Python IDE, Python productivity tools"
 toc: toc/python.html
 topic: basics
 breadcrumb: 
@@ -30,7 +30,7 @@ url: /python/
 - Pydroid 3 is an IDE (Integrated Development Environment) for Android devices that allows you to write and run Python code on your phone or tablet. It's a great tool for learning Python or for working on small Python projects on the go.
 
    - [Dowload](https://play.google.com/store/apps/details?id=ru.iiec.pydroid3)
-   - [How to: Install Jupyter Notebook on an Android device](../posts/install-jupyter-android.md)
+   - [How to: Install Jupyter Notebook on an Android device](/python/posts/install-jupyter-android)
 
 ## 5. Replit – Build software faster **(Recommended)** [Online, Desktop, Mobile(Android, iOS)] 
 Replit is an AI-powered software development & deployment platform for building, sharing, and shipping software fast.
@@ -88,3 +88,13 @@ Kaggle's Code is a platform where users can write, run, and share code, particul
 1. [PythonAnywhere](https://www.pythonanywhere.com/)
 2. [https://www.online-python.com/](https://www.online-python.com/)
 3. [https://onecompiler.com/](https://onecompiler.com/python/)
+
+## Related Articles
+
+- [Python Performance](/python/best-practices)
+- [Python List, Set and Dict Comprehensions](/python/comprehensions)
+- [Data Visualization in Python](/python/data-visualization)
+
+## References
+
+[1] Python Software Foundation, “The Python Tutorial,” Python Documentation. [Online]. Available: <https://docs.python.org/3/tutorial/>.

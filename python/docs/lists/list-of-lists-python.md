@@ -1,11 +1,11 @@
 ---
 layout: page
 title: "Python List of Lists: Syntax, Examples & Real-World Use Cases for Beginners"
-description: Learn how to use Python lists of lists with clear syntax, beginner-friendly examples, and practical real-world applications. Perfect for data organization and manipulation!
-keywords: Python list of lists, 2D list Python, nested lists Python, Python matrix example, list of lists syntax, Python data structures, beginner Python examples, real-world Python use cases, how to use nested lists, Python programming tutorial
+description: "Learn how to use Python lists of lists with clear syntax, beginner-friendly examples, and practical real-world applications. Perfect for data organization and manipulation!"
+keywords: "Python list of lists, 2D list Python, nested lists Python, Python matrix example, list of lists syntax, Python data structures, beginner Python examples, real-world Python use cases, how to use nested lists, Python programming tutorial"
 toc: toc/python.html
-prev: /python/docs/dss.html
-next: /python/docs/lists/lists-basics.html
+prev: /python/dss
+next: /python/lists/lists-basics
 course: python
 topic: lists
 show_toc: true
@@ -13,7 +13,7 @@ show_practice_progress: true
 show_mini_project: false
 breadcrumb: 
 - title: Lists
-url: /python/docs/lists/
+url: /python/lists/
 ---
 
 # 
@@ -139,3 +139,13 @@ survey_responses = [
 4. For more complex operations, consider using list comprehensions or libraries like NumPy for numerical data.
 
 Lists of lists are a simple yet powerful way to organize data in Python, and understanding them will help you work with more complex data structures later on.
+
+## Related Articles
+
+- [Deep Copy in Python – Explained with Examples and Comparison](/python/lists/deep-copy)
+- [Python Lists: Index Method](/python/lists/index-method)
+- [Python Lists Tutorial for Beginners | Learn with Examples](/python/lists)
+
+## References
+
+[1] Python Software Foundation, “Data Structures,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/datastructures.html>.

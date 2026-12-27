@@ -1,20 +1,20 @@
 ---
 layout: page
-title: 'Python While Loop Exercises: Practice & Master Loops'
-description: harpen your Python skills with interactive while loop exercises. Ideal for students and developers, these practice problems help you master iterative programming concepts.
-keywords: python while loop exercises, python loop practice, while loop examples, python programming exercises, learn python loops, iterative programming, python for beginners, coding challenges python, python practice problems, yasir bhutta python
+title: "Python While Loop Exercises: Practice & Master Loops"
+description: "harpen your Python skills with interactive while loop exercises. Ideal for students and developers, these practice problems help you master iterative programming concepts."
+keywords: "python while loop exercises, python loop practice, while loop examples, python programming exercises, learn python loops, iterative programming, python for beginners, coding challenges python, python practice problems, yasir bhutta python"
 author: Muhammad Yasir Bhutta
 toc: toc/python.html
 topic: loops-while
 course: python
-prev: "/python/docs/loops-while/practice-and-progress/find-fix-mistakes-loops-while.html"
-next: "/python/docs/loops-while/practice-and-progress/mini-projects-loops-while.html"
+prev: "/python/loops-while/practice-and-progress/find-fix-mistakes-loops-while"
+next: "/python/loops-while/practice-and-progress/mini-projects-loops-while"
 show_practice_progress: true
 show_mini_project:
 show_toc: true
 breadcrumb:
 - title: While Loop
-url: "/python/docs/loops-while/"
+url: "/python/loops-while/"
 ---
 
 ## Coding Exercises
@@ -393,4 +393,14 @@ Nice
 
 **Difficulty:** easy
 
-**Further reading:** [View Solution](https://yasirbhutta.github.io/python/docs/loops-while/solutions/py-ce-wl-001.html)
+**Further reading:** [View Solution](/python/loops-while/solutions/py-ce-wl-001)
+
+## Related Articles
+
+- [Python While Loops: Fill in the Blanks Exercises](/python/loops-while/practice-and-progress/fill-blanks-loops-while)
+- [Python While Loops: Find & Fix Mistakes | Debugging Practice](/python/loops-while/practice-and-progress/find-fix-mistakes-loops-while)
+- [Python While Loops: MCQs for Practice](/python/loops-while/practice-and-progress/mcqs-loops-while)
+
+## References
+
+[1] Python Software Foundation, “More Control Flow Tools,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/controlflow.html>.

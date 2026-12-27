@@ -2,7 +2,7 @@
 layout: page
 title: "Python While Loop Exercise - Age and Input Validation | Code Example"
 description: "Step-by-step solution for Python while loop exercise age and input validation. Learn how to solve this problem efficiently with clear explanations and example code. Perfect for beginners!"
-keywords: Python while loop solution, Python exercise py-ce-wl-001, while loop code example, Python programming solution, learn Python loops, while loop problem answer, Python practice exercises solved
+keywords: "Python while loop solution, Python exercise py-ce-wl-001, while loop code example, Python programming solution, learn Python loops, while loop problem answer, Python practice exercises solved"
 author: Muhammad Yasir Bhutta
 course: python
 topic: loops-while
@@ -10,14 +10,14 @@ show_toc: true
 toc: toc/python.html
 show_practice_progress: true
 show_mini_project: true
-prev: /python/docs/loops-for/
-next: /python/docs/loop-control-statements/
+prev: /python/loops-for/
+next: /python/loop-control-statements/
 breadcrumb: 
 - title: Control Flow
-url: /python/docs/control-flow/
+url: /python/control-flow/
 ---
 
-[Click here to view problem statement](https://yasirbhutta.github.io/python/docs/loops-while/practice-and-progress/exercises-loops-while.html)
+[Click here to view problem statement](/python/loops-while/practice-and-progress/exercises-loops-while)
 
 ## Solution
 
@@ -134,4 +134,12 @@ print("Nice")
 ## 📘 **Related Topics**
 
 * **Python While Loops: Syntax, Examples & Best Practices** – Learn how to use Python while loops with clear examples, syntax rules, and best practices.
-  👉 [Learn more](https://yasirbhutta.github.io/python/docs/loops-while/)
+  👉 [Learn more](/python/loops-while)
+
+## Related Articles
+
+- [Python while loop example: Sum of given numbers till the number entered is zero](/python/loops-while/solutions/while-loop-example1)
+
+## References
+
+[1] Python Software Foundation, “More Control Flow Tools,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/controlflow.html>.

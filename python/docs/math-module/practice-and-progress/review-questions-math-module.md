@@ -1,8 +1,8 @@
 ---
 layout: page
 title: "Python Math Module Review Questions – Key Concepts & Functions Explained"
-description: Master Python's math module with these comprehensive review questions covering constants, rounding, trigonometric functions, logarithms, and numerical checks like isfinite(), isinf(), and more. Ideal for coding exams and interviews.
-keywords: Python math module, math module review questions, math functions in Python, Python math constants, Python rounding functions, Python trigonometry, Python logarithmic functions, math.sqrt(), math.pow(), math.isinf(), math.isfinite(), Python exam questions, Python interview prep
+description: "Master Python's math module with these comprehensive review questions covering constants, rounding, trigonometric functions, logarithms, and numerical checks like isfinite(), isinf(), and more. Ideal for coding exams and interviews."
+keywords: "Python math module, math module review questions, math functions in Python, Python math constants, Python rounding functions, Python trigonometry, Python logarithmic functions, math.sqrt(), math.pow(), math.isinf(), math.isfinite(), Python exam questions, Python interview prep"
 author: Muhammad Yasir Bhutta
 course: python
 topic: math-module
@@ -10,11 +10,11 @@ show_toc: false
 toc: toc/python.html
 show_practice_progress: false
 show_mini_project: false
-prev: /python/docs/math-module/
-next: /python/docs/math-module
+prev: /python/math-module/
+next: /python/math-module
 breadcrumb: 
 - title: Math
-url: /python/docs/math-module/
+url: /python/math-module/
 ---
 
 
@@ -34,7 +34,7 @@ The `math` module provides access to mathematical functions defined by the C sta
 
 **Related resources**
 
-- [Python Math Module](https://yasirbhutta.github.io/python/docs/modules/math.html)
+- [Python Math Module](/python/math-module)
 
 ### 2. How do you import the `math` module in Python?
 
@@ -50,7 +50,7 @@ You can import the `math` module using `import math`.
 
 **Related resources**
 
-- [Python Math Module](https://yasirbhutta.github.io/python/docs/modules/math.html)
+- [Python Math Module](/python/math-module)
 
 ### 3. What is the difference between `math.floor()` and `math.ceil()`?
 
@@ -66,7 +66,7 @@ What is the difference between `math.floor()` and `math.ceil()`?
 
 **Related resources**
 
-- [Floor and Ceil Functions](https://yasirbhutta.github.io/python/docs/modules/math.html#rounding)
+- [Floor and Ceil Functions](/python/math-module#rounding)
 
 ### 4. What values do `math.pi` and `math.e` represent?
 
@@ -82,7 +82,7 @@ What values do `math.pi` and `math.e` represent?
 
 **Related resources**
 
-- [Constants in Math Module](https://yasirbhutta.github.io/python/docs/modules/math.html#constants)
+- [Constants in Math Module](/python/math-module#constants)
 
 ### 5. What is the output of `print(math.tau)`?
 
@@ -98,7 +98,7 @@ It prints the value of τ (tau), which is 2π or approximately 6.28318.
 
 **Related resources**
 
-- [Constants in Math Module](https://yasirbhutta.github.io/python/docs/modules/math.html#constants)
+- [Constants in Math Module](/python/math-module#constants)
 
 ### 6. What does `math.pow(x, y)` return, and how is it different from `x ** y`?
 
@@ -114,7 +114,7 @@ What does `math.pow(x, y)` return, and how is it different from `x ** y`?
 
 **Related resources**
 
-- [Power and Logarithmic Functions](https://yasirbhutta.github.io/python/docs/modules/math.html#power-logarithmic)
+- [Power and Logarithmic Functions](/python/math-module#power-logarithmic)
 
 ### 7. How do you compute the square root of a number using the `math` module?
 
@@ -130,7 +130,7 @@ Use `math.sqrt(x)` to compute the square root of x.
 
 **Related resources**
 
-- [Square Root](https://yasirbhutta.github.io/python/docs/modules/math.html#power-logarithmic)
+- [Square Root](/python/math-module#power-logarithmic)
 
 ### 8. What is the difference between `math.log(x)` and `math.log10(x)`?
 
@@ -146,7 +146,7 @@ What is the difference between `math.log(x)` and `math.log10(x)`?
 
 **Related resources**
 
-- [Logarithmic Functions](https://yasirbhutta.github.io/python/docs/modules/math.html#power-logarithmic)
+- [Logarithmic Functions](/python/math-module#power-logarithmic)
 
 ### 9. What is the output of `math.exp(2)`?
 
@@ -162,7 +162,7 @@ It returns e raised to the power 2, approximately 7.389.
 
 **Related resources**
 
-- [Exponential Function](https://yasirbhutta.github.io/python/docs/modules/math.html#power-logarithmic)
+- [Exponential Function](/python/math-module#power-logarithmic)
 
 ### 10. What is the output of `math.sin(math.pi / 2)`?
 
@@ -178,7 +178,7 @@ It returns 1.0.
 
 **Related resources**
 
-- [Trigonometric Functions](https://yasirbhutta.github.io/python/docs/modules/math.html#trigonometric-functions)
+- [Trigonometric Functions](/python/math-module#trigonometric-functions)
 
 ### 11. Which function would you use to convert radians to degrees?
 
@@ -194,7 +194,7 @@ Use `math.degrees(x)` to convert radians to degrees.
 
 **Related resources**
 
-- [Angular Conversion](https://yasirbhutta.github.io/python/docs/modules/math.html#angular-conversion)
+- [Angular Conversion](/python/math-module#angular-conversion)
 
 ### 12. How do you convert 180 degrees to radians using the `math` module?
 
@@ -210,7 +210,7 @@ Use `math.radians(180)`, which returns π radians.
 
 **Related resources**
 
-- [Angular Conversion](https://yasirbhutta.github.io/python/docs/modules/math.html#angular-conversion)
+- [Angular Conversion](/python/math-module#angular-conversion)
 
 ### 13. What does `math.fabs(x)` do?
 
@@ -226,7 +226,7 @@ It returns the absolute value of x as a float.
 
 **Related resources**
 
-- [Special Functions](https://yasirbhutta.github.io/python/docs/modules/math.html#special-functions)
+- [Special Functions](/python/math-module#special-functions)
 
 ### 14. When would you use `math.factorial(x)`?
 
@@ -242,7 +242,7 @@ When you need the factorial of a non-negative integer x.
 
 **Related resources**
 
-- [Special Functions](https://yasirbhutta.github.io/python/docs/modules/math.html#special-functions)
+- [Special Functions](/python/math-module#special-functions)
 
 ### 15. What’s the result of `math.isqrt(10)`?
 
@@ -258,7 +258,7 @@ It returns the integer square root of 10, which is 3.
 
 **Related resources**
 
-- [Special Functions](https://yasirbhutta.github.io/python/docs/modules/math.html#special-functions)
+- [Special Functions](/python/math-module#special-functions)
 
 ### 16. What does `math.isfinite(x)` check for?
 
@@ -274,7 +274,7 @@ It checks whether x is neither infinite nor NaN.
 
 **Related resources**
 
-- [Python Math Module - isinf() vs isfinite() Explained](https://yasirbhutta.github.io/python/docs/math-module/isfinite-vs-isinf.html)
+- [Python Math Module - isinf() vs isfinite() Explained](/python/math-module/isfinite-vs-isinf)
 
 ### 17. How is `math.isnan(x)` different from `math.isinf(x)`?
 
@@ -290,7 +290,7 @@ How is `math.isnan(x)` different from `math.isinf(x)`?
 
 **Related resources**
 
-- [Python Math Module - isinf() vs isfinite() Explained](https://yasirbhutta.github.io/python/docs/math-module/isfinite-vs-isinf.html)
+- [Python Math Module - isinf() vs isfinite() Explained](/python/math-module/isfinite-vs-isinf)
 
 ### 18. Write a Python function that returns the ceiling, floor, and rounded value of a float using the `math` module.
 
@@ -306,7 +306,7 @@ Use `math.ceil(x)`, `math.floor(x)`, and `round(x)` respectively.
 
 **Related resources**
 
-- [Rounding Functions](https://yasirbhutta.github.io/python/docs/modules/math.html#rounding)
+- [Rounding Functions](/python/math-module#rounding)
 
 ### 19. What will happen if you pass a negative number to `math.sqrt()`? How can you handle it?
 
@@ -322,7 +322,7 @@ It raises a `ValueError`. You can handle it using a `try-except` block or use th
 
 **Related resources**
 
-- [Square Root Function](https://yasirbhutta.github.io/python/docs/modules/math.html#power-logarithmic)
+- [Square Root Function](/python/math-module#power-logarithmic)
 
 ### 20. Identify and correct the error in the following code: `math.sqrt(-16)`
 
@@ -338,4 +338,14 @@ The code raises a `ValueError` because the square root of a negative number is n
 
 **Related resources**
 
-- [Square Root Function](https://yasirbhutta.github.io/python/docs/modules/math.html#power-logarithmic)
+- [Square Root Function](/python/math-module#power-logarithmic)
+
+## Related Articles
+
+- [How to Use the SUM Function and AutoSum in Excel  Complete Guide](/python/math-module/practice-and-progress/exercises-math-module)
+- [How to Use the SUM Function and AutoSum in Excel  Complete Guide](/python/math-module/practice-and-progress/fill-blanks-math-module)
+- [How to Use the SUM Function and AutoSum in Excel  Complete Guide](/python/math-module/practice-and-progress/find-fix-mistakes-math-module)
+
+## References
+
+[1] Python Software Foundation, “math — Mathematical functions,” Python Documentation. [Online]. Available: <https://docs.python.org/3/library/math.html>.

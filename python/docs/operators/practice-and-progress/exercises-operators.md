@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Python Operators Exercises – Practice Questions with Answers
-description: Enhance your understanding of Python operators with these practical exercises. Solve questions on arithmetic, logical, and comparison operators to test your skills and boost confidence.
-keywords: Python operators exercises, Python practice questions, operator practice in Python, arithmetic operator exercises, logical operators in Python, Python comparison operator, Python coding exercises, Python beginner practice
+title: "Python Operators Exercises – Practice Questions with Answers"
+description: "Enhance your understanding of Python operators with these practical exercises. Solve questions on arithmetic, logical, and comparison operators to test your skills and boost confidence."
+keywords: "Python operators exercises, Python practice questions, operator practice in Python, arithmetic operator exercises, logical operators in Python, Python comparison operator, Python coding exercises, Python beginner practice"
 author: Muhammad Yasir Bhutta
 course: python
 topic: operators
@@ -10,11 +10,11 @@ show_toc: false
 toc: toc/python.html
 show_practice_progress: true
 show_mini_project: true
-prev: "/python/docs/variables/practice-and-progress/fill-blanks-variables.html"
-next: "/python/docs/variables/practice-and-progress/mcqs-variables.html"
+prev: "/python/variables/practice-and-progress/fill-blanks-variables"
+next: "/python/variables/practice-and-progress/mcqs-variables"
 breadcrumb:
 - title: Operators
-url: "/python/docs/operators/"
+url: "/python/operators/"
 ---
 
 ## Coding Exercises
@@ -238,3 +238,13 @@ Python: 7.0
 ```
 
 **Difficulty:** hard
+
+## Related Articles
+
+- [How to Use the SUM Function and AutoSum in Excel  Complete Guide](/python/operators/practice-and-progress/fill-blanks-operators)
+- [Find and Fix Mistakes in Python Operators – Practice with Solutions](/python/operators/practice-and-progress/find-fix-mistakes-operators)
+- [Python Operators MCQs – Practice and Progress for Beginners](/python/operators/practice-and-progress/mcqs-operators)
+
+## References
+
+[1] Python Software Foundation, “Expressions,” Python Language Reference. [Online]. Available: <https://docs.python.org/3/reference/expressions.html>.

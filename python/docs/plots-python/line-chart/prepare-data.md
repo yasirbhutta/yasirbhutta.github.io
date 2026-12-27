@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Prepare Data for Python Line Charts
-description: Learn how to structure and understand data for line charts in Python, including x-axis and y-axis values, monthly trends, and beginner-friendly plotting examples.
-keywords: prepare data for line chart, Python dataset for plotting, Matplotlib line chart data, x-axis y-axis data, line chart data preparation, Python chart data, data visualization basics
+title: "Prepare Data for Python Line Charts"
+description: "Learn how to structure and understand data for line charts in Python, including x-axis and y-axis values, monthly trends, and beginner-friendly plotting examples."
+keywords: "prepare data for line chart, Python dataset for plotting, Matplotlib line chart data, x-axis y-axis data, line chart data preparation, Python chart data, data visualization basics"
 ---
 
 ## 1. Understand the Dataset
@@ -218,3 +218,13 @@ Each department gets a separate line and a legend identifies each line.
 [rkwan.me](https://rkwan.me/blog/ucb-eecs-lscs-admissions?utm_source=chatgpt.com)
 
 **Remember:** Use different colors or markers to make multiple lines easy to distinguish.
+
+## Related Articles
+
+- [Analyze Line Charts in Python](/python/plots-python/line-chart/analyze-line-chart)
+- [Create Line Charts in Python with Matplotlib](/python/plots-python/line-chart/create-line-chart)
+- [Customize Line Charts in Python with Matplotlib](/python/plots-python/line-chart/customization)
+
+## References
+
+[1] Matplotlib, “User Guide,” [Online]. Available: <https://matplotlib.org/stable/users/index.html>.

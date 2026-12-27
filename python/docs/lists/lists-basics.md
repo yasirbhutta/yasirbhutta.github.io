@@ -1,11 +1,11 @@
 ---
 layout: page
 title: "Python Lists: Basics, Operations, and Examples"
-description: Learn the fundamentals of Python lists, including creation, manipulation, indexing, and common operations. Explore practical examples and best practices.
-keywords: Python, lists, basics, tutorial, examples, operations, indexing, programming
+description: "Learn the fundamentals of Python lists, including creation, manipulation, indexing, and common operations. Explore practical examples and best practices."
+keywords: "Python Lists Basics, Operations, and Examples, Python lists, Python tutorial"
 toc: toc/python.html
-prev: /python/docs/tuples/
-next: /python/docs/lists/lists-slicing.html
+prev: /python/tuples/
+next: /python/lists/lists-slicing
 course: python
 topic: lists
 show_toc: true
@@ -13,7 +13,7 @@ show_practice_progress: true
 show_mini_project: false
 breadcrumb: 
 - title: Lists
-url: /python/docs/lists/
+url: /python/lists/
 ---
 
 ## Table of Contents
@@ -32,7 +32,7 @@ url: /python/docs/lists/
 
 ### Key Characteristics of Lists:
 1. **Ordered**: The items in a list have a specific order, and this order will not change unless explicitly modified.
-2. **[Mutable](/python/data-types/immutable-mutable)**: You can change, add, or remove items after the list has been created.
+2. **[Mutable](/python/data-types/immutable-mutable-mutable)**: You can change, add, or remove items after the list has been created.
 3. **Heterogeneous**: A list can contain different data types, such as integers, strings, and even other lists.
 4. **Indexed**: Each item in a list has an index, starting from `0` for the first item.
 
@@ -182,4 +182,12 @@ Third name: Omar
 Updated List: ['Ahmed', 'Hassan', 'Omar', 'Yusuf', 'Bilal']
 ```
 
+## Related Articles
 
+- [Deep Copy in Python – Explained with Examples and Comparison](/python/lists/deep-copy)
+- [Python Lists: Index Method](/python/lists/index-method)
+- [Python Lists Tutorial for Beginners | Learn with Examples](/python/lists)
+
+## References
+
+[1] Python Software Foundation, “Data Structures,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/datastructures.html>.

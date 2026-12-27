@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Streamlit
-description: Streamlit is an open-source Python library designed for creating and sharing web applications for data science and machine learning. It makes it easy...
-keywords: streamlit, data, app, write, number
+title: "Streamlit"
+description: "Streamlit is an open-source Python library designed for creating and sharing web applications for data science and machine learning. It makes it easy to build…"
+keywords: "Streamlit, Python streamlit module, Python tutorial"
 ---
 # Streamlit
 
@@ -67,3 +67,13 @@ This opens a new browser window with your app.
 - No front-end experience is needed.
 - Simple and clean UI.
 - Quick prototyping and sharing (e.g., data exploration, dashboards).
+
+## Related Articles
+
+- [Python Performance](/python/best-practices)
+- [Python List, Set and Dict Comprehensions](/python/comprehensions)
+- [Data Visualization in Python](/python/data-visualization)
+
+## References
+
+[1] Streamlit, “Get Started,” [Online]. Available: <https://docs.streamlit.io/get-started>.

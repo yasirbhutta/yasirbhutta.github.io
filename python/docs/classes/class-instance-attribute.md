@@ -2,7 +2,7 @@
 layout: page
 title: "Class and Instance Attributes in Python | OOP Basics"
 description: "Learn the difference between class attributes and instance attributes in Python with simple examples and clear explanations for beginners."
-keywords: Python classes, Python OOP, class in Python, Python objects, init method, Python class attributes, Python instance methods, inheritance Python, Python constructor, object-oriented programming Python
+keywords: "Python classes, Python OOP, class in Python, Python objects, init method, Python class attributes, Python instance methods, inheritance Python, Python constructor, object-oriented programming Python"
 ---
 
 ## Introduction
@@ -372,4 +372,12 @@ Class and instance attributes are fundamental concepts in Python OOP.
 * Use **class attributes** for shared data.
 * Use **instance attributes** for unique object information.
 
+## Related Articles
 
+- [Python Classes Tutorial – Create, Use & Master Object-Oriented Programming (OOP)](/python/classes/classes-objects/classes-objects)
+- [Python Classes Tutorial – Create, Use & Master Object-Oriented Programming (OOP)](/python/classes/classes-objects/lab-exercise-oop-classes)
+- [Python Class and Instance Attributes: Student Class Lab Exercise](/python/classes/classes-objects/lab-exercise2-oop-classes)
+
+## References
+
+[1] Python Software Foundation, “Classes,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/classes.html>.

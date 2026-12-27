@@ -1,16 +1,16 @@
 ---
 layout: page
-title: Introduction to Python Dictionaries – Concepts, Usage, and Examples
-description: Learn the basics of Python dictionaries with this beginner-friendly guide. Understand key-value pairs, how to create, access, update, and manipulate dictionaries in Python with practical examples and coding tasks. Perfect for students and professionals to master Python dictionaries.
-keywords: Python dictionaries, Python dictionary tutorial, create dictionary in Python, access dictionary values, update dictionary Python, manipulate dictionary Python, Python dictionary examples, beginner Python dictionaries, Python data structures, learn Python
+title: "Introduction to Python Dictionaries – Concepts, Usage, and Examples"
+description: "Learn the basics of Python dictionaries with this beginner-friendly guide. Understand key-value pairs, how to create, access, update, and manipulate dictionaries in Python with practical examples and coding tasks. Perfect for students and professionals to master Python dictionaries."
+keywords: "Python dictionaries, Python dictionary tutorial, create dictionary in Python, access dictionary values, update dictionary Python, manipulate dictionary Python, Python dictionary examples, beginner Python dictionaries, Python data structures, learn Python"
 course: python
 topic: dictionaries
 toc: toc/python.html
 show_toc: true
 show_practice_progress: true
 show_mini_project: false
-prev: /python/docs/dictionaries/
-next: /python/docs/dictionaries/dict-methods.html
+prev: /python/dictionaries/
+next: /python/dictionaries/dict-methods
 breadcrumb: 
 - title: Python
 url: /python/
@@ -98,4 +98,11 @@ Updated Dictionary: {'name': 'John', 'country': 'USA', 'hobby': 'Reading'}
 
 ---
 
+## Related Articles
 
+- [Python Dictionary Methods – Beginner-Friendly Guide with Examples](/python/dictionaries/dict-methods)
+- [Python Dictionaries Tutorial – Create, Access, and Manipulate Dictionary Data](/python/dictionaries)
+
+## References
+
+[1] Python Software Foundation, “Data Structures,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/datastructures.html>.

@@ -1,8 +1,8 @@
 ---
 layout: page
 title: "Python Mini Projects for Beginners"
-description: Explore beginner-friendly Python mini projects with practical examples covering strings, lists, tuples, loops, functions, games, and API integration.
-keywords: Python mini projects, Python projects for beginners, Python programming exercises, Python string manipulation, Python calculator project, student grade tracker, number guessing game, Python weather app, Python API integration, beginner Python practice
+description: "Explore beginner-friendly Python mini projects with practical examples covering strings, lists, tuples, loops, functions, games, and API integration."
+keywords: "Python mini projects, Python projects for beginners, Python programming exercises, Python string manipulation, Python calculator project, student grade tracker, number guessing game, Python weather app, Python API integration, beginner Python practice"
 ---
 
 ## 🔤 Mini Projects
@@ -40,3 +40,13 @@ keywords: Python mini projects, Python projects for beginners, Python programmin
 ## [Simple Weather App with API Integration](/python/mini-projects/python-weather-app)
 
 Develop a Python-based Weather Application that retrieves real-time weather information for a city using the OpenWeatherMap API. The application displays temperature, weather conditions, humidity, and wind speed while handling invalid inputs and API errors.
+
+## Related Articles
+
+- [Python Mini-Project: Guess the Number Game](/python/mini-projects/guess-number-game)
+- [Mini Project: Simple Weather App with API Integration](/python/mini-projects/python-weather-app)
+- [Simple Calculator in Python – Mini Project for Beginners](/python/mini-projects/simple-calculator-python-mini-project)
+
+## References
+
+[1] Python Software Foundation, “The Python Tutorial,” Python Documentation. [Online]. Available: <https://docs.python.org/3/tutorial/>.

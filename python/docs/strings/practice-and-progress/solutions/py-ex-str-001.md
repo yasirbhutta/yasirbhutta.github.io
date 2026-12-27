@@ -1,19 +1,19 @@
 ---
 layout: page
 title: "Python Exercises for Beginners | How to Replace the Second Occurrence of a Character in a String"
-description: Learn how to Replace the Second Occurrence of a Character in a String
-keywords: ​Python strings, string manipulation, string formatting, Python tutorial, string methods, Python basics, string operations, beginner Python, Python string examples, Python string functions, learn with yasir
+description: "Practice Python Exercises for Beginners | How to Replace the Second Occurrence of a Character in a String with focused Python questions and exercises. Review key concepts, test your understanding, and build confidence through hands-on tasks."
+keywords: "​Python strings, string manipulation, string formatting, Python tutorial, string methods, Python basics, string operations, beginner Python, Python string examples, Python string functions, learn with yasir"
 toc: toc/python.html
 topic: "strings"
 course: "python"
-prev: /python/docs/control-flow.html
-next: /python/docs/functions.html
+prev: /python/control-flow
+next: /python/functions
 show_practice_progress: true
 show_mini_project: null
 show_toc: true
 breadcrumb: 
 - title: Strings
-url: /python/docs/strings
+url: /python/strings
 ---
 
 ## **📺 Video Tutorial: How to Replace the Second Occurrence of a Character in a String**  
@@ -50,3 +50,13 @@ The video explains a Python function `replace_second` designed to replace the se
 
 * **Example Usage:**
     * `print(replace_second("yellow", "l", "x"))` - This line shows how to **use** the `replace_second` function. We provide the string "yellow", tell it to find "l", and replace it with "x". The output of this line will be "yexlow" because the *second* "l" has been replaced.
+
+## Related Articles
+
+- [Learn Python String Methods & Formatting with Coding Exercises.](/python/strings/practice-and-progress/exercises-strings)
+- [Python Strings Fill in the Blanks – Practice Exercises for Beginners](/python/strings/practice-and-progress/fill-blanks-strings)
+- [Find and Fix Mistakes in Python Strings – Practice with Common String Errors](/python/strings/practice-and-progress/find-fix-mistakes-strings)
+
+## References
+
+[1] Python Software Foundation, “Built-in Types,” Python Documentation. [Online]. Available: <https://docs.python.org/3/library/stdtypes.html>.

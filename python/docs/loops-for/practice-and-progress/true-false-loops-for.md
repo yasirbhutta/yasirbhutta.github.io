@@ -1,20 +1,20 @@
 ---
 layout: page
-title: Python for Loops – True or False Questions for Quick Practice
-description: Test your knowledge of Python for loops with true or false questions. A fast and effective way for beginners to reinforce concepts like syntax, iteration, and loop behavior.
-keywords: Python for loop true false, Python loop quiz, for loop quick practice, beginner Python questions, Python syntax quiz, Python iteration check, Python true or false test, loop understanding Python
+title: "Python for Loops – True or False Questions for Quick Practice"
+description: "Test your knowledge of Python for loops with true or false questions. A fast and effective way for beginners to reinforce concepts like syntax, iteration, and loop behavior."
+keywords: "Python for loop true false, Python loop quiz, for loop quick practice, beginner Python questions, Python syntax quiz, Python iteration check, Python true or false test, loop understanding Python"
 author: "Muhammad Yasir Bhutta"
 toc: toc/python.html
 topic: "loops-for"
 course: "python"
-prev: /python/docs/loops-for/
-next: /python/docs/loops-for/practice-and-progress/fill-blanks-loops-for.html
+prev: /python/loops-for/
+next: /python/loops-for/practice-and-progress/fill-blanks-loops-for
 show_practice_progress: true
 show_mini_project: null
 show_toc: true
 breadcrumb: 
 - title: loops-for
-url: /python/docs/loops-for/
+url: /python/loops-for/
 ---
 
 
@@ -163,3 +163,13 @@ List comprehensions are indeed a more concise way to write certain for loops tha
 </details>
 
 **Difficulty:** hard
+
+## Related Articles
+
+- [Python for Loop Exercises – Practice Iteration with Coding Tasks](/python/loops-for/practice-and-progress/exercises-loops-for)
+- [Python for Loops – Fill in the Blanks Exercises for Beginners](/python/loops-for/practice-and-progress/fill-blanks-loops-for)
+- [Find and Fix Mistakes – Python for Loops Debugging Practice](/python/loops-for/practice-and-progress/find-fix-mistakes-loops-for)
+
+## References
+
+[1] Python Software Foundation, “More Control Flow Tools,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/controlflow.html>.

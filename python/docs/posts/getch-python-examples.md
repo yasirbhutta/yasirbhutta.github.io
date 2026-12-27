@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Understanding Python's os.getcwd(): Get Current Working Directory with Examples
-description: "Learn how to use Python's os.getcwd() to get the current working directory with examples. Enhance your coding skills with this beginner-friendly guide."
-keywords: "script, current, working, directory, python, getcwd, adsbygoogle, data"
+title: "Python `os.getcwd()`: Get the Current Working Directory"
+description: "Learn how to use `os.getcwd()` to find the current working directory of a Python program, understand the returned path, and print it in a simple example."
+keywords: "Python os.getcwd, current working directory Python, os module, get current directory, Python file paths"
 ---
 
 # Understanding Python's os.getcwd(): Get Current Working Directory with Examples

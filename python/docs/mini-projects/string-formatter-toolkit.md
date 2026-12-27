@@ -1,8 +1,8 @@
 ---
 layout: page
 title: "Mini Project: String Formatter Toolkit"
-description: Learn how to use the SUM function and AutoSum in Microsoft Excel to quickly add values across cells, columns, or rows. Includes syntax, examples, and tips for efficient usage.
-keywords: Excel SUM function, how to use SUM in Excel, Excel functions guide, Excel SUM formula, Excel add cells, Excel basics, Excel tutorials, Microsoft Excel functions, SUM formula examples
+description: "Learn how to use the SUM function and AutoSum in Microsoft Excel to quickly add values across cells, columns, or rows. Includes syntax, examples, and tips for efficient usage."
+keywords: "Excel SUM function, how to use SUM in Excel, Excel functions guide, Excel SUM formula, Excel add cells, Excel basics, Excel tutorials, Microsoft Excel functions, SUM formula examples"
 ---
 
 ## **Objective:**
@@ -58,4 +58,12 @@ Enter a string: Hello, World!
 Reversed string: !dlroW ,olleH
 ```
 
+## Related Articles
 
+- [Python Mini-Project: Guess the Number Game](/python/mini-projects/guess-number-game)
+- [Python Mini Projects for Beginners](/python/mini-projects)
+- [Mini Project: Simple Weather App with API Integration](/python/mini-projects/python-weather-app)
+
+## References
+
+[1] Python Software Foundation, “The Python Tutorial,” Python Documentation. [Online]. Available: <https://docs.python.org/3/tutorial/>.

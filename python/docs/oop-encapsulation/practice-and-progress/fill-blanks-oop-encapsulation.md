@@ -1,16 +1,16 @@
 ---
 layout: page
-title: Python Encapsulation Fill-in-the-Blanks Quiz – Practice OOP Concepts
-description: Enhance your Python OOP skills with this fill-in-the-blanks quiz on encapsulation. Ideal for students, beginners, and those preparing for interviews. Learn with Yasir Bhutta and reinforce your understanding of access modifiers, getter/setter methods, and more.
-keywords: python encapsulation, fill in the blanks python quiz, python oop practice, learn with yasir, yasirbhutta, python getter setter, python access modifiers, python name mangling, python classes, python encapsulation quiz, python oop exercises, python encapsulation tutorial, python interview preparation
+title: "Python Encapsulation Fill-in-the-Blanks Quiz – Practice OOP Concepts"
+description: "Enhance your Python OOP skills with this fill-in-the-blanks quiz on encapsulation. Ideal for students, beginners, and those preparing for interviews. Learn with Yasir Bhutta and reinforce your understanding of access modifiers, getter/setter methods, and more."
+keywords: "python encapsulation, fill in the blanks python quiz, python oop practice, learn with yasir, yasirbhutta, python getter setter, python access modifiers, python name mangling, python classes, python encapsulation quiz, python oop exercises, python encapsulation tutorial, python interview preparation"
 toc: toc/python.html
 topic: "oop-encapsulation"
 course: "python"
 show_practice_progress: true
 show_mini_project: null
 show_toc: true
-prev: /python/docs/oop-encapsulation/practice-and-progress/true-false-oop-encapsulation.html
-next: /python/docs/oop-encapsulation/practice-and-progress/mcqs-oop-encapsulation.html
+prev: /python/oop-encapsulation/practice-and-progress/true-false-oop-encapsulation
+next: /python/oop-encapsulation/practice-and-progress/mcqs-oop-encapsulation
 ---
 
 
@@ -338,3 +338,13 @@ hidden
 
 Double underscore prefix makes it harder to access directly (name mangling).
 </details>
+
+## Related Articles
+
+- [Python Encapsulation Exercises – Practice Object-Oriented Programming (OOP)](/python/oop-encapsulation/practice-and-progress/exercises-oop-encapsulation)
+- [Fix & Find Mistakes in Python Encapsulation – OOP Debugging Practice](/python/oop-encapsulation/practice-and-progress/find-fix-mistakes-oop-encapsulation)
+- [Python Encapsulation MCQs – Test Your OOP Knowledge](/python/oop-encapsulation/practice-and-progress/mcqs-oop-encapsulation)
+
+## References
+
+[1] Python Software Foundation, “Classes,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/classes.html>.

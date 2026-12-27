@@ -1,8 +1,8 @@
 ---
 layout: page
-title: How to Structure a Data Analysis Project in Python: A Complete Guide
-description: Here's your updated data analysis project structure, incorporating tests and reports with detailed suggestions. mydataanalysis_project/ │── data/ │...
-keywords: data, tests, reports, report, analysis
+title: "How to Structure a Python Data Analysis Project"
+description: "Learn a practical folder structure for a Python data analysis project, including places for data, source code, tests, reports, and project documentation."
+keywords: "Python data analysis project structure, organize Python project, data science folder structure, Python tests and reports, project organization"
 ---
 # How to Structure a Data Analysis Project in Python: A Complete Guide
 

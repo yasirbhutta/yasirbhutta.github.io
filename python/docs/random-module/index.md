@@ -1,14 +1,14 @@
 ---
 layout: page
 title: "The `random` Module in Python"
-description: Learn how to use the Pandas module in Python for data analysis. Explore functions, examples, and best practices for efficient data manipulation.
-keywords: Python Pandas, Pandas module, Pandas tutorial, Python data analysis, Pandas DataFrame, Python data manipulation, Pandas functions, Python library, Pandas examples
+description: "Learn how Python's random module generates pseudo-random values for simulations, games, and testing. Explore common functions for random numbers, choices, and shuffling."
+keywords: "Python random module, generate random numbers Python, random.choice, random.shuffle, Python simulations, Python testing"
 author: Muhammad Yasir Bhutta
 course: python
 topic: pandas
 toc: toc/python.html
-prev: /python/docs/modules/numpy.html
-next: /python/docs/modules/scipy.html
+prev: /python/modules/numpy
+next: /python/modules/scipy
 breadcrumb: 
 - title: Python
 url: /python/
@@ -174,3 +174,9 @@ Remember that the `random` module generates pseudo-random numbers, which are suf
 ## Review Questions
 
 ## References and Bibliography
+
+## Related Articles
+
+- [Python Performance](/python/best-practices)
+- [Python List, Set and Dict Comprehensions](/python/comprehensions)
+- [Data Visualization in Python](/python/data-visualization)

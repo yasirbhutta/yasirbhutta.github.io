@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Python Data Types - Comprehensive Guide with Examples and Exercises
-description: Master Python data types with this comprehensive guide. Learn about numeric, string, boolean, and collection data types with examples, exercises, and tasks. Perfect for beginners and professionals to enhance their Python programming skills.
-keywords: Python data types, Python numeric types, Python string type, Python boolean type, Python collection types, Python data type examples, Python data type exercises, Python programming for beginners, learn Python data types, Python coding tasks
+title: "Python Data Types - Comprehensive Guide with Examples and Exercises"
+description: "Master Python data types with this comprehensive guide. Learn about numeric, string, boolean, and collection data types with examples, exercises, and tasks. Perfect for beginners and professionals to enhance their Python programming skills."
+keywords: "Python data types, Python numeric types, Python string type, Python boolean type, Python collection types, Python data type examples, Python data type exercises, Python programming for beginners, learn Python data types, Python coding tasks"
 toc: toc/python.html
 ---
 
@@ -13,9 +13,9 @@ toc: toc/python.html
    - [Text Type (str)](#2-text-type-str)
    - [Boolean Type (bool)](#3-boolean-type-bool)
 2. [Type Casting](/python/data-types/type-casting)
-3. [Immutable vs. Mutable](/python/data-types/immutable-mutable#immutable-vs-mutable)
-   - [Common Mutable Data Types](/python/data-types/immutable-mutable#common-immutable-data-types)  
-   - [Common Immutable Data Types](/python/data-types/immutable-mutable#common-mutable-data-types) 
+3. [Immutable vs. Mutable](/python/data-types/immutable-mutable-mutable#immutable-vs-mutable)
+   - [Common Mutable Data Types](/python/data-types/immutable-mutable-mutable#common-immutable-data-types)  
+   - [Common Immutable Data Types](/python/data-types/immutable-mutable-mutable#common-mutable-data-types) 
 4. [Why Data Types Matter in Python](/python/data-types/why-use-data-types)
 5. [Type Hints](/python/data-types/type-hints)
 
@@ -377,3 +377,9 @@ if variable is None:
 ‌
 ‌
 ‌
+
+## Related Articles
+
+- [Python Basic Data Types: Numbers, Strings, Booleans, and Collections](/python/data-types/basic-data-types)
+- [Python Mutable vs Immutable Objects: Types and Examples](/python/data-types/immutable-mutable-mutable)
+- [Type Casting in Python: What It Is & Why You Need It](/python/data-types/type-casting)

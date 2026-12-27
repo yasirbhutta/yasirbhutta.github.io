@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Fix & Find Mistakes in Python Encapsulation – OOP Debugging Practice
-description: Sharpen your Python OOP skills by identifying and correcting common encapsulation mistakes. This hands-on debugging exercise covers beginner to advanced scenarios, helping you master access modifiers, properties, and data protection in real-world code.
-keywords: python encapsulation, oop debugging practice, fix and find mistakes python, yasirbhutta, python access modifiers, python properties, python data protection, python classes, python encapsulation errors, python oop exercises, python encapsulation tutorial
+title: "Fix & Find Mistakes in Python Encapsulation – OOP Debugging Practice"
+description: "Sharpen your Python OOP skills by identifying and correcting common encapsulation mistakes. This hands-on debugging exercise covers beginner to advanced scenarios, helping you master access modifiers, properties, and data protection in real-world code."
+keywords: "python encapsulation, oop debugging practice, fix and find mistakes python, yasirbhutta, python access modifiers, python properties, python data protection, python classes, python encapsulation errors, python oop exercises, python encapsulation tutorial"
 author: Muhammad Yasir Bhutta.
 toc: toc/python.html
 topic: "oop-encapsulation"
@@ -10,8 +10,8 @@ course: "python"
 show_practice_progress: true
 show_mini_project: null
 show_toc: true
-prev: /python/docs/oop-encapsulation/practice-and-progress/mcqs-oop-encapsulation.html
-next: /python/docs/oop-encapsulation/practice-and-progress/exercises-oop-encapsulation.html
+prev: /python/oop-encapsulation/practice-and-progress/mcqs-oop-encapsulation
+next: /python/oop-encapsulation/practice-and-progress/exercises-oop-encapsulation
 ---
 
 
@@ -231,3 +231,13 @@ class ShoppingCart:
 </details>
 
 **Difficulty:** hard
+
+## Related Articles
+
+- [Python Encapsulation Exercises – Practice Object-Oriented Programming (OOP)](/python/oop-encapsulation/practice-and-progress/exercises-oop-encapsulation)
+- [Python Encapsulation Fill-in-the-Blanks Quiz – Practice OOP Concepts](/python/oop-encapsulation/practice-and-progress/fill-blanks-oop-encapsulation)
+- [Python Encapsulation MCQs – Test Your OOP Knowledge](/python/oop-encapsulation/practice-and-progress/mcqs-oop-encapsulation)
+
+## References
+
+[1] Python Software Foundation, “Classes,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/classes.html>.

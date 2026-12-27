@@ -1,20 +1,20 @@
 ---
 layout: page
-title: Find and Fix Mistakes – Python if‑elif‑else Practice for Beginners
-description: Sharpen your Python debugging skills by identifying and correcting common mistakes in if‑elif‑else statements. Perfect for beginners practicing logic errors and syntax fixes.
-keywords: Python if elif else debugging, Python conditional statement errors, find and fix Python code, Python syntax practice, Python logic error exercises, beginner Python debugging, if else statement fix Python
+title: "Find and Fix Mistakes – Python if‑elif‑else Practice for Beginners"
+description: "Sharpen your Python debugging skills by identifying and correcting common mistakes in if‑elif‑else statements. Perfect for beginners practicing logic errors and syntax fixes."
+keywords: "Python if elif else debugging, Python conditional statement errors, find and fix Python code, Python syntax practice, Python logic error exercises, beginner Python debugging, if else statement fix Python"
 author: "Muhammad Yasir Bhutta"
 toc: toc/python.html
 topic: "if-elif-else"
 course: "python"
-prev: "/python/docs/if-elif-else/practice-and-progress/fill-blanks-if-elif-else.html"
-next: "/python/docs/if-elif-else/practice-and-progress/find-fix-mistakes-if-elif-else.html"
+prev: "/python/if-elif-else/practice-and-progress/fill-blanks-if-elif-else"
+next: "/python/if-elif-else/practice-and-progress/find-fix-mistakes-if-elif-else"
 show_practice_progress: true
 show_mini_project: null
 show_toc: true
 breadcrumb: 
 - title: if-elif-else
-url: /python/docs/if-elif-else/
+url: /python/if-elif-else/
 ---
 
 
@@ -574,3 +574,13 @@ finally:
 </details>
 
 **Difficulty:** medium
+
+## Related Articles
+
+- [Python if‑elif‑else Exercises – Practice Conditional Logic](/python/if-elif-else/practice-and-progress/exercises-if-elif-else)
+- [Python if‑elif‑else Fill in the Blanks – Practice Conditional Logic](/python/if-elif-else/practice-and-progress/fill-blanks-if-elif-else)
+- [Python if‑elif‑else MCQs – Multiple Choice Questions for Practice](/python/if-elif-else/practice-and-progress/mcqs-if-elif-else)
+
+## References
+
+[1] Python Software Foundation, “More Control Flow Tools,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/controlflow.html>.

@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Python Project: Network Intrusion Detection System using Machine Learning
-description: Project Title: Network Intrusion Detection System using Machine Learning Project Domain / Category: Computer Networks / Cybersecurity / Machine Learni...
-keywords: network, model, intrusion, detection, traffic
+title: "Python Project: Network Intrusion Detection System using Machine Learning"
+description: "Project Domain / Category: Computer Networks / Cybersecurity / Machine Learning"
+keywords: "Python Project Network Intrusion Detection System using Machine Learning, Python projects, Python tutorial"
 ---
 # Python Project: Network Intrusion Detection System using Machine Learning
 
@@ -58,3 +58,13 @@ These datasets contain records of network activities and labels identifying if t
 ---
 
 This project provides a hands-on opportunity to apply machine learning in the field of cybersecurity, particularly for detecting and classifying malicious network traffic.
+
+## Related Articles
+
+- [Python Project: Movie Ratings Analysis and Insights for a Streaming Service](/python/projects/python-project1)
+- [Python Project: Customer Sales Analysis for a Retail Company](/python/projects/python-project2)
+- [Python Project: IoT Sensor Data Analysis and Anomaly Detection using Machine Learning](/python/projects/python-project3)
+
+## References
+
+[1] Python Software Foundation, “The Python Tutorial,” Python Documentation. [Online]. Available: <https://docs.python.org/3/tutorial/>.

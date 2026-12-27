@@ -1,14 +1,8 @@
 ---
+layout: page
 title: "Introduction to Matplotlib in Python"
 description: "Learn Matplotlib in Python from scratch. Understand data visualization, create your first plot, customize charts, and save figures with practical examples and exercises."
-keywords:
-  - Matplotlib
-  - Python Matplotlib tutorial
-  - Matplotlib for beginners
-  - Python data visualization
-  - matplotlib.pyplot
-  - Python plotting
-  - Python charts
+keywords: "Matplotlib, Python Matplotlib tutorial, Matplotlib for beginners, Python data visualization, matplotlib.pyplot, Python plotting, Python charts"
 ---
 
 # Introduction to Matplotlib in Python
@@ -1620,7 +1614,11 @@ In the next lesson, you will learn about **Matplotlib Line Plots** in detail, in
 
 ## Related Articles
 
-- [Understand Matplotlib Figures and Axes](/python/plots-python/00-basics/figure-axes)
-- [Save Matplotlib Plots to Files](/python/plots-python/00-basics/saving-plots)
-- [Customize Matplotlib Plot Styles](/python/plots-python/00-basics/plot-styles)
+- [Understand Matplotlib Figures and Axes](/python/plots-python/basics/figure-axes)
+- [Save Matplotlib Plots to Files](/python/plots-python/basics/saving-plots)
+- [Customize Matplotlib Plot Styles](/python/plots-python/basics/plot-styles)
 - [Create Line Charts with Matplotlib](/python/plots-python/line-chart/create-line-chart)
+
+## References
+
+[1] Matplotlib, “User Guide,” [Online]. Available: <https://matplotlib.org/stable/users/index.html>.

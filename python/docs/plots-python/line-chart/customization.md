@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Customize Line Charts in Python with Matplotlib
-description: Learn how to customize a Matplotlib line chart by changing colors, markers, labels, gridlines, titles, and styling for more effective data visualization.
-keywords: customize line chart Python, Matplotlib chart customization, line chart styling, Python plotting style, change line colors, add labels to plots, modify plot legend, Matplotlib customization
+title: "Customize Line Charts in Python with Matplotlib"
+description: "Learn how to customize a Matplotlib line chart by changing colors, markers, labels, gridlines, titles, and styling for more effective data visualization."
+keywords: "customize line chart Python, Matplotlib chart customization, line chart styling, Python plotting style, change line colors, add labels to plots, modify plot legend, Matplotlib customization"
 ---
 
 ## 1. Modify and Customize
@@ -504,3 +504,13 @@ plt.show()
 However, this changes the meaning of the axes. It is not the usual way of displaying time-based line charts.
 
 **Remember:** Use the horizontal axis for the ordered sequence and the vertical axis for the measured values in a standard time-series line chart.
+
+## Related Articles
+
+- [Analyze Line Charts in Python](/python/plots-python/line-chart/analyze-line-chart)
+- [Create Line Charts in Python with Matplotlib](/python/plots-python/line-chart/create-line-chart)
+- [Python Line Chart Tutorial - Matplotlib Basics](/python/plots-python/line-chart)
+
+## References
+
+[1] Matplotlib, “User Guide,” [Online]. Available: <https://matplotlib.org/stable/users/index.html>.

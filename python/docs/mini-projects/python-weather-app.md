@@ -1,8 +1,8 @@
 ---
 layout: page
 title: "Mini Project: Simple Weather App with API Integration"
-description: Build a simple Python weather application using the OpenWeatherMap API. Learn to send HTTP requests, process JSON responses, handle errors, and display city weather details.
-keywords: Python weather app, Python weather project, OpenWeatherMap API, Python API integration, requests library, JSON in Python, weather mini project, Python beginner project, HTTP requests in Python, API error handling
+description: "Build a simple Python weather application using the OpenWeatherMap API. Learn to send HTTP requests, process JSON responses, handle errors, and display city weather details."
+keywords: "Python weather app, Python weather project, OpenWeatherMap API, Python API integration, requests library, JSON in Python, weather mini project, Python beginner project, HTTP requests in Python, API error handling"
 ---
 
 **Learning focus:**
@@ -223,9 +223,15 @@ Use Python Flask with HTML and CSS to develop a web application.
 
 ## Further Reading
 
-- [Python Mini-Projects](https://www.yasirbhutta.com/python/mini-projects/index)
-- [Learn Python in 45 Days](https://www.yasirbhutta.com/python-45-days)
+- [Python Mini-Projects](/python/mini-projects)
+- [Learn Python in 45 Days](/python-45-days)
 
 ## References and Bibliography
 
 - [1] OpenWeather, “Current Weather Data API,” OpenWeatherMap. [Online]. Available: [https://openweathermap.org/current](https://openweathermap.org/current). [Accessed: Dec. 5, 2026].
+
+## Related Articles
+
+- [Python Mini-Project: Guess the Number Game](/python/mini-projects/guess-number-game)
+- [Python Mini Projects for Beginners](/python/mini-projects)
+- [Simple Calculator in Python – Mini Project for Beginners](/python/mini-projects/simple-calculator-python-mini-project)

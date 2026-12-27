@@ -1,3 +1,9 @@
+---
+layout: page
+title: "Python Line Chart Output Prediction Practice"
+description: "Practice Line Chart Output Prediction with focused Python questions and exercises. Review key concepts, test your understanding, and build confidence through hands-on tasks."
+keywords: "Python Line Chart Output Prediction Practice, Python practice and progress, Python practice exercises, Python data visualization"
+---
 
 ### B. Output-Prediction Questions (3)
 
@@ -39,3 +45,13 @@ Answer:
 2. Which department shows an increasing trend?
 3. Which department shows a decreasing trend?
 4. What is the purpose of `plt.legend()`?
+
+## Related Articles
+
+- [Python Line Charts Assessment: Review and Check Your Skills](/python/plots-python/line-chart/practice-and-progress/assessment)
+- [Python Line Chart Guided Practice: Analyze Monthly Temperatures](/python/plots-python/line-chart/practice-and-progress/guided-practice)
+- [Python Line Chart Hands-On Practice: Modify and Customize Plots](/python/plots-python/line-chart/practice-and-progress/hands-on-practice)
+
+## References
+
+[1] Matplotlib, “User Guide,” [Online]. Available: <https://matplotlib.org/stable/users/index.html>.

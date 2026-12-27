@@ -1,8 +1,8 @@
 ---
 layout: page
 title: "Python Basics: Python Introduction, Setup, Hello World"
-description: Learn Python basics with beginner-friendly tutorials, examples, and exercises. Master Python programming concepts like print function, variables, comments, indentation and more. Perfect for students and professionals starting their Python journey.
-keywords: Python basics, Python tutorials for beginners, Python examples, Python exercises, Python print function, python comments Python variables, Python data types, Python programming for beginners, learn Python, Python coding exercises
+description: "Learn Python basics with beginner-friendly tutorials, examples, and exercises. Master Python programming concepts like print function, variables, comments, indentation and more. Perfect for students and professionals starting their Python journey."
+keywords: "Python basics, Python tutorials for beginners, Python examples, Python exercises, Python print function, python comments Python variables, Python data types, Python programming for beginners, learn Python, Python coding exercises"
 toc: toc/python.html
 course: python
 topic: basics
@@ -147,4 +147,7 @@ Hello, World!
 - [Indentation in Python - geeksforgeeks.org](https://www.geeksforgeeks.org/indentation-in-python/)
 - [Indentation in Python (With Examples) - askpython.com](https://www.askpython.com/python/python-indentation)
 
+## Related Articles
 
+- [Python Comments: How to Write Single Line and Multi Line Comments](/python/basics/comments)
+- [Python Indentation: Rules, Examples, and Best Practices](/python/basics/indentation)

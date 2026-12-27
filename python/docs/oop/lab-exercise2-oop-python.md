@@ -2,7 +2,7 @@
 layout: page
 title: "OOP Lab Exercise in Python | University Portal System"
 description: "Practice object-oriented programming in Python with a university portal system lab exercise covering classes, inheritance, encapsulation, and polymorphism."
-keywords: Python OOP lab, Python object-oriented programming exercise, Python inheritance, encapsulation Python, polymorphism Python, Python class exercise
+keywords: "Python OOP lab, Python object-oriented programming exercise, Python inheritance, encapsulation Python, polymorphism Python, Python class exercise"
 ---
 
 ## 🎯 Objective
@@ -190,3 +190,12 @@ Students should use:
 
 ---
 
+## Related Articles
+
+- [Object-Oriented Programming in Python (OOP): Tutorial](/python/oop)
+- [OOP Lab Exercise in Python: Build a Library Management System](/python/oop/lab-exercise1-oop-python)
+- [What Does Protected Access Level Mean in Python?](/python/oop/protected)
+
+## References
+
+[1] Python Software Foundation, “Classes,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/classes.html>.

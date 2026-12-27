@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Create Line Charts in Python with Matplotlib
-description: Learn how to build a line chart in Python using Matplotlib, from preparing data to plotting values, labeling axes, and visualizing trends step by step.
-keywords: create line chart in Python, Matplotlib line chart, Python plotting tutorial, line graph example, Python data visualization, chart creation in Python, Matplotlib tutorial for beginners
+title: "Create Line Charts in Python with Matplotlib"
+description: "Learn how to build a line chart in Python using Matplotlib, from preparing data to plotting values, labeling axes, and visualizing trends step by step."
+keywords: "create line chart in Python, Matplotlib line chart, Python plotting tutorial, line graph example, Python data visualization, chart creation in Python, Matplotlib tutorial for beginners"
 ---
 
 ## 1. Step-by-Step Demonstration
@@ -398,3 +398,12 @@ We have created a line chart with:
 - A legend.
 - Rotated month names.
 
+## Related Articles
+
+- [Analyze Line Charts in Python](/python/plots-python/line-chart/analyze-line-chart)
+- [Customize Line Charts in Python with Matplotlib](/python/plots-python/line-chart/customization)
+- [Python Line Chart Tutorial - Matplotlib Basics](/python/plots-python/line-chart)
+
+## References
+
+[1] Matplotlib, “User Guide,” [Online]. Available: <https://matplotlib.org/stable/users/index.html>.

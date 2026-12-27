@@ -2,7 +2,7 @@
 layout: page
 title: "Python Class and Instance Attributes: Student Class Lab Exercise"
 description: "Practice Python classes, constructors, class attributes, and instance attributes by building a student information program. Learn how shared class data differs from per-object data."
-keywords: Python class attributes exercise, Python instance attributes exercise, Student class Python, Python constructor practice, Python OOP lab, class vs instance attributes, Python classes for students
+keywords: "Python class attributes exercise, Python instance attributes exercise, Student class Python, Python constructor practice, Python OOP lab, class vs instance attributes, Python classes for students"
 ---
 
 # Problem Statement: Python Class and Instance Attributes
@@ -53,4 +53,14 @@ By completing this practical exam, students will be able to:
 
 Based on concepts from Python class and instance attributes. ([Learn with Yasir][1])
 
-[1]: https://yasirbhutta.github.io/python/docs/classes.html "Python Attributes: Class Vs. Instance Explained - Learn with Yasir"
+[1]: /python/classes/classes-objects "Python Attributes: Class Vs. Instance Explained - Learn with Yasir"
+
+## Related Articles
+
+- [Class and Instance Attributes in Python | OOP Basics](/python/classes/classes-objects/class-instance-attribute)
+- [Python Classes Tutorial – Create, Use & Master Object-Oriented Programming (OOP)](/python/classes/classes-objects/classes-objects)
+- [Python Classes Tutorial – Create, Use & Master Object-Oriented Programming (OOP)](/python/classes/classes-objects/lab-exercise-oop-classes)
+
+## References
+
+[1] Python Software Foundation, “Classes,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/classes.html>.

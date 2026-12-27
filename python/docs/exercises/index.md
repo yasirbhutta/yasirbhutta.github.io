@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Top Python Exercises for Beginners to Practice and Improve Coding Skills
-description: Kickstart your coding journey with these beginner-friendly Python exercises. Practice Python with real examples and coding challenges designed to boost your programming confidence.
-keywords: Python exercises for beginners, practice Python, beginner coding exercises, Python coding challenges, learn Python basics
+title: "Top Python Exercises for Beginners to Practice and Improve Coding Skills"
+description: "Kickstart your coding journey with these beginner-friendly Python exercises. Practice Python with real examples and coding challenges designed to boost your programming confidence."
+keywords: "Python exercises for beginners, practice Python, beginner coding exercises, Python coding challenges, learn Python basics"
 show_practice_progress: false
 breadcrumb: 
 - title: Python
@@ -11,7 +11,7 @@ url: /python/
 
 ## Learn Python
 
-- [45-Day Beginner-Friendly Python Learning Plan](https://www.yasirbhutta.com/python-45-days)
+- [45-Day Beginner-Friendly Python Learning Plan](/python-45-days)
 
 ## 📅 Python Basics
 
@@ -22,7 +22,7 @@ url: /python/
 - **Lists**: [MCQs](/python/lists/practice-and-progress/mcqs-lists) 📝, [Find and Fix Mistakes](/python/lists/practice-and-progress/find-fix-mistakes-lists) 🔍, [Coding Exercises](/python/lists/practice-and-progress/exercises-lists) 🏋️‍♂️
 - **Tuples**: [MCQs](/python/tuples/practice-and-progress/mcqs-tuples) 📝, [Find and Fix Mistakes](/python/tuples/practice-and-progress/find-fix-mistakes-tuples) 🔍, [Coding Exercises](/python/tuples/practice-and-progress/exercises-tuples) 🏋️‍♂️
 
-**🔧 Mini Project**: [String Manipulation Tool](/python/mini-projects/#string-manipulation-tool), [Student Grade Tracker](/python/mini-projects/student-grade-tracker-python-mini-project) [More ...](/python/mini-projects/)
+**🔧 Mini Project**: [String Manipulation Tool](/python/mini-projects#string-manipulation-tool), [Student Grade Tracker](/python/mini-projects/student-grade-tracker-python-mini-project) [More ...](/python/mini-projects)
 
 ## 📅 Control Flow & Data Structures
 
@@ -61,7 +61,7 @@ url: /python/
 
 ## 📅 Object-Oriented Programming
 
-- **Classes and Objects**: [MCQs](/python/classes/practice-and-progress/mcqs-classes) 📝, [Find and Fix Mistakes](/python/classes/practice-and-progress/find-fix-mistakes-classes) 🔍, [Coding Exercises](/python/classes/practice-and-progress/exercises-classes) 🏋️‍♂️
+- **Classes and Objects**: [MCQs](/python/classes/classes-objects/practice-and-progress/mcqs-classes) 📝, [Find and Fix Mistakes](/python/classes/classes-objects/practice-and-progress/find-fix-mistakes-classes) 🔍, [Coding Exercises](/python/classes/classes-objects/practice-and-progress/exercises-classes) 🏋️‍♂️
 - **Inheritance**: [MCQs](/python/oop-inheritance/practice-and-progress/mcqs-oop-inheritance) 📝, [Find and Fix Mistakes](/python/oop-inheritance/practice-and-progress/find-fix-mistakes-oop-inheritance) 🔍, [Coding Exercises](/python/oop-inheritance/practice-and-progress/exercises-oop-inheritance) 🏋️‍♂️
 - **Polymorphism**: [MCQs](/python/oop-polymorphism/practice-and-progress/mcqs-oop-polymorphism) 📝, [Find and Fix Mistakes](/python/oop-polymorphism/practice-and-progress/find-fix-mistakes-oop-polymorphism) 🔍, [Coding Exercises](/python/oop-polymorphism/practice-and-progress/exercises-oop-polymorphism) 🏋️‍♂️
 - **Encapsulation**: [MCQs](/python/oop-encapsulation/practice-and-progress/mcqs-oop-encapsulation) 📝, [Find and Fix Mistakes](/python/oop-encapsulation/practice-and-progress/find-fix-mistakes-oop-encapsulation) 🔍, [Coding Exercises](/python/oop-encapsulation/practice-and-progress/exercises-oop-encapsulation) 🏋️‍♂️
@@ -72,3 +72,10 @@ url: /python/
 
 **🔧 Mini Project**: Bank Account Manager
 
+## Related Articles
+
+- [Regular Expressions in Python: Coding Exercises](/python/exercises/regular-expressions-python)
+
+## References
+
+[1] Python Software Foundation, “The Python Tutorial,” Python Documentation. [Online]. Available: <https://docs.python.org/3/tutorial/>.

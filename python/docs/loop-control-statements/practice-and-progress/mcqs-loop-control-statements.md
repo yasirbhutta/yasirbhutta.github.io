@@ -1,20 +1,20 @@
 ---
 layout: page
 title: "Python Loop Control MCQs – Break, Continue"
-description: Sharpen your Python skills with multiple-choice questions on loop control statements. Practice break, continue, and else with real coding scenarios.
-keywords: Python MCQs loop control, break continue else quiz, Python loop MCQs, Python loop control questions, programming MCQs, Python quiz for beginners, loop control multiple choice, Python coding test
+description: "Sharpen your Python skills with multiple-choice questions on loop control statements. Practice break, continue, and else with real coding scenarios."
+keywords: "Python MCQs loop control, break continue else quiz, Python loop MCQs, Python loop control questions, programming MCQs, Python quiz for beginners, loop control multiple choice, Python coding test"
 author: "Muhammad Yasir Bhutta"
 toc: toc/python.html
 topic: "loop-control-statements"
 course: "python"
-prev: "/python/docs/loop-control-statements/practice-and-progress/fill-blanks-loop-control-statements.html"
-next: "/python/docs/loop-control-statements/practice-and-progress/find-fix-mistakes-loop-control-statements.html"
+prev: "/python/loop-control-statements/practice-and-progress/fill-blanks-loop-control-statements"
+next: "/python/loop-control-statements/practice-and-progress/find-fix-mistakes-loop-control-statements"
 show_practice_progress: true
 show_mini_project: null
 show_toc: true
 breadcrumb: 
 - title: loop-control-statements
-url: /python/docs/loop-control-statements/
+url: /python/loop-control-statements/
 ---
 
 
@@ -257,3 +257,13 @@ The break statement exits the nearest enclosing loop.
 </details>
 
 **Difficulty:** medium
+
+## Related Articles
+
+- [Python Loop Control Exercises – Practice with Code](/python/loop-control-statements/practice-and-progress/exercises-loop-control-statements)
+- [Python Loop Control – Fill in the Blanks Exercise](/python/loop-control-statements/practice-and-progress/fill-blanks-loop-control-statements)
+- [Python Loop Control – Find & Fix Code Errors](/python/loop-control-statements/practice-and-progress/find-fix-mistakes-loop-control-statements)
+
+## References
+
+[1] Python Software Foundation, “Classes,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/classes.html>.

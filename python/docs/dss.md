@@ -1,18 +1,18 @@
 ---
 layout: page
-title: Python - Data Structures and Sequences
-description: Learn Python variables with this beginner-friendly guide. Understand variable naming rules, assignments, and operations with examples and exercises. Perfect for students and professionals starting their Python journey.
-keywords: Python variables, Python variable examples, Python variable exercises, Python variable naming rules, Python variable assignment, Python beginner tutorials, Python programming basics, learn Python variables, Python coding exercises
+title: "Python - Data Structures and Sequences"
+description: "Learn Python variables with this beginner-friendly guide. Understand variable naming rules, assignments, and operations with examples and exercises. Perfect for students and professionals starting their Python journey."
+keywords: "Python variables, Python variable examples, Python variable exercises, Python variable naming rules, Python variable assignment, Python beginner tutorials, Python programming basics, learn Python variables, Python coding exercises"
 toc: toc/python.html
 ---
 
 ## Table of Contents
 
-- [Tuple in Python](tuples/index.html)
+- [Tuple in Python](/python/tuples)
   - [Tuple: Creating and Indexing](/python/tuples/tuples-basics)
   - [Tuple: Slicing](/python/tuples/tuples-slicing)
   - [Tuple: Methods](/python/tuples/tuples-methods)
-- [List in Python](lists/)
+- [List in Python](/python/lists)
   - [List: Creating and Indexing](/python/lists/lists-basics)
   - [List: Slicing](/python/lists/lists-slicing)
   - [List: Methods](/python/lists/lists-methods)
@@ -1087,3 +1087,9 @@ While this lack of order might seem limiting, it is also what makes sets powerfu
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+
+## Related Articles
+
+- [Python Performance](/python/best-practices)
+- [Python List, Set and Dict Comprehensions](/python/comprehensions)
+- [Data Visualization in Python](/python/data-visualization)

@@ -1,8 +1,8 @@
 ---
 layout: page
 title: "loc vs iloc in Pandas: Key Differences and When to Use Each"
-description: Learn the key differences between loc and iloc in Pandas. Understand when to use label-based (loc) vs integer-based (iloc) indexing for efficient data manipulation.
-keywords: loc vs iloc, Pandas loc and iloc difference, label-based indexing Pandas, integer-based indexing Pandas, Pandas DataFrame indexing, Python Pandas tutorial, data selection in Pandas, iloc vs loc examples
+description: "Learn the key differences between loc and iloc in Pandas. Understand when to use label-based (loc) vs integer-based (iloc) indexing for efficient data manipulation."
+keywords: "loc vs iloc, Pandas loc and iloc difference, label-based indexing Pandas, integer-based indexing Pandas, Pandas DataFrame indexing, Python Pandas tutorial, data selection in Pandas, iloc vs loc examples"
 ---
 
 ## What is iloc in Pandas?
@@ -75,5 +75,14 @@ print(df.iloc[0:3, 0])  # Excludes index 3 (like Python slicing)
 
 ### **Key Takeaway**  
 - **`loc`** is **label-based** (inclusive of the end range).  
-- **`iloc`** is **position-based** (exclusive, like Python slicing).  
+- **`iloc`** is **position-based** (exclusive, like Python slicing).
 
+## Related Articles
+
+- [Data Alignment in Pandas: How Pandas Handles Index Matching & Operations](/python/pandas/data-alignment-in-pandas)
+- [Python Pandas Module Guide – Functions, Examples & Usage](/python/pandas)
+- [How to Load CSV, Excel, JSON, SQL, and More into Pandas DataFrame – Complete Guide](/python/pandas/loading-handling-datasets-pandas)
+
+## References
+
+[1] pandas, “User Guide,” [Online]. Available: <https://pandas.pydata.org/docs/user_guide/>.

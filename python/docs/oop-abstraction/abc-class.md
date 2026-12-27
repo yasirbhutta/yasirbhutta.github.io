@@ -1,17 +1,17 @@
 ---
 layout: page
-title: Concept of Abstract Base Classes (ABC) and Abstract Methods
-description: Learn how Python Abstract Base Classes (ABC) enforce method implementation in child classes. See what happens if abstract methods are missing, with code examples and fixes. Perfect for OOP developers!
-keywords: Python Abstract Base Class, ABC in Python, @abstractmethod, abstract methods in Python, OOP inheritance Python, TypeError abstract method, enforce method implementation Python
+title: "Concept of Abstract Base Classes (ABC) and Abstract Methods"
+description: "Learn how Python Abstract Base Classes (ABC) enforce method implementation in child classes. See what happens if abstract methods are missing, with code examples and fixes. Perfect for OOP developers!"
+keywords: "Python Abstract Base Class, ABC in Python, @abstractmethod, abstract methods in Python, OOP inheritance Python, TypeError abstract method, enforce method implementation Python"
 toc: toc/python.html
-prev: /python/docs/oop-encapsulation/
-next: /python/docs/oop-inheritance/
+prev: /python/oop-encapsulation/
+next: /python/oop-inheritance/
 show_practice_progress: true
 show_mini_project: null
 show_toc: true
 breadcrumb: 
 - title: OOP in Python
-url: /python/docs/oop/
+url: /python/oop/
 ---
 
 In Python, an **Abstract Base Class (ABC)** is a class that cannot be instantiated directly. Instead, it serves as a **blueprint** for other classes (child classes) by defining **abstract methods** that must be implemented in the child classes.  
@@ -77,3 +77,12 @@ car.stop()   # Output: "Stopping the car engine"
 3. This mechanism ensures **better code organization** and **prevents incomplete implementations**.  
 
 This is particularly useful in **large projects** where multiple developers need to ensure that certain methods are always available in derived classes. 🚀
+
+## Related Articles
+
+- [Abstraction and Interfaces in Python OOP for Beginners](/python/oop-abstraction)
+- [OOP Lab Exercise in Python | Abstract Class Problem Statement](/python/oop-abstraction/problem-statement-oop-abstraction)
+
+## References
+
+[1] Python Software Foundation, “Classes,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/classes.html>.

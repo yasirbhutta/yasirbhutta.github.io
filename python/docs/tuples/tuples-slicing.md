@@ -1,8 +1,8 @@
 ---
 layout: page
 title: "Python Tuple Slicing: A Complete Guide with Examples"
-description: Learn how to slice tuples in Python with step-by-step examples. Master tuple indexing, slicing syntax (start:stop:step), and immutable operations for efficient coding.
-keywords: Python tuples, tuple slicing, Python tuple indexing, how to slice tuples, tuple vs list, Python immutable sequences, tuple operations, Python data structures, tuple examples, Python slicing syntax
+description: "Learn how to slice tuples in Python with step-by-step examples. Master tuple indexing, slicing syntax (start:stop:step), and immutable operations for efficient coding."
+keywords: "Python tuples, tuple slicing, Python tuple indexing, how to slice tuples, tuple vs list, Python immutable sequences, tuple operations, Python data structures, tuple examples, Python slicing syntax"
 author: Muhammad Yasir Bhutta
 course: python
 topic: tuples
@@ -10,11 +10,11 @@ toc: toc/python.html
 show_toc: true
 show_practice_progress: true
 show_mini_project: false
-prev: /python/docs/tuples/tuples-basics.html
-next: /python/docs/tuples/tuples-methods.html
+prev: /python/tuples/tuples-basics
+next: /python/tuples/tuples-methods
 breadcrumb: 
 - title: Tuples
-url: /python/docs/tuples/
+url: /python/tuples/
 ---
 
 ## What is Tuple Slicing?
@@ -56,7 +56,7 @@ print(my_tuple[::-1])  # (60, 50, 40, 30, 20, 10) - reversed tuple
 ```
 
 ## Tips:
-- Slicing creates a **new tuple** (tuples are [immutable](../data-types/immutable.md))
+- Slicing creates a **new tuple** (tuples are [immutable](/python/data-types/immutable-mutable))
 - *Slicing with out-of-range indices** → **No error** (Python handles it gracefully)
   Example:
    ```python
@@ -110,3 +110,13 @@ Here are some tuple slicing tasks for students to practice and reinforce their u
    - Reverse every alternate element → `('j', 'h', 'f', 'd', 'b')`
 
 ---
+
+## Related Articles
+
+- [How to Use the tuple in python](/python/tuples)
+- [Python Tuples Tutorial for Beginners | Learn Tuple Basics with Examples](/python/tuples/tuples-basics)
+- [Python Tuple Methods - Complete Guide with Examples](/python/tuples/tuples-methods)
+
+## References
+
+[1] Python Software Foundation, “Data Structures,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/datastructures.html>.

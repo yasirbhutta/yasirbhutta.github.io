@@ -1,20 +1,20 @@
 ---
 layout: page
-title: Python Lists MCQs – Multiple Choice Questions for Practice
-description: Practice Python lists with multiple choice questions (MCQs). Test your knowledge on list creation, indexing, slicing, and common list methods with beginner-friendly questions and answers.
-keywords: Python list MCQs, multiple choice questions Python lists, Python list quiz, list operations Python MCQs, Python list methods questions, beginner Python list test, practice Python lists, Python programming MCQs
+title: "Python Lists MCQs – Multiple Choice Questions for Practice"
+description: "Practice Python lists with multiple choice questions (MCQs). Test your knowledge on list creation, indexing, slicing, and common list methods with beginner-friendly questions and answers."
+keywords: "Python list MCQs, multiple choice questions Python lists, Python list quiz, list operations Python MCQs, Python list methods questions, beginner Python list test, practice Python lists, Python programming MCQs"
 author: "Muhammad Yasir Bhutta"
 toc: toc/python.html
 topic: "lists"
 course: "python"
-prev: "/python/docs/lists/practice-and-progress/fill-blanks-lists.html"
-next: "/python/docs/lists/practice-and-progress/find-fix-mistakes-lists.html"
+prev: "/python/lists/practice-and-progress/fill-blanks-lists"
+next: "/python/lists/practice-and-progress/find-fix-mistakes-lists"
 show_practice_progress: true
 show_mini_project: null
 show_toc: true
 breadcrumb: 
 - title: lists
-url: /python/docs/lists/
+url: /python/lists/
 ---
 
 
@@ -188,3 +188,13 @@ extend() adds all elements of an iterable to the end of the list, flattening the
 </details>
 
 **Difficulty:** hard
+
+## Related Articles
+
+- [Python List Exercises – Practice Questions for Beginners](/python/lists/practice-and-progress/exercises-lists)
+- [Python Lists Fill in the Blanks – Practice Exercises for Beginners](/python/lists/practice-and-progress/fill-blanks-lists)
+- [Find and Fix Mistakes in Python Lists – Practice Debugging Exercises](/python/lists/practice-and-progress/find-fix-mistakes-lists)
+
+## References
+
+[1] Python Software Foundation, “Data Structures,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/datastructures.html>.

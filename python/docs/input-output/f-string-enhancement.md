@@ -2,7 +2,7 @@
 layout: page
 title: "Python 3.12 F-Strings: PEP 701 Enhancements and Examples"
 description: "Explore the f-string syntax changes introduced in Python 3.12 by PEP 701, including reused quote types, multiline expressions, and backslashes in replacement fields."
-keywords: Python 3.12 f-strings, PEP 701, Python formatted string literals, f-string examples, multiline f-strings, Python string formatting
+keywords: "Python 3.12 f-strings, PEP 701, Python formatted string literals, f-string examples, multiline f-strings, Python string formatting"
 ---
 # **Python 3.12 F-String Enhancements (PEP 701) - Beginner's Guide**
 
@@ -126,3 +126,13 @@ print(result)
 ### **Final Thoughts**
 These changes make f-strings **even more powerful** while keeping them simple.  
 **Which feature do you find most useful?** Let me know if you'd like more examples! 🚀
+
+## Related Articles
+
+- [Python f-Strings with = and Format Specifiers (Debugging Made Easy)](/python/input-output/f-string-with-equal)
+- [Python Input & Output: F-Strings in Python](/python/input-output/f-string)
+- [Python Input & Output: print(), input(), and f-strings Guide](/python/input-output)
+
+## References
+
+[1] Python Software Foundation, “Input and Output,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/inputoutput.html>.

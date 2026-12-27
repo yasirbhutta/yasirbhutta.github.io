@@ -1,8 +1,8 @@
 ---
 layout: page
 title: "Fill-in-the-Blanks Variables in Python | Practice & Progress"
-description: Level up your Python skills with interactive fill‑in‑the‑blanks exercises! Practice variable declaration, assignment, and usage in bite‑sized challenges.
-keywords: python fill in the blanks variables, python variable exercises, variable assignment practice, python practice fill blanks, python variables tutorial, interactive python variables, python variables quiz, python coding practice variables, learn python variables, python exercises beginner
+description: "Level up your Python skills with interactive fill‑in‑the‑blanks exercises! Practice variable declaration, assignment, and usage in bite‑sized challenges."
+keywords: "python fill in the blanks variables, python variable exercises, variable assignment practice, python practice fill blanks, python variables tutorial, interactive python variables, python variables quiz, python coding practice variables, learn python variables, python exercises beginner"
 author: Muhammad Yasir Bhutta
 course: python
 topic: variables
@@ -10,11 +10,11 @@ show_toc: false
 toc: toc/python.html
 show_practice_progress: true
 show_mini_project: false
-prev: /python/docs/variables/practice-and-progress/fill-blanks-variables.html
-next: /python/docs/variables/practice-and-progress/mcqs-variables.html
+prev: /python/variables/practice-and-progress/fill-blanks-variables
+next: /python/variables/practice-and-progress/mcqs-variables
 breadcrumb: 
 - title: Variables
-url: /python/docs/variables/
+url: /python/variables/
 ---
 
 
@@ -211,3 +211,13 @@ The 'is' operator checks for identity with the None singleton.
 </details>
 
 **Difficulty:** hard
+
+## Related Articles
+
+- [Python Variable Exercises | Hands-On Practice & Progress](/python/variables/practice-and-progress/exercises-variables)
+- [Find & Fix Variable Mistakes in Python | Practice & Progress](/python/variables/practice-and-progress/find-fix-mistakes-variables)
+- [Python Variables MCQs | Multiple Choice Practice & Progress](/python/variables/practice-and-progress/mcqs-variables)
+
+## References
+
+[1] Python Software Foundation, “Built-in Types,” Python Documentation. [Online]. Available: <https://docs.python.org/3/library/stdtypes.html>.

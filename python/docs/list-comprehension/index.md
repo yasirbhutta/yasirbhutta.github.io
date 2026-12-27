@@ -1,8 +1,8 @@
 ---
 layout: page
 title: "Python List Comprehension: Syntax, Examples & Real-World Uses"
-description: Learn Python list comprehension with clear syntax, beginner-friendly examples, and real-world applications. Discover how to write concise, efficient code for data processing, filtering, and transformations.
-keywords: Python list comprehension, list comprehension syntax, Python list examples, list comprehension for beginners, Pythonic way to create lists, filtering lists in Python, data transformation Python, real-world Python list uses, efficient Python coding, Python list operations, how to use list comprehension, when to use list comprehension, list comprehension vs for loop
+description: "Learn Python list comprehension with clear syntax, beginner-friendly examples, and real-world applications. Discover how to write concise, efficient code for data processing, filtering, and transformations."
+keywords: "Python list comprehension, list comprehension syntax, Python list examples, list comprehension for beginners, Pythonic way to create lists, filtering lists in Python, data transformation Python, real-world Python list uses, efficient Python coding, Python list operations, how to use list comprehension, when to use list comprehension, list comprehension vs for loop"
 author: Muhammad Yasir Bhutta
 course: python
 topic: list-comprehension
@@ -228,3 +228,13 @@ Convert each string in a list to uppercase using list comprehension.
 - A set of questions with multiple answer options to test your understanding of Python concepts, syntax, or expected outcomes. Ideal for assessing your knowledge in a structured format.
 
 🔗 [List Comprehension (MCQs)](/python/list-comprehension/practice-and-progress/mcqs-list-comprehension)
+
+## Related Articles
+
+- [Python Performance](/python/best-practices)
+- [Python List, Set and Dict Comprehensions](/python/comprehensions)
+- [Data Visualization in Python](/python/data-visualization)
+
+## References
+
+[1] Python Software Foundation, “Data Structures,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/datastructures.html>.

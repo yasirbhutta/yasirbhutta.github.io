@@ -2,7 +2,7 @@
 layout: page
 title: "Logistic Regression in Python | Learn Logistic Regression with Examples"
 description: "Learn Logistic Regression in Python — what it is, how it works, and how to implement it with practical examples using sklearn.linear_model.LogisticRegression. Perfect for beginners in statistics and machine learning."
-keywords: Logistic Regression Python, Logistic Regression tutorial, Python statistics, Logistic Regression sklearn example, binary classification Python, sigmoid function Python, logistic vs linear regression, machine learning
+keywords: "Logistic Regression Python, Logistic Regression tutorial, Python statistics, Logistic Regression sklearn example, binary classification Python, sigmoid function Python, logistic vs linear regression, machine learning"
 ---
 
 ## 1️⃣ What is Logistic Regression?
@@ -154,3 +154,12 @@ print(model.predict_proba([[2.5]]))
 - [Introduction to Confusion Matrix in Python /| Classification Evaluation](/python/statistics/confusion-matrix)
 - [Introduction to Regression & Regression Models in Python /| Tutorial & Examples](/python/statistics/regression-model)
 
+## Related Articles
+
+- [Introduction to Confusion Matrix in Python | Classification Evaluation](/python/statistics/confusion-matrix)
+- [Python Statistics and Machine Learning: Regression and Classification Lessons](/python/statistics)
+- [Introduction to Regression & Regression Models in Python | Tutorial & Examples](/python/statistics/regression-model)
+
+## References
+
+[1] Python Software Foundation, “statistics — Mathematical statistics functions,” Python Documentation. [Online]. Available: <https://docs.python.org/3/library/statistics.html>.

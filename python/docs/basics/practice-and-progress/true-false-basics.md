@@ -2,7 +2,7 @@
 layout: page
 title: "Python Basics: True/False Questions"
 description: "Test your Python fundamentals with our comprehensive collection of True/False on basic concepts. Perfect for beginners to practice and reinforce their learning."
-keywords: "answer, python, true, false, print, code, function, error"
+keywords: "Python Basics: True/False Questions, Python practice and progress, Python review questions, Python tutorial"
 toc: toc/python.html
 course: python
 topic: basics
@@ -11,7 +11,7 @@ show_practice_progress: true
 show_mini_project: false
 breadcrumb: 
 - title: Basics
-url: /python/docs/basics/
+url: /python/basics/
 ---
 
 **Answer Key (True/False):**
@@ -81,3 +81,13 @@ url: /python/docs/basics/
 **Answer Key (True/False):**
 
 21. True
+
+## Related Articles
+
+- [Python Basics: Coding Exercises](/python/basics/practice-and-progress/coding-exercises-basics)
+- [Python Basics: Fill in the Blanks](/python/basics/practice-and-progress/fill-blanks-basics)
+- [Python Basics: Find and Fix Mistakes](/python/basics/practice-and-progress/find-fix-mistakes-basics)
+
+## References
+
+[1] Python Software Foundation, “An Informal Introduction to Python,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/introduction.html>.

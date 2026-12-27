@@ -1,16 +1,16 @@
 ---
 layout: page
-title: Encapsulation in Python – True or False Questions with Answers
-description: Test your understanding of Object-Oriented Programming (OOP) in Python with these carefully crafted True or False questions on encapsulation. Great for beginners and intermediate learners to reinforce OOP concepts.
-keywords: Python encapsulation, OOP in Python, True or False questions, Python quiz, encapsulation practice, object-oriented programming, Python classes, Python properties, name mangling, getter setter Python, learn with yasir, yasirbhutta, python tutorials for beginners
+title: "Encapsulation in Python – True or False Questions with Answers"
+description: "Test your understanding of Object-Oriented Programming (OOP) in Python with these carefully crafted True or False questions on encapsulation. Great for beginners and intermediate learners to reinforce OOP concepts."
+keywords: "Python encapsulation, OOP in Python, True or False questions, Python quiz, encapsulation practice, object-oriented programming, Python classes, Python properties, name mangling, getter setter Python, learn with yasir, yasirbhutta, python tutorials for beginners"
 toc: toc/python.html
 topic: "oop-encapsulation"
 course: "python"
 show_practice_progress: true
 show_mini_project: null
 show_toc: true
-prev: /python/docs/oop-encapsulation/
-next: /python/docs/oop-encapsulation/practice-and-progress/fill-blanks-oop-encapsulation.html
+prev: /python/oop-encapsulation/
+next: /python/oop-encapsulation/practice-and-progress/fill-blanks-oop-encapsulation
 ---
 
 
@@ -175,3 +175,13 @@ Encapsulation also improves maintainability, reduces bugs, and helps in modular 
 </details>
 
 **Difficulty:** easy
+
+## Related Articles
+
+- [Python Encapsulation Exercises – Practice Object-Oriented Programming (OOP)](/python/oop-encapsulation/practice-and-progress/exercises-oop-encapsulation)
+- [Python Encapsulation Fill-in-the-Blanks Quiz – Practice OOP Concepts](/python/oop-encapsulation/practice-and-progress/fill-blanks-oop-encapsulation)
+- [Fix & Find Mistakes in Python Encapsulation – OOP Debugging Practice](/python/oop-encapsulation/practice-and-progress/find-fix-mistakes-oop-encapsulation)
+
+## References
+
+[1] Python Software Foundation, “Classes,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/classes.html>.

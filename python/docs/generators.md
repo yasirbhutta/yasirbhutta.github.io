@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Python - Generators
-description: Learn Python variables with this beginner-friendly guide. Understand variable naming rules, assignments, and operations with examples and exercises. Perfect for students and professionals starting their Python journey.
-keywords: Python variables, Python variable examples, Python variable exercises, Python variable naming rules, Python variable assignment, Python beginner tutorials, Python programming basics, learn Python variables, Python coding exercises
+title: "Python - Generators"
+description: "Learn Python variables with this beginner-friendly guide. Understand variable naming rules, assignments, and operations with examples and exercises. Perfect for students and professionals starting their Python journey."
+keywords: "Python variables, Python variable examples, Python variable exercises, Python variable naming rules, Python variable assignment, Python beginner tutorials, Python programming basics, learn Python variables, Python coding exercises"
 toc: toc/python.html
 ---
 
@@ -94,7 +94,7 @@ The output is the same, but the syntax is more compact. The key difference betwe
 
 - [Video: Learn to Generate the Fibonacci Sequence in Python using Generators](https://www.youtube.com/watch?v=oSxiDMrbOV8&list=PLKYRx0Ibk7Vi-CC7ik98qT0VKK0F7ikja&index=17)
   
-for more details, see [Python Generators: A Beginner's Guide to Memory-Efficient Iteration](../posts/generators-in-python.md)
+for more details, see [Python Generators: A Beginner's Guide to Memory-Efficient Iteration](/python/posts/generators-in-python)
 
 ## Key Terms
 
@@ -130,3 +130,9 @@ Answer: b) yield generator()
 ## Review Questions
 
 ## References and Bibliography
+
+## Related Articles
+
+- [Python Performance](/python/best-practices)
+- [Python List, Set and Dict Comprehensions](/python/comprehensions)
+- [Data Visualization in Python](/python/data-visualization)

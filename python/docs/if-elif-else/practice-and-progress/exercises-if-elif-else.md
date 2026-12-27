@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Python if‑elif‑else Exercises – Practice Conditional Logic
-description: Practice Python if‑elif‑else statements with beginner-friendly exercises. Strengthen your understanding of conditional logic, syntax, and control flow with hands-on coding problems.
-keywords: Python if elif else exercises, Python conditional logic practice, if else statements Python, beginner Python exercises, Python control flow practice, Python decision making problems, Python conditionals coding tasks
+title: "Python if‑elif‑else Exercises – Practice Conditional Logic"
+description: "Practice Python if‑elif‑else statements with beginner-friendly exercises. Strengthen your understanding of conditional logic, syntax, and control flow with hands-on coding problems."
+keywords: "Python if elif else exercises, Python conditional logic practice, if else statements Python, beginner Python exercises, Python control flow practice, Python decision making problems, Python conditionals coding tasks"
 ---
 
 # Python If-Elif-Else Exercises
@@ -788,3 +788,7 @@ Isosceles triangle
 - [Nested conditions in Python](/python/if-elif-else/nested-conditions)
 - [Truthy and falsy values in Python](/python/if-elif-else/truthy-falsy-values)
 - [Python operators and expressions](/python/operators)
+
+## References
+
+[1] Python Software Foundation, “More Control Flow Tools,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/controlflow.html>.

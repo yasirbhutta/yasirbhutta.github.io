@@ -1,8 +1,8 @@
 ---
 layout: page
 title: "Introduction to Confusion Matrix in Python | Classification Evaluation"
-description: Learn the introduction to the confusion matrix in Python — what a confusion matrix is, how it evaluates classification models, and how to create one with examples using scikit‑learn metrics.
-keywords: Introduction to confusion matrix, confusion matrix Python, confusion matrix tutorial, classification evaluation Python, scikit-learn confusion matrix example, true positive false positive confusion matrix, confusion matrix interpretation
+description: "Learn the introduction to the confusion matrix in Python — what a confusion matrix is, how it evaluates classification models, and how to create one with examples using scikit‑learn metrics."
+keywords: "Introduction to confusion matrix, confusion matrix Python, confusion matrix tutorial, classification evaluation Python, scikit-learn confusion matrix example, true positive false positive confusion matrix, confusion matrix interpretation"
 author: Muhammad Yasir Bhutta
 ---
 
@@ -212,3 +212,13 @@ print("Recall:", recall_score(y_test, y_pred))
 
 - [Logistic Regression in Python /| Learn Logistic Regression with Examples](/python/statistics/logistic-regression)
 - [Introduction to Regression & Regression Models in Python /| Tutorial & Examples](/python/statistics/regression-model)
+
+## Related Articles
+
+- [Python Statistics and Machine Learning: Regression and Classification Lessons](/python/statistics)
+- [Logistic Regression in Python | Learn Logistic Regression with Examples](/python/statistics/logistic-regression)
+- [Introduction to Regression & Regression Models in Python | Tutorial & Examples](/python/statistics/regression-model)
+
+## References
+
+[1] Python Software Foundation, “statistics — Mathematical statistics functions,” Python Documentation. [Online]. Available: <https://docs.python.org/3/library/statistics.html>.

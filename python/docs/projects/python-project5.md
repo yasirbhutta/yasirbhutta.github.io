@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Python Project: Animal Species Classification Using Machine Learning
-description: Project Title: Animal Species Classification Using Machine Learning Project Domain / Category: Data Science / Machine Learning The objective of this p...
-keywords: model, image, learning, classification, web
+title: "Python Project: Animal Species Classification Using Machine Learning"
+description: "Project Domain / Category: Data Science / Machine Learning"
+keywords: "Python Project Animal Species Classification Using Machine Learning, Python projects, Python tutorial"
 ---
 # Python Project: Animal Species Classification Using Machine Learning
 
@@ -82,3 +82,13 @@ These datasets contain images of various animal species, including dogs, cats, l
 
 ### Summary
 This project will give hands-on experience with image classification, data pre-processing, model training, evaluation, and deploying a machine learning model in a web application. By following these guidelines, you’ll learn to implement a CNN-based image classification model, use pre-trained models for feature extraction, and evaluate model performance using confusion matrices and accuracy metrics. This project combines web development with machine learning, offering a comprehensive introduction to building interactive AI applications.
+
+## Related Articles
+
+- [Python Project: Movie Ratings Analysis and Insights for a Streaming Service](/python/projects/python-project1)
+- [Python Project: Customer Sales Analysis for a Retail Company](/python/projects/python-project2)
+- [Python Project: IoT Sensor Data Analysis and Anomaly Detection using Machine Learning](/python/projects/python-project3)
+
+## References
+
+[1] Python Software Foundation, “The Python Tutorial,” Python Documentation. [Online]. Available: <https://docs.python.org/3/tutorial/>.

@@ -1,20 +1,20 @@
 ---
 layout: page
 title: "Python While Loops: Review Questions & Answers"
-description: Strengthen your Python while loop concepts with comprehensive review questions and answers. Cover syntax, infinite loops, break, continue, pass, else clause, and common patterns.
-keywords: Python, while loops, review questions, Python practice, programming concepts, loop syntax, infinite loops, break statement, continue statement, pass statement, else in loops, Python for beginners
+description: "Strengthen your Python while loop concepts with comprehensive review questions and answers. Cover syntax, infinite loops, break, continue, pass, else clause, and common patterns."
+keywords: "Python, while loops, review questions, Python practice, programming concepts, loop syntax, infinite loops, break statement, continue statement, pass statement, else in loops, Python for beginners"
 author: "Muhammad Yasir Bhutta"
 toc: toc/python.html
 course: "python"
 topic: "loops-while"
-prev: /python/docs/lists/practice-and-progress/mini-projects-lists.html
-next: /python/docs/functions.html
+prev: /python/lists/practice-and-progress/mini-projects-lists
+next: /python/functions
 show_practice_progress: true
 show_mini_project: null
 show_toc: true
 breadcrumb: 
 - title: loops-while
-url: /python/docs/loops-while/
+url: /python/loops-while/
 ---
 
 
@@ -293,3 +293,13 @@ Common while loop patterns: 1. Counters: Initialize variable, condition checks l
 **Related resources**
 
 - [Python while Loop Patterns](https://realpython.com/python-while-loop/#common-while-loop-patterns)
+
+## Related Articles
+
+- [Python While Loop Exercises: Practice & Master Loops](/python/loops-while/practice-and-progress/exercises-loops-while)
+- [Python While Loops: Fill in the Blanks Exercises](/python/loops-while/practice-and-progress/fill-blanks-loops-while)
+- [Python While Loops: Find & Fix Mistakes | Debugging Practice](/python/loops-while/practice-and-progress/find-fix-mistakes-loops-while)
+
+## References
+
+[1] Python Software Foundation, “More Control Flow Tools,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/controlflow.html>.

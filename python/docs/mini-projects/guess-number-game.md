@@ -1,8 +1,8 @@
 ---
 layout: page
 title: "Python Mini-Project: Guess the Number Game"
-description: Build a simple calculator using Python in this beginner-friendly mini project. Learn how to implement basic arithmetic operations like addition, subtraction, multiplication, and division.
-keywords: Python calculator project, simple calculator Python, Python mini project for beginners, basic arithmetic in Python, Python calculator code, Python project with source code, calculator app Python, beginner Python coding project
+description: "Build a simple calculator using Python in this beginner-friendly mini project. Learn how to implement basic arithmetic operations like addition, subtraction, multiplication, and division."
+keywords: "Python calculator project, simple calculator Python, Python mini project for beginners, basic arithmetic in Python, Python calculator code, Python project with source code, calculator app Python, beginner Python coding project"
 ---
 
 
@@ -182,3 +182,12 @@ print("Thanks for playing!")
   * **Debugging Challenge:** Provide them with a version of the code that has a small bug and ask them to find and fix it.
   * **Documentation:** Have students add comments to their code explaining what each section does.
 
+## Related Articles
+
+- [Python Mini Projects for Beginners](/python/mini-projects)
+- [Mini Project: Simple Weather App with API Integration](/python/mini-projects/python-weather-app)
+- [Simple Calculator in Python – Mini Project for Beginners](/python/mini-projects/simple-calculator-python-mini-project)
+
+## References
+
+[1] Python Software Foundation, “The Python Tutorial,” Python Documentation. [Online]. Available: <https://docs.python.org/3/tutorial/>.

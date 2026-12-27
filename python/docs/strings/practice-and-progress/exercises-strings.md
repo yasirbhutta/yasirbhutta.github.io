@@ -1,20 +1,20 @@
 ---
 layout: page
-title: Learn Python String Methods & Formatting with Coding Exercises.
-description: Test your Python skills with Coding Exercises on string methods and formatting. Great for beginners learning Python strings through hands-on practice.
-keywords: python string methods, python string formatting, python coding exercises, python quiz, learn python strings, string methods in python, python string exercises, python for beginners, python string functions, python interview questions.
+title: "Learn Python String Methods & Formatting with Coding Exercises."
+description: "Test your Python skills with Coding Exercises on string methods and formatting. Great for beginners learning Python strings through hands-on practice."
+keywords: "python string methods, python string formatting, python coding exercises, python quiz, learn python strings, string methods in python, python string exercises, python for beginners, python string functions, python interview questions."
 author: Muhammad Yasir Bhutta
 toc: toc/python.html
 topic: strings
 course: python
-prev: "/python/docs/strings/practice-and-progress/find-fix-mistakes-strings.html"
-next: "/python/docs/strings/practice-and-progress/mini-projects-strings.html"
+prev: "/python/strings/practice-and-progress/find-fix-mistakes-strings"
+next: "/python/strings/practice-and-progress/mini-projects-strings"
 show_practice_progress: true
 show_mini_project:
 show_toc: true
 breadcrumb:
 - title: Strings
-url: "/python/docs/strings/"
+url: "/python/strings/"
 ---
 
 ## Coding Exercises
@@ -72,7 +72,7 @@ Original: test, Old Char: z, New Char: Q -> Result: test
 
 **Difficulty:** medium
 
-**Further reading:** [📺 Watch the solution now!](https://yasirbhutta.github.io/python/docs/strings/practice-and-progress/solutions/py-ex-str-001.html)
+**Further reading:** [📺 Watch the solution now!](/python/strings/practice-and-progress/solutions/py-ex-str-001)
 
 ### 2. String Information
 
@@ -206,3 +206,13 @@ My name is Alice and I am 30 years old.
 ```
 
 **Difficulty:** easy
+
+## Related Articles
+
+- [Python Strings Fill in the Blanks – Practice Exercises for Beginners](/python/strings/practice-and-progress/fill-blanks-strings)
+- [Find and Fix Mistakes in Python Strings – Practice with Common String Errors](/python/strings/practice-and-progress/find-fix-mistakes-strings)
+- [Learn Python String Methods & Formatting with MCQs.](/python/strings/practice-and-progress/mcqs-strings)
+
+## References
+
+[1] Python Software Foundation, “Built-in Types,” Python Documentation. [Online]. Available: <https://docs.python.org/3/library/stdtypes.html>.

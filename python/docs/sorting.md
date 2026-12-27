@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Sorting Techniques in Python - Sorting How To
-description: Learn Python basics with beginner-friendly tutorials, examples, and exercises. Master Python programming concepts like print function, variables, comments, indentation and more. Perfect for students and professionals starting their Python journey.
-keywords: Python basics, Python tutorials for beginners, Python examples, Python exercises, Python print function, python comments Python variables, Python data types, Python programming for beginners, learn Python, Python coding exercises
+title: "Sorting Techniques in Python - Sorting How To"
+description: "Learn Python basics with beginner-friendly tutorials, examples, and exercises. Master Python programming concepts like print function, variables, comments, indentation and more. Perfect for students and professionals starting their Python journey."
+keywords: "Python basics, Python tutorials for beginners, Python examples, Python exercises, Python print function, python comments Python variables, Python data types, Python programming for beginners, learn Python, Python coding exercises"
 toc: toc/python.html
 ---
 
@@ -339,3 +339,9 @@ d. sorted_items = sorted(items, key=lambda x: x[0])
 ## References and Bibliography
 
 - [Sorting HOW TO: Python - Documentation](https://docs.python.org/3/howto/sorting.html)
+
+## Related Articles
+
+- [Python Performance](/python/best-practices)
+- [Python List, Set and Dict Comprehensions](/python/comprehensions)
+- [Data Visualization in Python](/python/data-visualization)

@@ -2,7 +2,7 @@
 layout: page
 title: "Python Indentation: Rules, Examples, and Best Practices"
 description: "Learn how Python indentation defines code blocks, controls scope, and keeps code readable. See examples and learn the standard four-space indentation rule."
-keywords: Python basics, Python tutorials for beginners, python indentation
+keywords: "Python basics, Python tutorials for beginners, python indentation"
 ---
 
 In Python, indentation refers to the use of whitespace (spaces or tabs) to denote block-level structure in the code. Python uses indentation to define the scope of code blocks, such as:
@@ -51,4 +51,11 @@ Error message: `IndentationError: unexpected indent`"
 - [Indentation in Python - geeksforgeeks.org](https://www.geeksforgeeks.org/indentation-in-python/)
 - [Indentation in Python (With Examples) - askpython.com](https://www.askpython.com/python/python-indentation)
 
+## Related Articles
 
+- [Python Comments: How to Write Single Line and Multi Line Comments](/python/basics/comments)
+- [Python Basics: Python Introduction, Setup, Hello World](/python/basics)
+
+## References
+
+[1] Python Software Foundation, “An Informal Introduction to Python,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/introduction.html>.

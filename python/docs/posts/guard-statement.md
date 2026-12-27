@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Guard Statement \| Python for Beginners
-description: * "A guard statement is a conditional statement that checks a condition at the beginning of a function or method. If the condition is not met, the fun...
-keywords: guard, function, statement, statements, condition
+title: "Guard Clauses in Python: Simplify Function Logic"
+description: "Learn how guard clauses check conditions early and return or raise an error when requirements are not met. See how they can make Python functions easier to follow."
+keywords: "Python guard clauses, guard statement Python, early return Python, function control flow, Python coding style"
 ---
 # Guard Statement \| Python for Beginners
 

@@ -1,8 +1,8 @@
 ---
 layout: page
-title: "Programming Paradigms Explained | Procedural, OOP, Functional & Declarative"
-description: Learn the basics of programming paradigms in simple terms. Understand Procedural, Object-Oriented (OOP), Functional, and Declarative programming with easy Python examples for beginners. Perfect guide for students and new programmers.
-keywords: programming paradigms, procedural programming, object oriented programming, OOP in Python, functional programming basics, declarative programming examples, beginner programming guide, learn Python programming, coding styles explained, programming concepts for beginners, Python OOP tutorial, functional programming explained, types of programming paradigms, software development basics
+title: "Programming Paradigms: Procedural, Object-Oriented, and Functional"
+description: "Compare procedural, object-oriented, functional, and declarative programming approaches. Learn the core idea behind each paradigm with beginner-friendly Python examples."
+keywords: "programming paradigms, procedural programming, object-oriented programming, functional programming, declarative programming, Python examples"
 author: "Muhammad Yasir Bhutta"
 toc: toc/python.html
 course: "python"

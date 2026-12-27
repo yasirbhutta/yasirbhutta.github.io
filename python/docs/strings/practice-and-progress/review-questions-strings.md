@@ -1,20 +1,20 @@
 ---
 layout: page
-title: Learn Python String Methods & Formatting with Review Questions.
-description: Test your Python skills with Review Questions on string methods and formatting. Great for beginners learning Python strings through hands-on practice.
-keywords: python string methods, python string formatting, python review questions, python quiz, learn python strings, string methods in python, python string exercises, python for beginners, python string functions, python interview questions.
+title: "Learn Python String Methods & Formatting with Review Questions."
+description: "Test your Python skills with Review Questions on string methods and formatting. Great for beginners learning Python strings through hands-on practice."
+keywords: "python string methods, python string formatting, python review questions, python quiz, learn python strings, string methods in python, python string exercises, python for beginners, python string functions, python interview questions."
 author: "Muhammad Yasir Bhutta"
 toc: toc/python.html
 course: "python"
 topic: "strings"
-prev: /python/docs/strings/practice-and-progress/mini-projects-strings.html
-next: /python/docs/functions.html
+prev: /python/strings/practice-and-progress/mini-projects-strings
+next: /python/functions
 show_practice_progress: true
 show_mini_project: null
 show_toc: true
 breadcrumb: 
 - title: Strings
-url: /python/docs/strings/
+url: /python/strings/
 ---
 
 
@@ -34,7 +34,7 @@ A string in Python is a sequence of characters enclosed within single, double, o
 
 **Related resources**
 
-- [Python Strings Documentation](https://yasirbhutta.github.io/python/docs/strings.html)
+- [Python Strings Documentation](/python/strings)
 
 **Difficulty:** easy
 
@@ -52,7 +52,7 @@ You can access characters in a string using indexing with square brackets. Index
 
 **Related resources**
 
-- [Python Strings Documentation](https://yasirbhutta.github.io/python/docs/strings.html)
+- [Python Strings Documentation](/python/strings)
 
 **Difficulty:** easy
 
@@ -70,7 +70,7 @@ String slicing is extracting a portion of a string using a colon syntax like [st
 
 **Related resources**
 
-- [Python Strings Documentation](https://yasirbhutta.github.io/python/docs/strings.html)
+- [Python Strings Documentation](/python/strings)
 
 **Difficulty:** easy
 
@@ -88,7 +88,7 @@ The `upper()` method converts a string to uppercase, while the `lower()` method 
 
 **Related resources**
 
-- [Python Strings Documentation](https://yasirbhutta.github.io/python/docs/strings.html)
+- [Python Strings Documentation](/python/strings)
 
 **Difficulty:** easy
 
@@ -106,6 +106,16 @@ You can use the `in` keyword to check if a substring exists in a string. For exa
 
 **Related resources**
 
-- [Python Strings Documentation](https://yasirbhutta.github.io/python/docs/strings.html)
+- [Python Strings Documentation](/python/strings)
 
 **Difficulty:** easy
+
+## Related Articles
+
+- [Learn Python String Methods & Formatting with Coding Exercises.](/python/strings/practice-and-progress/exercises-strings)
+- [Python Strings Fill in the Blanks – Practice Exercises for Beginners](/python/strings/practice-and-progress/fill-blanks-strings)
+- [Find and Fix Mistakes in Python Strings – Practice with Common String Errors](/python/strings/practice-and-progress/find-fix-mistakes-strings)
+
+## References
+
+[1] Python Software Foundation, “Built-in Types,” Python Documentation. [Online]. Available: <https://docs.python.org/3/library/stdtypes.html>.

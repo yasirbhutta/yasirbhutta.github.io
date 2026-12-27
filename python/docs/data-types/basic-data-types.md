@@ -1,8 +1,8 @@
 ---
 layout: page
 title: "Python Basic Data Types: Numbers, Strings, Booleans, and Collections"
-description: Learn Python's basic data types with clear examples of numbers, strings, booleans, lists, tuples, dictionaries, sets, and None. See how to inspect and validate values.
-keywords: Python basic data types, Python data types, int float complex, Python string type, Python bool, Python list tuple dict set, type and isinstance
+description: "Learn Python's basic data types with clear examples of numbers, strings, booleans, lists, tuples, dictionaries, sets, and None. See how to inspect and validate values."
+keywords: "Python basic data types, Python data types, int float complex, Python string type, Python bool, Python list tuple dict set, type and isinstance"
 toc: toc/python.html
 ---
 
@@ -184,7 +184,7 @@ Try other values, such as `3.5` and `False`, and predict each result before runn
 - **Thinking a variable has a permanent type:** A name refers to an object. Reassigning the name can make it refer to an object of another type.
 - **Expecting exact decimal arithmetic from `float`:** Floating-point values are approximate. Use an appropriate decimal or integer-based representation when exact currency calculations are required.
 - **Treating `bool` as an ordinary integer:** `True` and `False` have integer behavior in some contexts, but application checks should test for Boolean values intentionally.
-- **Trying to change a string or tuple in place:** These types are immutable. Create a new value or use a [mutable type](/python/data-types/immutable-mutable) such as a list when updates are needed.
+- **Trying to change a string or tuple in place:** These types are immutable. Create a new value or use a [mutable type](/python/data-types/immutable-mutable-mutable) such as a list when updates are needed.
 - **Expecting a set to keep a chosen order:** Sets are for unique membership, not position-based access.
 - **Comparing with `None` using `==`:** Prefer `value is None` to test for the `None` singleton.
 - **Confusing a type check with conversion:** `type(value)` and `isinstance(value, int)` inspect a value; `int(value)` attempts a conversion. Conversion rules and errors are covered in [Type Casting in Python](/python/data-types/type-casting).
@@ -214,5 +214,5 @@ Try other values, such as `3.5` and `False`, and predict each result before runn
 
 - [Python Variables: Assignment and Naming Rules](/python/variables/variables-basics)
 - [Type Casting in Python](/python/data-types/type-casting)
-- [Mutable and Immutable Data Types](/python/data-types/immutable-mutable)
+- [Mutable and Immutable Data Types](/python/data-types/immutable-mutable-mutable)
 - [Why Data Types Matter in Python](/python/data-types/why-use-data-types)

@@ -1,20 +1,20 @@
 ---
 layout: page
 title: "Python Dictionaries True/False Questions – Practice and Test Your Knowledge"
-description: Test your understanding of Python dictionaries with these true/false questions. Practice key concepts like key-value pairs, dictionary methods, and data manipulation to strengthen your Python programming skills. Ideal for beginners and students preparing for exams or interviews.
-keywords: Python dictionaries true false questions, Python dictionary quiz, Python dictionaries practice, Python dictionary methods, Python key-value pairs, Python programming exercises, beginner Python dictionaries, Python coding practice, Python interview questions, Python
+description: "Test your understanding of Python dictionaries with these true/false questions. Practice key concepts like key-value pairs, dictionary methods, and data manipulation to strengthen your Python programming skills. Ideal for beginners and students preparing for exams or interviews."
+keywords: "Python dictionaries true false questions, Python dictionary quiz, Python dictionaries practice, Python dictionary methods, Python key-value pairs, Python programming exercises, beginner Python dictionaries, Python coding practice, Python interview questions, Python"
 author: "Muhammad Yasir Bhutta"
 toc: toc/python.html
 topic: "dictionaries"
 course: "python"
-prev: /python/docs/dictionaries/
-next: /python/docs/dictionaries/practice-and-progress/fill-blanks-dictionaries.html
+prev: /python/dictionaries/
+next: /python/dictionaries/practice-and-progress/fill-blanks-dictionaries
 show_practice_progress: true
 show_mini_project: null
 show_toc: true
 breadcrumb: 
 - title: Dictionaries
-url: /python/docs/dictionaries/
+url: /python/dictionaries/
 ---
 
 
@@ -179,3 +179,13 @@ The in operator only checks for keys in a dictionary. To check for values, you n
 </details>
 
 **Difficulty:** medium
+
+## Related Articles
+
+- [Python Dictionaries Exercises – Practice Problems and Solutions for Beginners](/python/dictionaries/practice-and-progress/exercises-dictionaries)
+- [Python Dictionaries Fill in the Blanks – Interactive Exercises for Beginners](/python/dictionaries/practice-and-progress/fill-blanks-dictionaries)
+- [Python Dictionaries Debugging – Find and Fix Mistakes Exercises for Beginners](/python/dictionaries/practice-and-progress/find-fix-mistakes-dictionaries)
+
+## References
+
+[1] Python Software Foundation, “Data Structures,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/datastructures.html>.

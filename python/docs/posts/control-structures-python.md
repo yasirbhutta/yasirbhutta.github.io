@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Understanding Control Structures in Python
-description: Control structures are the building blocks of any programming language, helping developers control the flow of execution. Python has three fundamental...
-keywords: count, control, python, print, structures
+title: "Python Control Structures: Sequence, Conditions, and Loops"
+description: "Learn how Python control structures determine the order in which code runs. Explore sequence, decision-making with conditions, and repetition with loops."
+keywords: "Python control structures, Python sequence, Python conditionals, Python loops, control flow tutorial"
 ---
 # Understanding Control Structures in Python
 

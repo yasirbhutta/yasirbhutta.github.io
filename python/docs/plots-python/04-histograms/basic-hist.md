@@ -1,6 +1,16 @@
 ---
 layout: page
-title: Basic Hist
-description: Documentation and resources for Basic Hist.
-keywords: basic, hist, 04-histograms, plots-python, docs
+title: "Create Histograms with Matplotlib in Python"
+description: "Learn how to create Histograms with Matplotlib in Python using Python plotting libraries. Follow practical examples to create, label, and customize clear data visualizations."
+keywords: "Create Histograms with Matplotlib in Python, Python histograms, Python data visualization"
 ---
+
+## Related Articles
+
+- [Choose Histogram Bins and Labels in Matplotlib](/python/plots-python/04-histograms/bins-lables)
+- [Compare Multiple Histograms in Matplotlib](/python/plots-python/04-histograms/multiple-hist)
+- [Create Histograms with Seaborn in Python](/python/plots-python/04-histograms/seaborn-histplot)
+
+## References
+
+[1] Matplotlib, “User Guide,” [Online]. Available: <https://matplotlib.org/stable/users/index.html>.

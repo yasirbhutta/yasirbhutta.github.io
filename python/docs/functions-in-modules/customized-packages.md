@@ -2,7 +2,7 @@
 layout: page
 title: "Create Custom Python Packages: Structure, Imports, and Best Practices"
 description: "Learn how to organize Python modules into reusable packages, use package and relative imports, and follow practical package design and distribution basics."
-keywords: custom Python packages, Python package structure, Python modules and packages, __init__.py, relative imports Python, reusable Python code, Python package best practices
+keywords: "custom Python packages, Python package structure, Python modules and packages, __init__.py, relative imports Python, reusable Python code, Python package best practices"
 ---
 # Customized Packages in Python: A Complete Guide
 
@@ -239,3 +239,11 @@ Install with: `pip install -e .`
    ```
 
 Creating well-structured custom packages will make your Python code more organized, reusable, and maintainable, whether you're working on small scripts or large applications.
+
+## Related Articles
+
+- [Functions in Python Modules : A Beginner's Guide | Python for Beginners](/python/functions-in-modules)
+
+## References
+
+[1] Python Software Foundation, “More Control Flow Tools,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/controlflow.html>.

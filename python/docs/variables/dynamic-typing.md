@@ -1,16 +1,16 @@
 ---
 layout: page
 title: "Dynamic Typing in Python Explained: Examples, Pitfalls & Best Practices"
-description: Learn what dynamic typing in Python means with simple examples. Discover how Python handles variables differently from statically typed languages like Java or C++.
-keywords: Python dynamic typing, Python variables, type checking Python, static vs dynamic typing, Python type hints, Python beginners tutorial, Python runtime types, python for beginners, learn with yasir, yasirbhutta
+description: "Learn what dynamic typing in Python means with simple examples. Discover how Python handles variables differently from statically typed languages like Java or C++."
+keywords: "Python dynamic typing, Python variables, type checking Python, static vs dynamic typing, Python type hints, Python beginners tutorial, Python runtime types, python for beginners, learn with yasir, yasirbhutta"
 toc: toc/python.html
 course: python
 topic: variables
-prev: /python/docs/variables/
-next: /python/docs/variables/none-constant.html
+prev: /python/variables/
+next: /python/variables/none-constant
 breadcrumb: 
 - title: Variables
-url: /python/docs/variables/
+url: /python/variables/
 ---
 
 [video: Is Python a Dynamic Language?](https://youtu.be/4qweH-RCfCQ)
@@ -183,3 +183,13 @@ def greet(name: str) -> str:
 ✔ Type hints (e.g., `variable: int`) improve **code clarity** but are optional.  
 
 Dynamic typing makes Python **easy for beginners** while remaining powerful for advanced use cases.
+
+## Related Articles
+
+- [Python Variables Explained: Basics, Dynamic Typing & None](/python/variables)
+- [Python’s None and Constants Explained | Variables Guide](/python/variables/none-constant)
+- [Python Variables: Assignment, Naming Rules, and Examples](/python/variables/variables-basics)
+
+## References
+
+[1] Python Software Foundation, “Built-in Types,” Python Documentation. [Online]. Available: <https://docs.python.org/3/library/stdtypes.html>.

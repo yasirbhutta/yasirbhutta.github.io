@@ -1,20 +1,20 @@
 ---
 layout: page
-title: Python Local and Global Variables MCQs – Multiple Choice Questions for Practice
-description: Test your understanding of local and global variables in Python with these multiple choice questions. Practice concepts like variable scope, usage, and common mistakes with beginner-friendly MCQs and detailed answers. Ideal for students and Python learners.
-keywords: Python local and global variables MCQs, Python variable scope quiz, Python multiple choice questions, Python local-global practice, Python programming MCQs, Python variable usage, Python scope questions, beginner Python quiz, Python coding practice, Python interview
+title: "Python Local and Global Variables MCQs – Multiple Choice Questions for Practice"
+description: "Test your understanding of local and global variables in Python with these multiple choice questions. Practice concepts like variable scope, usage, and common mistakes with beginner-friendly MCQs and detailed answers. Ideal for students and Python learners."
+keywords: "Python local and global variables MCQs, Python variable scope quiz, Python multiple choice questions, Python local-global practice, Python programming MCQs, Python variable usage, Python scope questions, beginner Python quiz, Python coding practice, Python interview"
 author: "Muhammad Yasir Bhutta"
 toc: toc/python.html
 topic: "local-global"
 course: "python"
-prev: "/python/docs/local-global/practice-and-progress/fill-blanks-local-global.html"
-next: "/python/docs/local-global/practice-and-progress/find-fix-mistakes-local-global.html"
+prev: "/python/local-global/practice-and-progress/fill-blanks-local-global"
+next: "/python/local-global/practice-and-progress/find-fix-mistakes-local-global"
 show_practice_progress: null
 show_mini_project: null
 show_toc: true
 breadcrumb: 
 - title: Local and Global Variables
-url: /python/docs/local-global/
+url: /python/local-global/
 ---
 
 
@@ -550,3 +550,11 @@ Using the global keyword is required to update the global variable inside the fu
 </details>
 
 **Difficulty:** medium
+
+## Related Articles
+
+- [Local and Global Variables in Python: Explained with Examples and Tasks | Python for Beginners](/python/local-global)
+
+## References
+
+[1] Python Software Foundation, “The Python Tutorial,” Python Documentation. [Online]. Available: <https://docs.python.org/3/tutorial/>.

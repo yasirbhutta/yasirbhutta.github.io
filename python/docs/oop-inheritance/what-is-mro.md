@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Python MRO (Method Resolution Order) – OOP Guide
-description: Understand MRO (Method Resolution Order) in Python OOP. Learn how Python resolves method calls in multiple inheritance using C3 linearization with examples.
-keywords: Python MRO, method resolution order, Python inheritance, OOP MRO, multiple inheritance Python, C3 linearization, Python class hierarchy, method lookup order, Python OOP tutorial
+title: "Python MRO (Method Resolution Order) – OOP Guide"
+description: "Understand MRO (Method Resolution Order) in Python OOP. Learn how Python resolves method calls in multiple inheritance using C3 linearization with examples."
+keywords: "Python MRO, method resolution order, Python inheritance, OOP MRO, multiple inheritance Python, C3 linearization, Python class hierarchy, method lookup order, Python OOP tutorial"
 toc: toc/python.html
 author: Muhammad Yasir Bhutta
 course: python
@@ -10,11 +10,11 @@ topic: oop-inheritance
 show_toc: true
 show_practice_progress: true
 show_mini_project: false
-prev: /python/docs/basics/
-next: /python/docs/operators/practice-and-progress/find-fix-mistakes-variables.html
+prev: /python/basics/
+next: /python/operators/practice-and-progress/find-fix-mistakes-variables
 breadcrumb: 
 - title: Inheritance
-url: /python/docs/oop-inheritance/
+url: /python/oop-inheritance/
 ---
 
 ## 🧠 What is MRO?
@@ -163,3 +163,11 @@ Explanation:
 - You can always check MRO with: `ClassName.mro()` or `help(ClassName)`
 - MRO prevents the **diamond problem** by avoiding multiple calls to the same base class.
 
+## Related Articles
+
+- [Python Inheritance - Beginner's Guide with Examples](/python/oop-inheritance)
+- [Python Multiple Inheritance – OOP Explained with Examples](/python/oop-inheritance/multiple-inheritance)
+
+## References
+
+[1] Python Software Foundation, “Classes,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/classes.html>.

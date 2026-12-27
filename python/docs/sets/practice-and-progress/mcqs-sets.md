@@ -1,20 +1,20 @@
 ---
 layout: page
 title: "Python Sets MCQs – Multiple Choice Questions for Practice and Learning"
-description: Test and improve your understanding of Python sets with these multiple choice questions. Practice set operations, membership, and manipulation with beginner-friendly MCQs and detailed answers. Ideal for students and Python learners.
-keywords: Python sets MCQs, Python sets multiple choice questions, Python set practice, Python set operations, Python set quiz, Python programming MCQs, Python set membership, Python set manipulation, Python exercises, beginner Python sets
+description: "Test and improve your understanding of Python sets with these multiple choice questions. Practice set operations, membership, and manipulation with beginner-friendly MCQs and detailed answers. Ideal for students and Python learners."
+keywords: "Python sets MCQs, Python sets multiple choice questions, Python set practice, Python set operations, Python set quiz, Python programming MCQs, Python set membership, Python set manipulation, Python exercises, beginner Python sets"
 author: "Muhammad Yasir Bhutta"
 toc: toc/python.html
 topic: "sets"
 course: "python"
-prev: "/python/docs/sets/practice-and-progress/fill-blanks-sets.html"
-next: "/python/docs/sets/practice-and-progress/find-fix-mistakes-sets.html"
+prev: "/python/sets/practice-and-progress/fill-blanks-sets"
+next: "/python/sets/practice-and-progress/find-fix-mistakes-sets"
 show_practice_progress: true
 show_mini_project: null
 show_toc: true
 breadcrumb: 
 - title: Sets
-url: /python/docs/sets/
+url: /python/sets/
 ---
 
 
@@ -584,3 +584,13 @@ The comprehension creates a set of unique letters appearing more than twice in t
 </details>
 
 **Difficulty:** hard
+
+## Related Articles
+
+- [Python Sets Exercises – Practice Problems and Solutions for Beginners](/python/sets/practice-and-progress/exercises-sets)
+- [Python Sets Fill in the Blanks – Interactive Exercises for Beginners](/python/sets/practice-and-progress/fill-blanks-sets)
+- [Python Sets Debugging – Find and Fix Mistakes Exercises for Beginners](/python/sets/practice-and-progress/find-fix-mistakes-sets)
+
+## References
+
+[1] Python Software Foundation, “Data Structures,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/datastructures.html>.

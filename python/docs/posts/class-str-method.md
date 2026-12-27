@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Python for Beginners: Understanding the `__str__` Method
-description: Hey everyone, and welcome back! Today, we're diving into the wonderful world of Python and exploring how to customize object representations using the...
-keywords: title, author, method, str, book
+title: "Python `__str__()` Method: Customize Object Output"
+description: "Learn how Python’s `__str__()` special method controls the readable text shown for an object. Follow a beginner-friendly class example and see when to define it."
+keywords: "Python __str__ method, Python special methods, object string representation, customize print output Python, Python classes"
 ---
 # Python for Beginners: Understanding the `__str__` Method
 

@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Regular Expressions (Regex) in Python
-description: Learn Python basics with beginner-friendly tutorials, examples, and exercises. Master Python programming concepts like print function, variables, comments, indentation and more. Perfect for students and professionals starting their Python journey.
-keywords: Python basics, Python tutorials for beginners, Python examples, Python exercises, Python print function, python comments Python variables, Python data types, Python programming for beginners, learn Python, Python coding exercises
+title: "Regular Expressions (Regex) in Python"
+description: "Learn Python basics with beginner-friendly tutorials, examples, and exercises. Master Python programming concepts like print function, variables, comments, indentation and more. Perfect for students and professionals starting their Python journey."
+keywords: "Python basics, Python tutorials for beginners, Python examples, Python exercises, Python print function, python comments Python variables, Python data types, Python programming for beginners, learn Python, Python coding exercises"
 toc: toc/python.html
 ---
 
@@ -79,8 +79,18 @@ Regular expressions are powerful tools for searching, matching, and manipulating
 
 ### 5. **Exercise:**
 
-- [Regular Expression Exercises](../exercises/regular-expressions-python.md)
+- [Regular Expression Exercises](/python/exercises/regular-expressions-python)
 - 
   
 
 Would you like to work on these exercises, or would you like a deeper dive into any specific part of regular expressions?
+
+## Related Articles
+
+- [Python Performance](/python/best-practices)
+- [Python List, Set and Dict Comprehensions](/python/comprehensions)
+- [Data Visualization in Python](/python/data-visualization)
+
+## References
+
+[1] Python Software Foundation, “re — Regular expression operations,” Python Documentation. [Online]. Available: <https://docs.python.org/3/library/re.html>.

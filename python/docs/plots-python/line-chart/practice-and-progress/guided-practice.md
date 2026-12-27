@@ -1,3 +1,9 @@
+---
+layout: page
+title: "Python Line Chart Guided Practice: Analyze Monthly Temperatures"
+description: "Practice Line Chart Guided with focused Python questions and exercises. Review key concepts, test your understanding, and build confidence through hands-on tasks."
+keywords: "Python Line Chart Guided Practice: Analyze Monthly Temperatures, Python practice and progress, Python practice exercises, Python data visualization"
+---
 ## 13. Guided Exercise
 
 Your turn to practice
@@ -117,3 +123,13 @@ Add markers, color, and gridlines.
 Interpret the temperature trend.
 
 0 of 5 tasks completed
+
+## Related Articles
+
+- [Python Line Charts Assessment: Review and Check Your Skills](/python/plots-python/line-chart/practice-and-progress/assessment)
+- [Python Line Chart Hands-On Practice: Modify and Customize Plots](/python/plots-python/line-chart/practice-and-progress/hands-on-practice)
+- [Python Line Charts MCQs: Test Your Knowledge](/python/plots-python/line-chart/practice-and-progress/mcqs)
+
+## References
+
+[1] Matplotlib, “User Guide,” [Online]. Available: <https://matplotlib.org/stable/users/index.html>.

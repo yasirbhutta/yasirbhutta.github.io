@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Process each row
-description: Generators in Python Generators are a powerful tool in Python that allows you to generate a sequence of values on-the-fly, without having to store the...
-keywords: generators, memory, data, file, row
+title: "Python Generators: Process Large Files One Row at a Time"
+description: "Learn how Python generators use `yield` to produce values as needed. See how a generator can process a large CSV file row by row without loading every row into a list."
+keywords: "Python generators, yield keyword, process CSV with Python, memory-efficient iteration, lazy evaluation Python"
 ---
 Generators in Python
 Generators are a powerful tool in Python that allows you to generate a sequence of values on-the-fly, without having to store them all in memory at once.

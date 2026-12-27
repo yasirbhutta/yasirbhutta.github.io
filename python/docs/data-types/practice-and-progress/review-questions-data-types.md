@@ -35,3 +35,13 @@ Answer these questions in your own words. Use small examples where a question as
 15. Choose a suitable type for a student's name, GPA, enrollment status, and registered courses.
 16. A value contains the text `"19"`. Why is it different from the integer value `19`?
 17. In a few lines of Python, create one integer and one string, then use `isinstance()` to check their types. Do not define a function.
+
+## Related Articles
+
+- [Python Data Types Exercises: Practice with Built-In Types](/python/data-types/practice-and-progress/exercises-data-types)
+- [Python Data Types Fill-in-the-Blanks Practice](/python/data-types/practice-and-progress/fill-blanks-data-types)
+- [Python Data Types Debugging Exercises: Find and Fix Mistakes](/python/data-types/practice-and-progress/find-fix-mistakes-data-types)
+
+## References
+
+[1] Python Software Foundation, “Built-in Types,” Python Documentation. [Online]. Available: <https://docs.python.org/3/library/stdtypes.html>.

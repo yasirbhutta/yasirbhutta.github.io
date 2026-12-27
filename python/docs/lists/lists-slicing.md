@@ -1,11 +1,11 @@
 ---
 layout: page
 title: "List Slicing in Python: Syntax and Examples"
-description: Learn how to use Python list slicing to extract and manipulate parts of lists. This guide provides clear explanations and examples for efficient coding.
-keywords: Python, List, Slicing, Syntax, Examples, Tutorial, Guide, Coding, list slicing in python, list slicing tasks, list slicing exercises, list slicing syntax, list tasks.
+description: "Learn how to use Python list slicing to extract and manipulate parts of lists. This guide provides clear explanations and examples for efficient coding."
+keywords: "Python, List, Slicing, Syntax, Examples, Tutorial, Guide, Coding, list slicing in python, list slicing tasks, list slicing exercises, list slicing syntax, list tasks."
 toc: toc/python.html
-prev: /python/docs/lists/lists-basics.html
-next: /python/docs/lists/lists-methods.html
+prev: /python/lists/lists-basics
+next: /python/lists/lists-methods
 course: python
 topic: lists
 show_toc: true
@@ -13,7 +13,7 @@ show_practice_progress: true
 show_mini_project: false
 breadcrumb: 
 - title: Lists
-url: /python/docs/lists/
+url: /python/lists/
 ---
 
 **Slicing** a list in Python means extracting a portion (or subsequence) of the list using a specific syntax:
@@ -100,4 +100,12 @@ The video explains how to modify a list by replacing multiple elements with a si
      - Get every 3rd item starting from index 1
      - Reverse the list using step value
 
+## Related Articles
 
+- [Deep Copy in Python – Explained with Examples and Comparison](/python/lists/deep-copy)
+- [Python Lists: Index Method](/python/lists/index-method)
+- [Python Lists Tutorial for Beginners | Learn with Examples](/python/lists)
+
+## References
+
+[1] Python Software Foundation, “Data Structures,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/datastructures.html>.

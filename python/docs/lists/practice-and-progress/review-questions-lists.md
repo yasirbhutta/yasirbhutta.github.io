@@ -1,20 +1,20 @@
 ---
 layout: page
-title: Python Lists Review Questions – Test Your Understanding
-description: Reinforce your Python list knowledge with structured review questions. Cover key concepts like list creation, indexing, slicing, and manipulation with clear, beginner-friendly Q&A.
-keywords: Python list review questions, Python lists Q&A, list operations review, Python list practice questions, list indexing and slicing, review exercises Python, beginner Python list questions, Python programming review quiz
+title: "Python Lists Review Questions – Test Your Understanding"
+description: "Reinforce your Python list knowledge with structured review questions. Cover key concepts like list creation, indexing, slicing, and manipulation with clear, beginner-friendly Q&A."
+keywords: "Python list review questions, Python lists Q&A, list operations review, Python list practice questions, list indexing and slicing, review exercises Python, beginner Python list questions, Python programming review quiz"
 author: "Muhammad Yasir Bhutta"
 toc: toc/python.html
 course: "python"
 topic: "lists"
-prev: /python/docs/lists/practice-and-progress/mini-projects-lists.html
-next: /python/docs/functions.html
+prev: /python/lists/practice-and-progress/mini-projects-lists
+next: /python/functions
 show_practice_progress: true
 show_mini_project: null
 show_toc: true
 breadcrumb: 
 - title: lists
-url: /python/docs/lists/
+url: /python/lists/
 ---
 
 
@@ -125,3 +125,13 @@ Common removal methods:
 **Related resources**
 
 - [Removing List Items](https://www.programiz.com/python-programming/methods/list/remove)
+
+## Related Articles
+
+- [Python List Exercises – Practice Questions for Beginners](/python/lists/practice-and-progress/exercises-lists)
+- [Python Lists Fill in the Blanks – Practice Exercises for Beginners](/python/lists/practice-and-progress/fill-blanks-lists)
+- [Find and Fix Mistakes in Python Lists – Practice Debugging Exercises](/python/lists/practice-and-progress/find-fix-mistakes-lists)
+
+## References
+
+[1] Python Software Foundation, “Data Structures,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/datastructures.html>.

@@ -1,17 +1,17 @@
 ---
 layout: page
 title: "Python While Loops: Online Quiz for Beginners"
-description: Test your Python while loop knowledge with this interactive online quiz. Practice loop syntax, iteration, and logic to assess and improve your coding skills.
-keywords: Python, while loops, online quiz, Python practice, programming quiz, coding assessment, beginner Python, learn Python, loop syntax, Python logic, interactive quiz
+description: "Test your Python while loop knowledge with this interactive online quiz. Practice loop syntax, iteration, and logic to assess and improve your coding skills."
+keywords: "Python, while loops, online quiz, Python practice, programming quiz, coding assessment, beginner Python, learn Python, loop syntax, Python logic, interactive quiz"
 author: "Muhammad Yasir Bhutta"
 toc: toc/python.html
 topic: "loops-while"
 course: "python"
-prev: "/python/docs/loops-while/practice-and-progress/exercises-loops-while.html"
-next: "/python/docs/loops-while/practice-and-progress/review-questions-loops-while.html"
+prev: "/python/loops-while/practice-and-progress/exercises-loops-while"
+next: "/python/loops-while/practice-and-progress/review-questions-loops-while"
 breadcrumb: 
 - title: loops-while
-url: /python/docs/loops-while/
+url: /python/loops-while/
 ---
 
 To learn more about using the `while loop` statement in Python, please visit **[Control Flow Statements: while loop](/python/loops-while)
@@ -30,3 +30,13 @@ To learn more about using the `while loop` statement in Python, please visit **[
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+
+## Related Articles
+
+- [Python While Loop Exercises: Practice & Master Loops](/python/loops-while/practice-and-progress/exercises-loops-while)
+- [Python While Loops: Fill in the Blanks Exercises](/python/loops-while/practice-and-progress/fill-blanks-loops-while)
+- [Python While Loops: Find & Fix Mistakes | Debugging Practice](/python/loops-while/practice-and-progress/find-fix-mistakes-loops-while)
+
+## References
+
+[1] Python Software Foundation, “More Control Flow Tools,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/controlflow.html>.

@@ -1,19 +1,8 @@
 ---
 layout: page
-title: "How to: Install Jupyter Notebook on an Android device | Python Tutorial for Beginners"
-description: Step-by-step guide to install Jupyter Notebook on Android using Pydroid 3 IDE. Learn how to set up Python coding on the go with Jupyter Notebook on your mobile device.
-keywords: install jupyter notebook android, jupyter notebook mobile, python on android, pydroid 3 jupyter setup, jupyter notebook tutorial android, python coding on android, jupyter notebook step-by-step guide, run jupyter on android, python beginners android, jupyter notebook installation guide
-toc: toc/python.html
-prev: null
-next: null
-course: python
-topic: lists
-show_toc: true
-show_practice_progress: null
-show_mini_project: null
-breadcrumb: 
-- title: Tools
-url: /python/docs/tools.html
+title: "Install Jupyter Notebook on Android with Pydroid 3"
+description: "Follow the steps to set up Jupyter Notebook on an Android device using Pydroid 3 and its repository plugin, then start coding in Python on mobile."
+keywords: "install Jupyter Notebook Android, Pydroid 3 Jupyter, Python on Android, mobile Python development, Jupyter setup guide"
 ---
 
 ## **📺 Video Tutorial: How to: Install Jupyter Notebook on an Android device | Python Tutorial for Beginners**  

@@ -1,8 +1,8 @@
 ---
 layout: page
 title: "Understanding Variability in Taylor Diagram | Python Matplotlib Tutorial"
-description: Explore the concept of variability in a Taylor Diagram using Python and Matplotlib. Learn how variability helps interpret model performance with practical visualization examples.
-keywords: variability in Taylor diagram, Taylor diagram Python, matplotlib Taylor diagram, model comparison Python, model variability visualization, Taylor plot explanation, standard deviation Python, Python matplotlib tutorial, interpret Taylor diagram, model performance metrics
+description: "Explore the concept of variability in a Taylor Diagram using Python and Matplotlib. Learn how variability helps interpret model performance with practical visualization examples."
+keywords: "variability in Taylor diagram, Taylor diagram Python, matplotlib Taylor diagram, model comparison Python, model variability visualization, Taylor plot explanation, standard deviation Python, Python matplotlib tutorial, interpret Taylor diagram, model performance metrics"
 author: Muhammad Yasir Bhutta
 course: python
 topic: matplotlib
@@ -12,7 +12,7 @@ show_practice_progress: false
 show_mini_project: null
 breadcrumb: 
 - title: Python Visualization
-url: /python/lesson-plans/45-day-python-plotting-plan-matplotlib-seaborn-plotly.html
+url: /python/lesson-plans/45-day-python-plotting-plan-matplotlib-seaborn-plotly
 ---
 
 ## Table of Contents
@@ -135,5 +135,12 @@ In a **Taylor diagram**, variability (via standard deviation) helps you:
 | Student Performance | Are students learning equally well?      |
 | Quality Control     | Are the products consistently good?      |
 
+## Related Articles
 
+- [Boxplot in Matplotlib: Create Box and Whisker Plots in Python](/python/plots-python/09-advanced/taylor-diagram/01-example-taylor-diagram)
+- [Taylor Diagram in Python: Compare Multiple Models with Matplotlib & SkillMetrics](/python/plots-python/09-advanced/taylor-diagram/create-taylor-diagram)
+- [Taylor Diagram in Python using Matplotlib and Pandas | Visualize Model Performance](/python/plots-python/09-advanced/taylor-diagram)
 
+## References
+
+[1] Matplotlib, “User Guide,” [Online]. Available: <https://matplotlib.org/stable/users/index.html>.

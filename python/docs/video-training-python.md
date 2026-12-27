@@ -16,11 +16,11 @@ keywords: "Python video tutorials, Python video training, Python tutorials for b
 - [How to: Install Jupyter Notebook on an Android device](https://www.youtube.com/watch?v=b2XNfD3xEwY)
 - [Learn How to Copy Code from Social Media Images Like a Pro](https://www.youtube.com/watch?v=s-bcxGPPxvE&list=PLKYRx0Ibk7Vi-CC7ik98qT0VKK0F7ikja&index=15)
 
->>## [Python Exercises](python-exercises.md)
+>>## [Python Exercises](/python/exercises)
 
 ## Python Language Basics
 
-- [Handouts - Python Language Basics](/python/basics.md)
+- [Handouts - Python Language Basics](/python/basics)
   
 **Print() Function:**
 
@@ -37,7 +37,7 @@ keywords: "Python video tutorials, Python video training, Python tutorials for b
 
 ## Variables and Assignments
 
-- [Handouts: Variables](docs/variables.md)
+- [Handouts: Variables](/python/variables)
 
 - [Video: Variables in Python](https://www.youtube.com/watch?v=6fXy1ZpQc8c&list=PLKYRx0Ibk7Vi-CC7ik98qT0VKK0F7ikja&index=59)
 - [Vide: Python Variables and Assignment](https://www.youtube.com/watch?v=CRiu33tEDIM&list=PLKYRx0Ibk7Vi-CC7ik98qT0VKK0F7ikja&index=105)
@@ -52,7 +52,7 @@ keywords: "Python video tutorials, Python video training, Python tutorials for b
 
 ## Data Types
 
-- [Handouts: Data Types](/python/data-types.md)
+- [Handouts: Data Types](/python/data-types)
 
 **str:**
 
@@ -87,7 +87,7 @@ keywords: "Python video tutorials, Python video training, Python tutorials for b
 
 ## Operators
 
-- [Handouts: Operators](/python/operators.md)
+- [Handouts: Operators](/python/operators)
 
 **1. Arithmetic Operators:**
 
@@ -283,11 +283,11 @@ keywords: "Python video tutorials, Python video training, Python tutorials for b
 
 ## Python in Excel
 
-- [Handouts: Python in Excel](docs/python-excel.md)
+- [Handouts: Python in Excel](/python/pandas/loading-handling-datasets-pandas)
 
 ## Classes - Object Oriented Programming
 
-- [Handouts: Classes](docs/classes.md)
+- [Handouts: Classes](/python/classes/classes-objects/classes-objects)
 
 - [How to Create a Class in Python](https://youtu.be/zVYzk_gnTY4)
 - [What is Class Constructor](https://youtube.com/shorts/eeat2bsZFL0)
@@ -297,7 +297,7 @@ keywords: "Python video tutorials, Python video training, Python tutorials for b
 
 ### Numpy
 
-- [Handouts: Numpy](docs/modules/numpy.md)
+- [Handouts: Numpy](/python/numpy-module)
 
 - [#1 NumPy | How to Create 1D, 2D, and 3D Arrays in NumPy](https://youtu.be/08PDFhQhnNg)
 - [#2 NumPy | Python NumPy Array Creation Methods Explained | Zeros, Ones, Empty, Arange, and Linspace](https://youtu.be/PI4UegrAYxs)
@@ -319,13 +319,13 @@ keywords: "Python video tutorials, Python video training, Python tutorials for b
 
 ### pandas
 
-- [Handouts: pandas](docs/modules/pandas.md)
+- [Handouts: pandas](/python/pandas)
 
 - [How to Create a Data Frame with Fruits and Colors Example](https://www.youtube.com/watch?v=aR8xiyyLoRk&list=PLKYRx0Ibk7Vi-CC7ik98qT0VKK0F7ikja&index=12)
 
 ### calendar
 
-[Handouts: calendar](docs/modules/calendar.md)
+[Handouts: calendar](/python/calendar-module)
 
 - [Print the calendar for a specific month](https://www.youtube.com/watch?v=wT8Tg6Yx4VM&list=PLKYRx0Ibk7Vi-CC7ik98qT0VKK0F7ikja&index=23)
   
@@ -343,4 +343,12 @@ keywords: "Python video tutorials, Python video training, Python tutorials for b
 
 ### Data Analysis
 
+## Related Articles
 
+- [Python Performance](/python/best-practices)
+- [Python List, Set and Dict Comprehensions](/python/comprehensions)
+- [Data Visualization in Python](/python/data-visualization)
+
+## References
+
+[1] Python Software Foundation, “The Python Tutorial,” Python Documentation. [Online]. Available: <https://docs.python.org/3/tutorial/>.

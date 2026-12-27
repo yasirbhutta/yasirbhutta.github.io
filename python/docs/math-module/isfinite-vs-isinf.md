@@ -1,8 +1,8 @@
 ---
 layout: page
 title: "Python Math Module: isinf() vs isfinite() Explained"
-description: Learn the key differences between math.isinf() and math.isfinite() in Python. Understand how to detect infinite, finite, and NaN values effectively using the math module.
-keywords: Python math module, math.isinf vs math.isfinite, check infinity in Python, detect finite values Python, Python isfinite function, Python isinf function, Python math checks, Python NaN and infinity, Python numerical validation
+description: "Learn the key differences between math.isinf() and math.isfinite() in Python. Understand how to detect infinite, finite, and NaN values effectively using the math module."
+keywords: "Python math module, math.isinf vs math.isfinite, check infinity in Python, detect finite values Python, Python isfinite function, Python isinf function, Python math checks, Python NaN and infinity, Python numerical validation"
 author: Muhammad Yasir Bhutta
 course: python
 topic: math-module
@@ -13,7 +13,7 @@ show_mini_project: false
 prev: /ms-excel/docs/math/
 breadcrumb: 
 - title: Math
-url: /python/docs/math-module/
+url: /python/math-module/
 ---
 
 Here’s a clear comparison between `math.isinf(x)` and `math.isfinite(x)` in Python:
@@ -59,4 +59,10 @@ Here’s a clear comparison between `math.isinf(x)` and `math.isfinite(x)` in Py
 
 ---
 
+## Related Articles
 
+- [Python math Module Tutorial – Functions, Examples, and Usage](/python/math-module)
+
+## References
+
+[1] Python Software Foundation, “math — Mathematical functions,” Python Documentation. [Online]. Available: <https://docs.python.org/3/library/math.html>.

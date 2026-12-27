@@ -1,8 +1,8 @@
 ---
 layout: page
 title: "Python Lists: Index Method"
-description: Master Python data types with this comprehensive guide. Learn about numeric, string, boolean, and collection data types with examples, exercises, and tasks. Perfect for beginners and professionals to enhance their Python programming skills.
-keywords: Python data types, Python numeric types, Python string type, Python boolean type, Python collection types, Python data type examples, Python data type exercises, Python programming for beginners, learn Python data types, Python coding tasks
+description: "Master Python data types with this comprehensive guide. Learn about numeric, string, boolean, and collection data types with examples, exercises, and tasks. Perfect for beginners and professionals to enhance their Python programming skills."
+keywords: "Python data types, Python numeric types, Python string type, Python boolean type, Python collection types, Python data type examples, Python data type exercises, Python programming for beginners, learn Python data types, Python coding tasks"
 toc: toc/python.html
 course: python
 topic: lists
@@ -11,7 +11,7 @@ show_practice_progress: true
 show_mini_project: false
 breadcrumb: 
 - title: Lists
-url: /python/docs/lists/
+url: /python/lists/
 ---
 
 The `index()` method in Python is used with **lists** (and also works on tuples and strings) to **find the position of the first occurrence** of a given element.
@@ -94,3 +94,13 @@ This could help you highlight the task in the app or remove it after completion.
 ---
 
 - [List Index Method: Find the Index of an Element in a List](https://www.youtube.com/watch?v=thYJRk4huGE&list=PLKYRx0Ibk7Vi-CC7ik98qT0VKK0F7ikja&index=41)
+
+## Related Articles
+
+- [Deep Copy in Python – Explained with Examples and Comparison](/python/lists/deep-copy)
+- [Python Lists Tutorial for Beginners | Learn with Examples](/python/lists)
+- [Python List of Lists: Syntax, Examples & Real-World Use Cases for Beginners](/python/lists/list-of-lists-python)
+
+## References
+
+[1] Python Software Foundation, “Data Structures,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/datastructures.html>.

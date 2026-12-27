@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Multiple Choice Questions (MCQs) on Inheritance in Python – OOP Practice
-description: Boost your Python skills with these MCQs on Object-Oriented Programming and Inheritance. Ideal for beginners, students, and job seekers to test and strengthen their understanding of Python OOP concepts.
-keywords: Python inheritance MCQs, OOP MCQ Python, multiple choice questions Python inheritance, Python class and object quiz, object oriented programming Python MCQs, Python OOP practice test, Python inheritance quiz questions, Python interview questions OOP, Python MCQ with answers, inheritance concepts in Python
+title: "Multiple Choice Questions (MCQs) on Inheritance in Python – OOP Practice"
+description: "Boost your Python skills with these MCQs on Object-Oriented Programming and Inheritance. Ideal for beginners, students, and job seekers to test and strengthen their understanding of Python OOP concepts."
+keywords: "Python inheritance MCQs, OOP MCQ Python, multiple choice questions Python inheritance, Python class and object quiz, object oriented programming Python MCQs, Python OOP practice test, Python inheritance quiz questions, Python interview questions OOP, Python MCQ with answers, inheritance concepts in Python"
 author: Muhammad Yasir Bhutta
 toc: toc/python.html
 topic: "oop-inheritance"
@@ -10,8 +10,8 @@ course: "python"
 show_practice_progress: true
 show_mini_project: null
 show_toc: true
-prev: /python/docs/oop-inheritance/practice-and-progress/true-false-oop-inheritance.html
-next: /python/docs/oop-inheritance/practice-and-progress/find-fix-mistakes-oop-inheritance.html
+prev: /python/oop-inheritance/practice-and-progress/true-false-oop-inheritance
+next: /python/oop-inheritance/practice-and-progress/find-fix-mistakes-oop-inheritance
 ---
 
 
@@ -428,4 +428,14 @@ Hybrid inheritance is a combination of more than one type of inheritance, like m
 
 ## Related Resources
 
-- [Learn Inheritance in Python](https://yasirbhutta.github.io/python/docs/oop-inheritance.html)
+- [Learn Inheritance in Python](/python/oop-inheritance)
+
+## References
+
+[1] Python Software Foundation, “Classes,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/classes.html>.
+
+## Related Articles
+
+- [Python OOP Inheritance Coding Exercises for Beginners](/python/oop-inheritance/practice-and-progress/exercises-oop-inheritance)
+- [Fill in the Blanks – Python Inheritance Practice Questions](/python/oop-inheritance/practice-and-progress/fill-blanks-oop-inheritance)
+- [Find and Fix Mistakes – Python Inheritance Practice Questions.](/python/oop-inheritance/practice-and-progress/find-fix-mistakes-oop-inheritance)

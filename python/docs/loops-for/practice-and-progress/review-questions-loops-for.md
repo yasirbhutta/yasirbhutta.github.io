@@ -1,20 +1,20 @@
 ---
 layout: page
-title: Python for Loops Review Questions – Strengthen Your Looping Concepts
-description: Review your understanding of Python for loops with structured questions. Cover essential topics like iteration, range, nested loops, and loop control in Python programming.
-keywords: Python for loop review questions, Python loop practice, Python iteration review, beginner Python loops, Python loop control questions, review Python programming, Python range review, for loop coding concepts
+title: "Python for Loops Review Questions – Strengthen Your Looping Concepts"
+description: "Review your understanding of Python for loops with structured questions. Cover essential topics like iteration, range, nested loops, and loop control in Python programming."
+keywords: "Python for loop review questions, Python loop practice, Python iteration review, beginner Python loops, Python loop control questions, review Python programming, Python range review, for loop coding concepts"
 author: "Muhammad Yasir Bhutta"
 toc: toc/python.html
 course: "python"
 topic: "loops-for"
-prev: /python/docs/lists/practice-and-progress/mini-projects-lists.html
-next: /python/docs/functions.html
+prev: /python/lists/practice-and-progress/mini-projects-lists
+next: /python/functions
 show_practice_progress: true
 show_mini_project: null
 show_toc: true
 breadcrumb: 
 - title: loops-for
-url: /python/docs/loops-for/
+url: /python/loops-for/
 ---
 
 
@@ -119,3 +119,13 @@ List comprehensions provide a concise way to create lists by applying an express
 **Related resources**
 
 - [List Comprehensions](https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions)
+
+## Related Articles
+
+- [Python for Loop Exercises – Practice Iteration with Coding Tasks](/python/loops-for/practice-and-progress/exercises-loops-for)
+- [Python for Loops – Fill in the Blanks Exercises for Beginners](/python/loops-for/practice-and-progress/fill-blanks-loops-for)
+- [Find and Fix Mistakes – Python for Loops Debugging Practice](/python/loops-for/practice-and-progress/find-fix-mistakes-loops-for)
+
+## References
+
+[1] Python Software Foundation, “More Control Flow Tools,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/controlflow.html>.

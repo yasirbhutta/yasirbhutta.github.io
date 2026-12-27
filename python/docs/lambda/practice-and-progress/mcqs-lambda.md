@@ -1,14 +1,14 @@
 ---
 layout: page
-title: Python Lambda Functions MCQ Quiz - Test Your Knowledge with Practice Questions
-description: Challenge yourself with Python lambda functions multiple-choice questions (MCQs). Practice key concepts like syntax, usage with map/filter, and real-world applications.
-keywords: Python lambda MCQs, lambda function quiz, Python multiple-choice questions, lambda practice test, Python anonymous functions quiz, map filter reduce MCQs, Python functional programming quiz, lambda syntax questions, Python coding test, advanced lambda exercises, Python interview questions, lambda function examples, Python programming quiz, test Python skills, lambda debugging MCQs
+title: "Python Lambda Functions MCQ Quiz - Test Your Knowledge with Practice Questions"
+description: "Challenge yourself with Python lambda functions multiple-choice questions (MCQs). Practice key concepts like syntax, usage with map/filter, and real-world applications."
+keywords: "Python lambda MCQs, lambda function quiz, Python multiple-choice questions, lambda practice test, Python anonymous functions quiz, map filter reduce MCQs, Python functional programming quiz, lambda syntax questions, Python coding test, advanced lambda exercises, Python interview questions, lambda function examples, Python programming quiz, test Python skills, lambda debugging MCQs"
 author: Muhammad Yasir Bhutta
 toc: toc/python.html
 topic: "lambda"
 course: "python"
-prev: /python/docs/lambda/practice-and-progress/true-false-lambda.html
-next: /python/docs/lambda/practice-and-progress/find-fix-mistakes-lambda.html
+prev: /python/lambda/practice-and-progress/true-false-lambda
+next: /python/lambda/practice-and-progress/find-fix-mistakes-lambda
 mini_project: false
 ---
 
@@ -174,4 +174,14 @@ The first lambda `multiply` multiplies two numbers. The second lambda `mult` cal
 
 ## Related Resources
 
-- [Understanding Python Lambda Functions: A Comprehensive Guide](https://yasirbhutta.github.io/python/docs/lambda/)
+- [Understanding Python Lambda Functions: A Comprehensive Guide](/python/lambda)
+
+## References
+
+[1] Python Software Foundation, “More Control Flow Tools,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/controlflow.html>.
+
+## Related Articles
+
+- [Python Lambda Function Exercises - Practice Problems with Solutions](/python/lambda/practice-and-progress/exercises-lambda)
+- [Python Lambda Fill-in-the-Blank Exercises | Hands-On Practice Problems](/python/lambda/practice-and-progress/fill-blanks-lambda)
+- [Python Lambda Debugging Exercises - Find & Fix Mistakes in Lambda Functions](/python/lambda/practice-and-progress/find-fix-mistakes-lambda)

@@ -1,19 +1,19 @@
 ---
 layout: page
 title: "Python Input & Output: `input()` Function"
-description: Learn how to use Python's input() function effectively! Get user input, handle data types (int, float, string), add prompts, and validate input with practical examples.
-keywords: Python input function, Python user input, input() in Python, Python keyboard input, Python input examples, Python input string, Python input integer, Python input validation, Python input prompt, Python raw_input vs input, Python read user input, Python input conversion, Python input loop, Python input timeout, Python multiline input, Python input EOFError, Python input best practices, Python CLI input, Python input security, Python input stripping whitespace
+description: "Learn how to use Python's input() function effectively! Get user input, handle data types (int, float, string), add prompts, and validate input with practical examples."
+keywords: "Python input function, Python user input, input() in Python, Python keyboard input, Python input examples, Python input string, Python input integer, Python input validation, Python input prompt, Python raw_input vs input, Python read user input, Python input conversion, Python input loop, Python input timeout, Python multiline input, Python input EOFError, Python input best practices, Python CLI input, Python input security, Python input stripping whitespace"
 course: python
 topic: input-output
 show_toc: true
 toc: toc/python.html
 show_practice_progress: true
 show_mini_project: false
-prev: /python/docs/input-output/f-string.html
-next: /python/docs/data-types/type-casting.html
+prev: /python/input-output/f-string
+next: /python/data-types/type-casting
 breadcrumb: 
 - title: Input - Output
-url: /python/docs/input-output/
+url: /python/input-output/
 ---
 
 #### **What is `input()`?**  
@@ -62,3 +62,13 @@ print("In 5 years, you will be", age + 5)
 * **F-Strings in Python** – F-strings (formatted string literals) are a feature introduced in Python 3.6 that provide a concise and readable way to embed expressions inside string literals. 
   👉 [Learn more](/python/input-output/f-string)
 * [**Python `print` Function**](/python/input-output/print)
+
+## Related Articles
+
+- [Python 3.12 F-Strings: PEP 701 Enhancements and Examples](/python/input-output/f-string-enhancement)
+- [Python f-Strings with = and Format Specifiers (Debugging Made Easy)](/python/input-output/f-string-with-equal)
+- [Python Input & Output: F-Strings in Python](/python/input-output/f-string)
+
+## References
+
+[1] Python Software Foundation, “Input and Output,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/inputoutput.html>.

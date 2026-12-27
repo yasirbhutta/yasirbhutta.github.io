@@ -1,14 +1,14 @@
 ---
 layout: page
 title: "File Modes in Python: Explained"
-description: Learn how to read and write files in Python with beginner-friendly examples! This guide covers file modes (r, w, a, r+), real-world use cases (CSV, logs, configs), and best practices for handling text and binary files.
-keywords: Python file handling, read write files Python, file modes Python, open() function Python, with statement Python, read() write() Python, file operations Python, beginner Python file examples, text file CSV Python, binary files Python, file handling tutorial, Python I/O operations, file modes explained, Python readlines() writelines(), append file Python, exception handling files
+description: "Learn how to read and write files in Python with beginner-friendly examples! This guide covers file modes (r, w, a, r+), real-world use cases (CSV, logs, configs), and best practices for handling text and binary files."
+keywords: "File Modes in Python: Explained, Python files handling, Python tutorial"
 author: Muhammad Yasir Bhutta
 course: python
 topic: files-handling
 toc: toc/python.html
-prev: /python/docs/modules/numpy.html
-next: /python/docs/modules/scipy.html
+prev: /python/modules/numpy
+next: /python/modules/scipy
 breadcrumb: 
 - title: Python
 url: /python/
@@ -158,3 +158,12 @@ print(check_login("eve", "hacker123"))    # False
 ```
 
 Remember to always choose the right mode for your task to avoid accidentally losing data or getting errors!
+
+## Related Articles
+
+- [CSV Handling in Python](/python/files-handling/csv-handling)
+- [Reading and Writing Files in Python | Beginner's Guide](/python/files-handling/reading-writing-files)
+
+## References
+
+[1] Python Software Foundation, “Input and Output,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/inputoutput.html>.
