@@ -41,18 +41,6 @@ print(-7 // 2)  # Output: -4  (because -3.5 rounds down to -4)
    ```
    This tells us that we can form 14 full groups of 7 students.
 
-   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1602443888929206"
-     crossorigin="anonymous"></script>
-<ins class="adsbygoogle"
-     style="display:block; text-align:center;"
-     data-ad-layout="in-article"
-     data-ad-format="fluid"
-     data-ad-client="ca-pub-1602443888929206"
-     data-ad-slot="6296238623"></ins>
-<script>
-     (adsbygoogle = window.adsbygoogle || []).push({});
-</script>
-
 2. **Calculating Days from Hours:**  
    You have 50 hours and want to find out how many full days (24 hours) are in it.
    ```python
@@ -95,17 +83,4 @@ For example:
 - **For positive numbers**, it behaves like normal integer division.  
 - **For negative numbers**, it rounds down to the lower integer (more negative).  
 
-For detailed information on operators, see [Use of Operators in Python](../docs/operators.md)
-
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1602443888929206"
-     crossorigin="anonymous"></script>
-<!-- display square -->
-<ins class="adsbygoogle"
-     style="display:block"
-     data-ad-client="ca-pub-1602443888929206"
-     data-ad-slot="9845543342"
-     data-ad-format="auto"
-     data-full-width-responsive="true"></ins>
-<script>
-     (adsbygoogle = window.adsbygoogle || []).push({});
-</script>
+For detailed information on operators, see [Use of Operators in Python](/python/operators/)

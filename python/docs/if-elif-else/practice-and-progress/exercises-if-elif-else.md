@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Python if‑elif‑else Exercises – Practice Conditional Logic"
+title: "Python if-elif-else Exercises: Conditional Logic Practice"
 description: "Practice Python if‑elif‑else statements with beginner-friendly exercises. Strengthen your understanding of conditional logic, syntax, and control flow with hands-on coding problems."
 keywords: "Python if elif else exercises, Python conditional logic practice, if else statements Python, beginner Python exercises, Python control flow practice, Python decision making problems, Python conditionals coding tasks"
 ---

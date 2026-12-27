@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "SAP HCM Ad Hoc Query Guide | Step-by-Step Reporting Tutorial"
+title: "SAP HCM Ad Hoc Query: Step-by-Step Reporting Guide"
 description: "Learn how to use SAP HCM Ad Hoc Query for quick reporting. Step-by-step guide with TCodes, InfoSets, and export options—no ABAP required."
 keywords: "SAP HCM Ad Hoc Query, SAP Ad Hoc Query tutorial, SAP HCM reporting tool, SAP Ad Hoc Query step by step, SAP HCM InfoSets, SAP HCM reporting guide, SAP HR Ad Hoc Query, SAP transaction code S_PH0_48000510, SAP query reporting, Export Ad Hoc Query to Excel"
 author: Muhammad Yasir Bhutta

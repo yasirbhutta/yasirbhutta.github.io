@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Computer Hardware Basics: Components, Functions & Examples"
+title: "Computer Hardware Components: Types and Functions"
 description: Learn about essential computer hardware components (CPU, RAM, HDD, GPU) and their functions. Beginner-friendly guide with diagrams and examples.
 keywords: computer hardware basics, hardware components, CPU function, RAM vs ROM, types of storage devices, motherboard components, GPU explained, input and output devices, computer parts and functions, hardware for beginners, internal vs external hardware, computer peripherals, what is a hard drive, how does a CPU work, computer hardware guide
 ---

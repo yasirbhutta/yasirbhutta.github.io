@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "SAP Material Types Explained: ROH, HALB, FERT, NLAG & More for Effective Inventory Control"
+title: "SAP Material Types: ROH, HALB, FERT and NLAG Explained"
 description: "Explore common SAP Material Types such as ROH, HALB, FERT, NLAG, and more. Learn their use cases, control functions, and how to manage materials like consumables, IT equipment, packaging, and services effectively in SAP ERP."
 keywords: "SAP Material Types, SAP ROH HALB FERT, SAP NLAG meaning, SAP consumables, SAP inventory management, SAP ERP materials, SAP non-stock material, SAP material type list, SAP stock vs non-stock, SAP IT equipment material type, SAP material master views, SAP procurement types, SAP valuation class, SAP operating supplies"
 ---

@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "C++ Control Structures: Sequential, Conditional, and Iterative Programming Explained"
+title: "C++ Control Structures: Sequence, Selection and Loops"
 description: "Understand C++ control structures with simple examples of sequential execution, conditional statements, and loops for beginner-friendly programming logic."
 keywords: C++ control structures, sequential structure in C++, conditional statements in C++, iterative structure in C++, C++ if statements, C++ loops, C++ decision making, beginner C++ programming, C++ tutorial, control flow in C++
 ---

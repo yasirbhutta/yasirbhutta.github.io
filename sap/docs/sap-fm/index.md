@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "SAP FM (Funds Management) Complete Guide 2025 - Budgeting & Public Sector ERP"
+title: "SAP Funds Management (FM): Budgeting, Features and Setup"
 description: "Learn how SAP FM streamlines budget control, fund monitoring & compliance. Explore key features, implementation steps, and how it integrates with SAP FI for public sector & NGOs."
 keywords: "SAP FM, SAP Funds Management, SAP budgeting module, SAP public sector, SAP budget control, SAP FM integration, SAP commitment accounting, SAP FM vs FICO, SAP fund monitoring, SAP FM configuration, SAP government accounting, SAP FM reports, SAP budget execution, SAP FM training, SAP FM certification"
 author: Muhammad Yasir Bhutta

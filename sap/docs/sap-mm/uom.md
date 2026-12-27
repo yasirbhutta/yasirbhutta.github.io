@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Understanding Units of Measure (UoM) in SAP: Types, Examples & Usage"
+title: "SAP Units of Measure (UoM): Types and Examples"
 description: "Learn what measuring units in SAP are, including base, order, and sales units. See common UoM codes like PC, KG, L, and how they're used in SAP material management."
 keywords: "SAP unit of measure, SAP UoM types, SAP measuring unit list, base unit of measure in SAP, order unit SAP, SAP material master unit, SAP UoM examples, T006 SAP table, CUNI SAP transaction, alternative unit of measure SAP"
 author: Muhammad Yasir Bhutta
