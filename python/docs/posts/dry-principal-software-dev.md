@@ -3,14 +3,6 @@ layout: page
 title: "The DRY Principle in Software Development: Reduce Code Duplication"
 description: "Learn how the DRY (Don’t Repeat Yourself) principle helps reduce duplicated code and improve maintainability, with practical guidance and examples."
 keywords: "DRY principle, avoid code duplication, reusable code, software development principles, maintainable code"
-author: "Muhammad Yasir Bhutta"
-toc: toc/python.html
-topic: "strings"
-course: "python"
-show_toc: true
-breadcrumb: 
-- title: OOP in Python
-url: /python/docs/oop/
 ---
 
 ![DRY (Don’t Repeat Yourself) principle](https://res.cloudinary.com/da0pjikvw/image/upload/q_auto/f_auto/v1776400961/dry_pinciple_k2vntj.png)
