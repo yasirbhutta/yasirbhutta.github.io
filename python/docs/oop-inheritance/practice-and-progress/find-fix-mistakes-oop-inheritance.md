@@ -1,14 +1,14 @@
 ---
 layout: page
-title: Find and Fix Mistakes – Python Inheritance Practice Questions.
-description: Practice Python OOP inheritance by identifying and fixing common mistakes in code examples.
-keywords: python, oop, inheritance, practice questions, find and fix, error correction
+title: "Find and Fix Mistakes – Python Inheritance Practice Questions."
+description: "Practice Python OOP inheritance by identifying and fixing common mistakes in code examples."
+keywords: "python, oop, inheritance, practice questions, find and fix, error correction"
 author: Muhammad Yasir Bhutta.
 toc: toc/python.html
 topic: "oop-inheritance"
 course: "python"
-prev: /python/docs/oop-inheritance/practice-and-progress/true-false-oop-inheritance.html
-next: /python/docs/oop-inheritance/practice-and-progress/exercises-oop-inheritance.html
+prev: /python/oop-inheritance/practice-and-progress/true-false-oop-inheritance
+next: /python/oop-inheritance/practice-and-progress/exercises-oop-inheritance
 show_practice_progress: true
 show_mini_project: null
 show_toc: true
@@ -519,4 +519,14 @@ class MyClass(object):  # Inherit from the base class `object`
 
 ## Related Resources
 
-- [Learn Inheritance in Python](https://yasirbhutta.github.io/python/docs/oop-inheritance.html)
+- [Learn Inheritance in Python](/python/oop-inheritance)
+
+## References
+
+[1] Python Software Foundation, “Classes,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/classes.html>.
+
+## Related Articles
+
+- [Python OOP Inheritance Coding Exercises for Beginners](/python/oop-inheritance/practice-and-progress/exercises-oop-inheritance)
+- [Fill in the Blanks – Python Inheritance Practice Questions](/python/oop-inheritance/practice-and-progress/fill-blanks-oop-inheritance)
+- [Multiple Choice Questions (MCQs) on Inheritance in Python – OOP Practice](/python/oop-inheritance/practice-and-progress/mcqs-oop-inheritance)

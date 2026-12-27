@@ -1,14 +1,14 @@
 ---
 layout: page
 title: "Object-Oriented Programming in Python (OOP): Tutorial"
-description: Learn Python Object-Oriented Programming (OOP) with examples on classes, objects, inheritance, and polymorphism. Master Python OOP concepts for better coding practices.
-keywords: Python OOP, Python classes, Python objects, inheritance in Python, polymorphism Python, encapsulation Python, Python methods, Python attributes, object-oriented programming Python, Python OOP tutorial
+description: "Learn Python Object-Oriented Programming (OOP) with examples on classes, objects, inheritance, and polymorphism. Master Python OOP concepts for better coding practices."
+keywords: "Python OOP, Python classes, Python objects, inheritance in Python, polymorphism Python, encapsulation Python, Python methods, Python attributes, object-oriented programming Python, Python OOP tutorial"
 author: Muhammad Yasir Bhutta
 course: python
 topic: oop
 toc: toc/python.html
-prev: /python/docs/decorators.html
-next: /python/docs/classes.html
+prev: /python/decorators
+next: /python/classes/classes-objects
 breadcrumb: 
 - title: Python
 url: /python/
@@ -16,7 +16,7 @@ url: /python/
 
 ## Contents
 
-### [1. Start with the Basics](../classes.md)
+### [1. Start with the Basics](/python/classes/classes-objects/classes-objects)
 
 #### 1.1 Introduction to OOP
 
@@ -39,10 +39,10 @@ url: /python/
 
 ### 2. Core OOP Concepts
 
-#### [2.1 Inheritance](../oop-inheritance/)
-#### [2.2 Polymorphism](../oop-polymorphism/)
-#### [2.3 Encapsulation](../oop-encapsulation/)
-#### [2.4 Abstraction and Interfaces](../oop-abstraction/)
+#### [2.1 Inheritance](/python/oop-inheritance)
+#### [2.2 Polymorphism](/python/oop-polymorphism)
+#### [2.3 Encapsulation](/python/oop-encapsulation)
+#### [2.4 Abstraction and Interfaces](/python/oop-abstraction)
 
 ### 3. Advanced Topics
 
@@ -203,5 +203,14 @@ print(Student.is_adult(20))  # Output: True
 
 ## **See aslo**
 
-- [Programming Paradigms Explained | Procedural, OOP, Functional & Declarative](../../posts/programming-paradigms.md)
-  
+- [Programming Paradigms Explained | Procedural, OOP, Functional & Declarative](/python/posts/programming-paradigms)
+
+## Related Articles
+
+- [OOP Lab Exercise in Python: Build a Library Management System](/python/oop/lab-exercise1-oop-python)
+- [OOP Lab Exercise in Python | University Portal System](/python/oop/lab-exercise2-oop-python)
+- [What Does Protected Access Level Mean in Python?](/python/oop/protected)
+
+## References
+
+[1] Python Software Foundation, “The Python Tutorial,” Python Documentation. [Online]. Available: <https://docs.python.org/3/tutorial/>.

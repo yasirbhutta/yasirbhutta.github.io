@@ -1,20 +1,20 @@
 ---
 layout: page
 title: "Python While Loops: Fill in the Blanks Exercises"
-description: Improve your Python while loop skills with interactive fill-in-the-blanks exercises designed for beginners. Practice essential loop concepts and solidify your understanding.
-keywords: Python, while loops, fill in the blanks, Python exercises, beginner Python, programming practice, Python loops, coding drills, learn Python, interactive exercises
+description: "Improve your Python while loop skills with interactive fill-in-the-blanks exercises designed for beginners. Practice essential loop concepts and solidify your understanding."
+keywords: "Python, while loops, fill in the blanks, Python exercises, beginner Python, programming practice, Python loops, coding drills, learn Python, interactive exercises"
 author: "Muhammad Yasir Bhutta"
 toc: toc/python.html
 topic: "loops-while"
 course: "python"
-prev: /python/docs/loops-while/practice-and-progress/true-false-loops-while.html
-next: /python/docs/loops-while/practice-and-progress/mcqs-loops-while.html
+prev: /python/loops-while/practice-and-progress/true-false-loops-while
+next: /python/loops-while/practice-and-progress/mcqs-loops-while
 show_practice_progress: true
 show_mini_project: null
 show_toc: true
 breadcrumb: 
 - title: loops-while
-url: /python/docs/loops-while/
+url: /python/loops-while/
 ---
 
 
@@ -99,3 +99,13 @@ The loop condition is evaluated at the start of each iteration; if False, the lo
 </details>
 
 **Difficulty:** medium
+
+## Related Articles
+
+- [Python While Loop Exercises: Practice & Master Loops](/python/loops-while/practice-and-progress/exercises-loops-while)
+- [Python While Loops: Find & Fix Mistakes | Debugging Practice](/python/loops-while/practice-and-progress/find-fix-mistakes-loops-while)
+- [Python While Loops: MCQs for Practice](/python/loops-while/practice-and-progress/mcqs-loops-while)
+
+## References
+
+[1] Python Software Foundation, “More Control Flow Tools,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/controlflow.html>.

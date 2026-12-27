@@ -1,8 +1,8 @@
 ---
 layout: page
 title: "Python Comparison Chaining Explained (0 < amount < balance) with Examples"
-description: Learn Python comparison chaining with simple examples. Understand how expressions like 0 < amount < balance work, including evaluation steps, short-circuiting, and benefits for beginners.
-keywords: python comparison chaining, python chained comparisons, 0 less than amount less than balance python, python logical operators, python and operator vs chaining, python tutorial for beginners, python conditions examples, comparison operators python, python short circuit evaluation, python boolean expressions, learn python basics, python if condition tutorial
+description: "Learn Python comparison chaining with simple examples. Understand how expressions like 0 < amount < balance work, including evaluation steps, short-circuiting, and benefits for beginners."
+keywords: "python comparison chaining, python chained comparisons, 0 less than amount less than balance python, python logical operators, python and operator vs chaining, python tutorial for beginners, python conditions examples, comparison operators python, python short circuit evaluation, python boolean expressions, learn python basics, python if condition tutorial"
 toc: toc/python.html
 author: Muhammad Yasir Bhutta
 course: python
@@ -12,7 +12,7 @@ show_practice_progress: true
 show_mini_project: false
 breadcrumb: 
 - title: Operators
-url: /python/docs/operators/
+url: /python/operators/
 ---
 
 ---
@@ -130,3 +130,11 @@ This is equivalent to:
 ```
 
 ---
+
+## Related Articles
+
+- [Python Operators Explained with Examples | Arithmetic, Logical, Comparison & More](/python/operators)
+
+## References
+
+[1] Python Software Foundation, “Expressions,” Python Language Reference. [Online]. Available: <https://docs.python.org/3/reference/expressions.html>.

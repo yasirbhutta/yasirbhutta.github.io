@@ -1,13 +1,13 @@
 ---
 layout: page
-title: Python Exercises for Beginners - Classes and Objects
-description: Practice Python programming with beginner-friendly exercises on classes and objects. Learn to define attributes, methods, and create objects with step-by-step tasks.
-keywords: "book, checked, out, title, author, year, ischeckedout, prints"
+title: "Python Exercises for Beginners - Classes and Objects"
+description: "Practice Python programming with beginner-friendly exercises on classes and objects. Learn to define attributes, methods, and create objects with step-by-step tasks."
+keywords: "Python Exercises for Beginners - Classes and Objects, Python practice and progress, Python practice exercises, Python tutorial"
 toc: toc/python.html
 topic: "classes"
 course: "python"
-prev: /python/docs/classes/practice-and-progress/find-fix-mistakes-classes.html
-next: /python/docs/classes/practice-and-progress/mini-projects-classes.html
+prev: /python/classes/classes-objects/practice-and-progress/find-fix-mistakes-classes
+next: /python/classes/classes-objects/practice-and-progress/mini-projects-classes
 ---
 
 ### 🧠 **Exercise: Create a `Book` Class**
@@ -59,3 +59,13 @@ Book was not checked out.
 ```
 
 ---
+
+## Related Articles
+
+- [Python Classes Fill-in-the-Blanks Practice.](/python/classes/classes-objects/practice-and-progress/fill-blanks-classes)
+- [Find and Fix Mistakes in Python Classes - Common Errors Explained.](/python/classes/classes-objects/practice-and-progress/find-fix-mistakes-classes)
+- [Python Classes MCQs - Test Your Knowledge of Object-Oriented Programming.](/python/classes/classes-objects/practice-and-progress/mcqs-classes)
+
+## References
+
+[1] Python Software Foundation, “Classes,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/classes.html>.

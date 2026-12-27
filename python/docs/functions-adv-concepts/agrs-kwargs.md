@@ -1,19 +1,19 @@
 ---
 layout: page
 title: "*args and **kwargs in Python – Beginner’s Guide with Examples and Coding Tasks"
-description: Master the use of *args and **kwargs in Python functions with this beginner-friendly guide. Learn how to handle arbitrary positional and keyword arguments, combine them, and apply unpacking with practical examples and coding exercises. Perfect for students and new Python programmers.
-keywords: Python *args, Python **kwargs, Python function arguments, arbitrary arguments Python, Python function examples, Python unpacking, beginner Python functions, Python coding tasks, learn Python functions, Python programming
+description: "Master the use of *args and **kwargs in Python functions with this beginner-friendly guide. Learn how to handle arbitrary positional and keyword arguments, combine them, and apply unpacking with practical examples and coding exercises. Perfect for students and new Python programmers."
+keywords: "Python *args, Python **kwargs, Python function arguments, arbitrary arguments Python, Python function examples, Python unpacking, beginner Python functions, Python coding tasks, learn Python functions, Python programming"
 course: python
 topic: args-kwargs
 show_toc: true
 toc: toc/python.html
 show_practice_progress: null
 show_mini_project: null
-prev: /python/docs/local-global/
-next: /python/docs/lambda/
+prev: /python/local-global/
+next: /python/lambda/
 breadcrumb: 
 - title: Functions
-url: /python/docs/functions
+url: /python/functions
 ---
 
 ## Table of Contents
@@ -172,3 +172,10 @@ Based on the \*args and \*\*kwargs overview from the page you shared, here are *
 
 - [📝 Multiple-Choice Questions (MCQs)](/python/functions-adv-concepts/practice-and-progress/mcqs-args-kwargs)
 
+## Related Articles
+
+- [Advance Function Concepts](/python/functions-adv-concepts)
+
+## References
+
+[1] Python Software Foundation, “More Control Flow Tools,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/controlflow.html>.

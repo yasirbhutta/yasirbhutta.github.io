@@ -1,20 +1,20 @@
 ---
 layout: page
-title: Find and Fix Mistakes in Python Strings – Practice with Common String Errors
-description: Improve your Python skills by identifying and correcting common string mistakes. Practice string operations, formatting, and debugging techniques with hands-on examples.
-keywords: Python string errors, find and fix string mistakes Python, Python string debugging, common Python string mistakes, string formatting Python, Python practice strings, fix string issues Python, Python string operations exercises
+title: "Find and Fix Mistakes in Python Strings – Practice with Common String Errors"
+description: "Improve your Python skills by identifying and correcting common string mistakes. Practice string operations, formatting, and debugging techniques with hands-on examples."
+keywords: "Python string errors, find and fix string mistakes Python, Python string debugging, common Python string mistakes, string formatting Python, Python practice strings, fix string issues Python, Python string operations exercises"
 author: "Muhammad Yasir Bhutta"
 toc: toc/python.html
 topic: "strings"
 course: "python"
-prev: "/python/docs/strings/practice-and-progress/fill-blanks-strings.html"
-next: "/python/docs/strings/practice-and-progress/find-fix-mistakes-strings.html"
+prev: "/python/strings/practice-and-progress/fill-blanks-strings"
+next: "/python/strings/practice-and-progress/find-fix-mistakes-strings"
 show_practice_progress: true
 show_mini_project: null
 show_toc: true
 breadcrumb: 
 - title: Strings
-url: /python/docs/strings/
+url: /python/strings/
 ---
 
 
@@ -253,3 +253,13 @@ print("Division result: %.2f" % (x / y))  # Shows 2 decimal places
 </details>
 
 **Difficulty:** easy
+
+## Related Articles
+
+- [Learn Python String Methods & Formatting with Coding Exercises.](/python/strings/practice-and-progress/exercises-strings)
+- [Python Strings Fill in the Blanks – Practice Exercises for Beginners](/python/strings/practice-and-progress/fill-blanks-strings)
+- [Learn Python String Methods & Formatting with MCQs.](/python/strings/practice-and-progress/mcqs-strings)
+
+## References
+
+[1] Python Software Foundation, “Built-in Types,” Python Documentation. [Online]. Available: <https://docs.python.org/3/library/stdtypes.html>.

@@ -1,11 +1,11 @@
 ---
 layout: page
 title: "Deep Copy in Python – Explained with Examples and Comparison"
-description: Learn what a deep copy is in Python, how it differs from a shallow copy, and when to use it. Includes simple explanations, beginner-friendly code examples, and use cases for nested lists and dictionaries.
-keywords: deep copy in Python, Python deepcopy example, copy module Python, shallow vs deep copy Python, Python copy nested objects, deep copy dictionary Python, Python deep copy tutorial, beginner Python copy examples, deepcopy vs copy Python
+description: "Learn what a deep copy is in Python, how it differs from a shallow copy, and when to use it. Includes simple explanations, beginner-friendly code examples, and use cases for nested lists and dictionaries."
+keywords: "deep copy in Python, Python deepcopy example, copy module Python, shallow vs deep copy Python, Python copy nested objects, deep copy dictionary Python, Python deep copy tutorial, beginner Python copy examples, deepcopy vs copy Python"
 toc: toc/python.html
-prev: /python/docs/dss.html
-next: /python/docs/lists/lists-basics.html
+prev: /python/dss
+next: /python/lists/lists-basics
 course: python
 topic: lists
 show_toc: true
@@ -13,7 +13,7 @@ show_practice_progress: true
 show_mini_project: false
 breadcrumb: 
 - title: Lists
-url: /python/docs/lists/
+url: /python/lists/
 ---
 
 ## Table of Contents
@@ -106,4 +106,12 @@ print("Deep Copy:", deep)     # {'a': [100, 2]}
 * **What is a Shallow Copy** – In Python, a **shallow copy** is a new object that is a **copy of the original object**, but it **does not create copies of nested objects** (objects inside objects).
   👉 [Learn more](/python/lists/swallow-copy)
 
+## Related Articles
 
+- [Python Lists: Index Method](/python/lists/index-method)
+- [Python Lists Tutorial for Beginners | Learn with Examples](/python/lists)
+- [Python List of Lists: Syntax, Examples & Real-World Use Cases for Beginners](/python/lists/list-of-lists-python)
+
+## References
+
+[1] Python Software Foundation, “Data Structures,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/datastructures.html>.

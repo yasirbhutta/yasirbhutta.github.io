@@ -1,20 +1,20 @@
 ---
 layout: page
-title: Python Tuples MCQs – Multiple Choice Questions for Practice
-description: Boost your Python skills with multiple choice questions on tuples. These beginner-friendly MCQs cover syntax, properties, and usage of tuples in Python programming.
-keywords: Python tuples MCQs, Python tuple quiz, tuple multiple choice questions, Python tuple practice, beginner Python MCQ, tuple in Python test, immutable data types Python, Python tuple basics quiz
+title: "Python Tuples MCQs – Multiple Choice Questions for Practice"
+description: "Boost your Python skills with multiple choice questions on tuples. These beginner-friendly MCQs cover syntax, properties, and usage of tuples in Python programming."
+keywords: "Python tuples MCQs, Python tuple quiz, tuple multiple choice questions, Python tuple practice, beginner Python MCQ, tuple in Python test, immutable data types Python, Python tuple basics quiz"
 author: "Muhammad Yasir Bhutta"
 toc: toc/python.html
 topic: "tuples"
 course: "python"
-prev: "/python/docs/tuples/practice-and-progress/fill-blanks-tuples.html"
-next: "/python/docs/tuples/practice-and-progress/find-fix-mistakes-tuples.html"
+prev: "/python/tuples/practice-and-progress/fill-blanks-tuples"
+next: "/python/tuples/practice-and-progress/find-fix-mistakes-tuples"
 show_practice_progress: true
 show_mini_project: null
 show_toc: true
 breadcrumb: 
 - title: tuples
-url: /python/docs/tuples/
+url: /python/tuples/
 ---
 
 
@@ -494,3 +494,13 @@ Tuples compare element by element. At index 2, 3 < 1 is False.
 </details>
 
 **Difficulty:** hard
+
+## Related Articles
+
+- [Python Tuples Exercises – Practice Questions for Beginners](/python/tuples/practice-and-progress/exercises-tuples)
+- [Python Tuples – Fill in the Blanks Exercises for Beginners](/python/tuples/practice-and-progress/fill-blanks-tuples)
+- [Find and Fix Mistakes – Python Tuples Practice for Beginners](/python/tuples/practice-and-progress/find-fix-mistakes-tuples)
+
+## References
+
+[1] Python Software Foundation, “Data Structures,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/datastructures.html>.

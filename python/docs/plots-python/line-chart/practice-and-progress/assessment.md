@@ -1,3 +1,9 @@
+---
+layout: page
+title: "Python Line Charts Assessment: Review and Check Your Skills"
+description: "Practice Line Charts with focused Python questions and exercises. Review key concepts, test your understanding, and build confidence through hands-on tasks."
+keywords: "Python Line Charts Assessment: Review and Check Your Skills, Python practice and progress, Python review questions, Python data visualization"
+---
 
 
 ## 15. Assessment and Recap
@@ -54,3 +60,13 @@ Assessment answer key
 13 questions
 
 Reveal answer key
+
+## Related Articles
+
+- [Python Line Chart Guided Practice: Analyze Monthly Temperatures](/python/plots-python/line-chart/practice-and-progress/guided-practice)
+- [Python Line Chart Hands-On Practice: Modify and Customize Plots](/python/plots-python/line-chart/practice-and-progress/hands-on-practice)
+- [Python Line Charts MCQs: Test Your Knowledge](/python/plots-python/line-chart/practice-and-progress/mcqs)
+
+## References
+
+[1] Matplotlib, “User Guide,” [Online]. Available: <https://matplotlib.org/stable/users/index.html>.

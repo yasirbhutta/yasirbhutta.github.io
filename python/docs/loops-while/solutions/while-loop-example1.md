@@ -1,8 +1,8 @@
 ---
 layout: page
 title: "Python while loop example: Sum of given numbers till the number entered is zero"
-description: Master Python data types with this comprehensive guide. Learn about numeric, string, boolean, and collection data types with examples, exercises, and tasks. Perfect for beginners and professionals to enhance their Python programming skills.
-keywords: Python data types, Python numeric types, Python string type, Python boolean type, Python collection types, Python data type examples, Python data type exercises, Python programming for beginners, learn Python data types, Python coding tasks
+description: "Master Python data types with this comprehensive guide. Learn about numeric, string, boolean, and collection data types with examples, exercises, and tasks. Perfect for beginners and professionals to enhance their Python programming skills."
+keywords: "Python data types, Python numeric types, Python string type, Python boolean type, Python collection types, Python data type examples, Python data type exercises, Python programming for beginners, learn Python data types, Python coding tasks"
 toc: toc/python.html
 ---
 
@@ -22,5 +22,10 @@ This video explains how to find the sum of given numbers until the user enters z
 * ✔️ The user is then prompted to enter another number \[[01:00](http://www.youtube.com/watch?v=xvg69k1Fldc&t=60)\].
 * ✔️ Once the user enters zero, the loop terminates, and the program prints the final sum of all entered numbers \[[01:49](http://www.youtube.com/watch?v=xvg69k1Fldc&t=109)\].
 
+## Related Articles
 
+- [Python While Loop Exercise - Age and Input Validation | Code Example](/python/loops-while/solutions/py-ce-wl-001)
 
+## References
+
+[1] Python Software Foundation, “Classes,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/classes.html>.

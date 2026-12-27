@@ -1,8 +1,8 @@
 ---
 layout: page
 title: "Python Control Flow Statements: Match Statement (Python 3.10+)"
-description: Learn Python's match-case statement introduced in Python 3.10. Explore structural pattern matching with examples, syntax, and practical use cases for cleaner and efficient code.
-keywords: Python match statement, structural pattern matching, Python pattern match, match case Python, Python conditional statements, Python 3.10 features, pattern matching examples, match case tutorial
+description: "Learn Python's match-case statement introduced in Python 3.10. Explore structural pattern matching with examples, syntax, and practical use cases for cleaner and efficient code."
+keywords: "Python match statement, structural pattern matching, Python pattern match, match case Python, Python conditional statements, Python 3.10 features, pattern matching examples, match case tutorial"
 author: Muhammad Yasir Bhutta
 course: python
 topic: match-statement
@@ -10,11 +10,11 @@ show_toc: true
 toc: toc/python.html
 show_practice_progress: true
 show_mini_project: null
-prev: /python/docs/control-flow/
-next: /python/docs/loop-control-statements/
+prev: /python/control-flow/
+next: /python/loop-control-statements/
 breadcrumb: 
 - title: Control Flow
-url: /python/docs/control-flow/
+url: /python/control-flow/
 ---
 
 ## **What is Structural Pattern Matching?**  
@@ -135,15 +135,25 @@ match day:
     case _:
         print("Invalid day.")
 ```
-for more details, [Say Goodbye to Long If-Elif Chains with Python's Match Case](../../posts/match-case.md)
+for more details, [Say Goodbye to Long If-Elif Chains with Python's Match Case](/python/posts/match-case)
 
 ## 📘 **Related Topics**
 
 * **Python FOR Loops** – A `for` loop in Python is a programming statement that repeats a block of code a fixed number of times.
-  👉 [Learn more](../loops-for/)
+  👉 [Learn more](/python/loops-for)
 * **Python while Loops** – A `while` loop in python is a control flow statement that repeatedly executes a block of code until a specified condition is met.
-  👉 [Learn more](../loops-while/)
+  👉 [Learn more](/python/loops-while)
 * **Python Loop Control Statements** – Learn about Break, Continue & Pass. 
-  👉 [Learn more](../loop-control-statements/)
+  👉 [Learn more](/python/loop-control-statements)
 * **Python else Clause in Loops** – In Python, the `else` clause can be used with loops (`for` and `while`).
-  👉 [Learn more](../else-clauses-on-loops/)
+  👉 [Learn more](/python/else-clauses-on-loops)
+
+## Related Articles
+
+- [Python Performance](/python/best-practices)
+- [Python List, Set and Dict Comprehensions](/python/comprehensions)
+- [Data Visualization in Python](/python/data-visualization)
+
+## References
+
+[1] Python Software Foundation, “More Control Flow Tools,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/controlflow.html>.

@@ -1,20 +1,20 @@
 ---
 layout: page
 title: "Python While Loops: True/False Questions for Practice"
-description: Test your Python while loop knowledge with true or false questions. Practice beginner, intermediate, and advanced concepts including conditions, iteration, and control statements like break and else.
-keywords: Python, while loops, true false questions, Python practice, programming, coding, Python exercises, loops, control flow, break statement, else in loops
+description: "Test your Python while loop knowledge with true or false questions. Practice beginner, intermediate, and advanced concepts including conditions, iteration, and control statements like break and else."
+keywords: "Python, while loops, true false questions, Python practice, programming, coding, Python exercises, loops, control flow, break statement, else in loops"
 author: "Muhammad Yasir Bhutta"
 toc: toc/python.html
 topic: "loops-while"
 course: "python"
-prev: /python/docs/loops-while/
-next: /python/docs/loops-while/practice-and-progress/fill-blanks-loops-while.html
+prev: /python/loops-while/
+next: /python/loops-while/practice-and-progress/fill-blanks-loops-while
 show_practice_progress: true
 show_mini_project: null
 show_toc: true
 breadcrumb: 
 - title: loops-while
-url: /python/docs/loops-while/
+url: /python/loops-while/
 ---
 
 
@@ -115,3 +115,13 @@ The `else` clause is optional and only used when needed.
 </details>
 
 **Difficulty:** medium
+
+## Related Articles
+
+- [Python While Loop Exercises: Practice & Master Loops](/python/loops-while/practice-and-progress/exercises-loops-while)
+- [Python While Loops: Fill in the Blanks Exercises](/python/loops-while/practice-and-progress/fill-blanks-loops-while)
+- [Python While Loops: Find & Fix Mistakes | Debugging Practice](/python/loops-while/practice-and-progress/find-fix-mistakes-loops-while)
+
+## References
+
+[1] Python Software Foundation, “More Control Flow Tools,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/controlflow.html>.

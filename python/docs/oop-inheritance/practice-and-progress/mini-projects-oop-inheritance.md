@@ -2,15 +2,15 @@
 layout: page
 title: "🧠 Mini Project: School Management System."
 description: "Reinforce your Python OOP inheritance knowledge with review questions designed to test your grasp of single, multiple, and multilevel inheritance. Ideal for students and beginners."
-keywords: Python OOP review questions, Python inheritance quiz, object-oriented programming questions, Python class inheritance test, OOP MCQs Python, Python inheritance assessment, beginner Python OOP questions, review Python OOP concepts
+keywords: "Python OOP review questions, Python inheritance quiz, object-oriented programming questions, Python class inheritance test, OOP MCQs Python, Python inheritance assessment, beginner Python OOP questions, review Python OOP concepts"
 toc: toc/python.html
 topic: "oop-inheritance"
 course: "python"
 show_practice_progress: true
 show_mini_project: null
 show_toc: true
-prev: /python/docs/oop-inheritance/practice-and-progress/fill-blanks-oop-inheritance.html
-next: /python/docs/oop-inheritance/practice-and-progress/mcqs-oop-inheritance.html
+prev: /python/oop-inheritance/practice-and-progress/fill-blanks-oop-inheritance
+next: /python/oop-inheritance/practice-and-progress/mcqs-oop-inheritance
 ---
 
 ## 📌 Objective:
@@ -56,4 +56,14 @@ Build a simple School Management System that models **students**, **teachers**, 
 - Polymorphism (optional)
 
 ## Related resources:
-- [Inheritance in Python - Beginner's Guide with Examples](/python/docs/oop-inheritance.html)
+- [Inheritance in Python - Beginner's Guide with Examples](/python/oop-inheritance)
+
+## References
+
+[1] Python Software Foundation, “Classes,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/classes.html>.
+
+## Related Articles
+
+- [Python OOP Inheritance Coding Exercises for Beginners](/python/oop-inheritance/practice-and-progress/exercises-oop-inheritance)
+- [Fill in the Blanks – Python Inheritance Practice Questions](/python/oop-inheritance/practice-and-progress/fill-blanks-oop-inheritance)
+- [Find and Fix Mistakes – Python Inheritance Practice Questions.](/python/oop-inheritance/practice-and-progress/find-fix-mistakes-oop-inheritance)

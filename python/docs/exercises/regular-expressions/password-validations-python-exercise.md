@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Python Exercise for Regular Expressions: Password Validator Program
-description: Objective: Write a Python program that asks the user to enter a password and checks whether it is valid based on the following rules: 1. The password...
-keywords: password, least, one, contain, search
+title: "Python Exercise for Regular Expressions: Password Validator Program"
+description: "Code Challenge: Allow the user to keep trying until they enter a valid password."
+keywords: "Python Exercise for Regular Expressions: Password Validator Program, Python regular expressions, Python tutorial"
 ---
 # Python Exercise for Regular Expressions: Password Validator Program
 
@@ -109,4 +109,11 @@ For more python exercises, see [Python Exercises](/python/exercises)
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
 
+## Related Articles
 
+- [Top Python Exercises for Beginners to Practice and Improve Coding Skills](/python/exercises)
+- [Regular Expressions in Python: Coding Exercises](/python/exercises/regular-expressions-python)
+
+## References
+
+[1] Python Software Foundation, “re — Regular expression operations,” Python Documentation. [Online]. Available: <https://docs.python.org/3/library/re.html>.

@@ -2,7 +2,7 @@
 layout: page
 title: "Python Data Visualization - Practice and Progress"
 description: "Practice Python data visualization with Matplotlib through line chart exercises, guided learning, MCQs, output prediction, and hands-on tasks for beginners."
-keywords: Python data visualization, Matplotlib practice, Python line chart exercises, data plotting practice, Python visualization tutorial, beginner Python charts, Matplotlib exercises, Python plotting practice
+keywords: "Python data visualization, Matplotlib practice, Python line chart exercises, data plotting practice, Python visualization tutorial, beginner Python charts, Matplotlib exercises, Python plotting practice"
 ---
 
 ## Contents
@@ -25,4 +25,12 @@ Practice `line chart` using `matplotlib`.
 | [Output-Prediction](/plots-python/line-chart/practice-and-progress/output-prediction.md) | Understand code behavior. |
 | [Practice Exercises](/plots-python/line-chart/practice-and-progress/practice-exercises.md) | Create charts using new datasets. |
 
+## Related Articles
 
+- [Python Performance](/python/best-practices)
+- [Python List, Set and Dict Comprehensions](/python/comprehensions)
+- [Data Visualization in Python](/python/data-visualization)
+
+## References
+
+[1] Matplotlib, “User Guide,” [Online]. Available: <https://matplotlib.org/stable/users/index.html>.

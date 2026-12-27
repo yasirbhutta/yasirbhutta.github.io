@@ -1,16 +1,16 @@
 ---
 layout: page
-title: Python Dictionary Methods – Beginner-Friendly Guide with Examples
-description: Discover the most important Python dictionary methods with clear explanations and real-world examples. Learn how to use get, keys, values, items, update, pop, setdefault, copy, and more to master dictionary operations in Python. Perfect for beginners and students.
-keywords: Python dictionary methods, Python dictionaries tutorial, Python get method, Python update dictionary, Python pop method, Python setdefault, Python copy dictionary, beginner Python dictionaries, Python dictionary examples, learn Python dictionaries
+title: "Python Dictionary Methods – Beginner-Friendly Guide with Examples"
+description: "Discover the most important Python dictionary methods with clear explanations and real-world examples. Learn how to use get, keys, values, items, update, pop, setdefault, copy, and more to master dictionary operations in Python. Perfect for beginners and students."
+keywords: "Python dictionary methods, Python dictionaries tutorial, Python get method, Python update dictionary, Python pop method, Python setdefault, Python copy dictionary, beginner Python dictionaries, Python dictionary examples, learn Python dictionaries"
 course: python
 topic: dictionaries
 toc: toc/python.html
 show_toc: true
 show_practice_progress: true
 show_mini_project: false
-prev: /python/docs/dictionaries/dict-basics.md
-next: /python/docs/list-comprehension/
+prev: /python/dictionaries/dict-basics.md
+next: /python/list-comprehension/
 breadcrumb: 
 - title: Python
 url: /python/
@@ -235,3 +235,12 @@ Search for 'Alice': 123-456-7890
 ```
 
 ---
+
+## Related Articles
+
+- [Introduction to Python Dictionaries – Concepts, Usage, and Examples](/python/dictionaries/dict-basics)
+- [Python Dictionaries Tutorial – Create, Access, and Manipulate Dictionary Data](/python/dictionaries)
+
+## References
+
+[1] Python Software Foundation, “Data Structures,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/datastructures.html>.

@@ -1,20 +1,20 @@
 ---
 layout: page
-title: Python Dictionaries Debugging – Find and Fix Mistakes Exercises for Beginners
-description: Improve your Python skills by finding and fixing common mistakes in dictionary code. Practice debugging key-value operations, dictionary methods, and data manipulation with beginner-friendly exercises and solutions. Ideal for students and Python learners.
-keywords: Python dictionaries debugging, find and fix mistakes Python dictionaries, Python dictionary exercises, Python dictionary errors, debug Python dictionaries, Python programming practice, beginner Python dictionaries, Python coding challenges, Python data structures, Python interview questions
+title: "Python Dictionaries Debugging – Find and Fix Mistakes Exercises for Beginners"
+description: "Improve your Python skills by finding and fixing common mistakes in dictionary code. Practice debugging key-value operations, dictionary methods, and data manipulation with beginner-friendly exercises and solutions. Ideal for students and Python learners."
+keywords: "Python dictionaries debugging, find and fix mistakes Python dictionaries, Python dictionary exercises, Python dictionary errors, debug Python dictionaries, Python programming practice, beginner Python dictionaries, Python coding challenges, Python data structures, Python interview questions"
 author: "Muhammad Yasir Bhutta"
 toc: toc/python.html
 topic: "dictionaries"
 course: "python"
-prev: "/python/docs/dictionaries/practice-and-progress/fill-blanks-dictionaries.html"
-next: "/python/docs/dictionaries/practice-and-progress/find-fix-mistakes-dictionaries.html"
+prev: "/python/dictionaries/practice-and-progress/fill-blanks-dictionaries"
+next: "/python/dictionaries/practice-and-progress/find-fix-mistakes-dictionaries"
 show_practice_progress: true
 show_mini_project: null
 show_toc: true
 breadcrumb: 
 - title: Dictionaries
-url: /python/docs/dictionaries/
+url: /python/dictionaries/
 ---
 
 
@@ -149,3 +149,13 @@ for key, value in my_dict.items():
 </details>
 
 **Difficulty:** easy
+
+## Related Articles
+
+- [Python Dictionaries Exercises – Practice Problems and Solutions for Beginners](/python/dictionaries/practice-and-progress/exercises-dictionaries)
+- [Python Dictionaries Fill in the Blanks – Interactive Exercises for Beginners](/python/dictionaries/practice-and-progress/fill-blanks-dictionaries)
+- [Python Dictionaries MCQs – Multiple Choice Questions for Practice and Learning](/python/dictionaries/practice-and-progress/mcqs-dictionaries)
+
+## References
+
+[1] Python Software Foundation, “Data Structures,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/datastructures.html>.

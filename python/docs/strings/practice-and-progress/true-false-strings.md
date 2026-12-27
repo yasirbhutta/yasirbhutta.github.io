@@ -1,20 +1,20 @@
 ---
 layout: page
 title: "Python Strings: True or False Practice Questions with Answers"
-description: Test your understanding of Python strings with true or false questions. Strengthen your concepts on string methods, formatting, and operations through quick evaluations and instant answers.
-keywords: Python string quiz, true or false Python strings, Python string practice questions, string methods Python, Python string exercises, Python string MCQs, test Python string knowledge, Python strings true false quiz
+description: "Test your understanding of Python strings with true or false questions. Strengthen your concepts on string methods, formatting, and operations through quick evaluations and instant answers."
+keywords: "Python string quiz, true or false Python strings, Python string practice questions, string methods Python, Python string exercises, Python string MCQs, test Python string knowledge, Python strings true false quiz"
 author: "Muhammad Yasir Bhutta"
 toc: toc/python.html
 topic: "strings"
 course: "python"
-prev: /python/docs/strings/
-next: /python/docs/strings/practice-and-progress/fill-blanks-strings.html
+prev: /python/strings/
+next: /python/strings/practice-and-progress/fill-blanks-strings
 show_practice_progress: true
 show_mini_project: null
 show_toc: true
 breadcrumb: 
 - title: Strings
-url: /python/docs/strings/
+url: /python/strings/
 ---
 
 
@@ -342,4 +342,14 @@ When the separator is missing, `partition()` returns (original_string, '', '').
 
 ## Related Resources
 
-- [Learn String Methods & Formatting](https://yasirbhutta.github.io/python/docs/strings.html)
+- [Learn String Methods & Formatting](/python/strings)
+
+## References
+
+[1] Python Software Foundation, “Built-in Types,” Python Documentation. [Online]. Available: <https://docs.python.org/3/library/stdtypes.html>.
+
+## Related Articles
+
+- [Learn Python String Methods & Formatting with Coding Exercises.](/python/strings/practice-and-progress/exercises-strings)
+- [Python Strings Fill in the Blanks – Practice Exercises for Beginners](/python/strings/practice-and-progress/fill-blanks-strings)
+- [Find and Fix Mistakes in Python Strings – Practice with Common String Errors](/python/strings/practice-and-progress/find-fix-mistakes-strings)

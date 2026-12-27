@@ -2,18 +2,18 @@
 layout: page
 title: "Python Sets Tutorial – Create, Use, and Perform Set Operations with Examples"
 description: "Learn Python sets with this comprehensive tutorial. Discover how to create sets, perform set operations, remove duplicates, and solve real-world problems with practical examples and tasks. Perfect for beginners and students to master Python set concepts."
-keywords: Python sets tutorial, Python set operations, create sets in Python, remove duplicates Python, Python set examples, Python set tasks, Python set methods, Python programming for beginners, learn Python sets, Python collection types
+keywords: "Python sets tutorial, Python set operations, create sets in Python, remove duplicates Python, Python set examples, Python set tasks, Python set methods, Python programming for beginners, learn Python sets, Python collection types"
 course: python
 topic: sets
 show_toc: true
 toc: toc/python.html
 show_practice_progress: true
 show_mini_project: false
-prev: /python/docs/else-clauses-on-loops/
-next: /python/docs/dictionaries/
+prev: /python/else-clauses-on-loops/
+next: /python/dictionaries/
 breadcrumb: 
 - title: Sets
-url: /python/docs/sets/
+url: /python/sets/
 ---
 
 ## Table of Contents
@@ -241,3 +241,13 @@ Prime Numbers: {2, 3, 5, 7}
 Union: {2, 3, 4, 5, 6, 7, 8, 10}
 Intersection: {2}
 ```
+
+## Related Articles
+
+- [Python Performance](/python/best-practices)
+- [Python List, Set and Dict Comprehensions](/python/comprehensions)
+- [Data Visualization in Python](/python/data-visualization)
+
+## References
+
+[1] Python Software Foundation, “Data Structures,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/datastructures.html>.

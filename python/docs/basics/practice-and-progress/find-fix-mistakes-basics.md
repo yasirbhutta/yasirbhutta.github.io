@@ -2,7 +2,7 @@
 layout: page
 title: "Python Basics: Find and Fix Mistakes"
 description: "Sharpen your Python basics by identifying and fixing common coding errors. Perfect for beginners to enhance problem-solving skills and reinforce programming fundamentals."
-keywords: "print, file, error, hello, code, name, task, world"
+keywords: "Python Basics: Find and Fix Mistakes, Python practice and progress, Python review questions, Python tutorial"
 toc: toc/python.html
 course: python
 topic: basics
@@ -11,7 +11,7 @@ show_practice_progress: true
 show_mini_project: false
 breadcrumb: 
 - title: Basics
-url: /python/docs/basics/
+url: /python/basics/
 ---
 
 ## Question 1: Fix the Parenthesis Error
@@ -98,3 +98,13 @@ with open("output.txt", "w") as file:
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+
+## Related Articles
+
+- [Python Basics: Coding Exercises](/python/basics/practice-and-progress/coding-exercises-basics)
+- [Python Basics: Fill in the Blanks](/python/basics/practice-and-progress/fill-blanks-basics)
+- [Python Basics MCQs: Test Your Knowledge](/python/basics/practice-and-progress/mcqs-basics)
+
+## References
+
+[1] Python Software Foundation, “An Informal Introduction to Python,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/introduction.html>.

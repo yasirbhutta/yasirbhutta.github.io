@@ -1,8 +1,8 @@
 ---
 layout: page
 title: "How to Load CSV, Excel, JSON, SQL, and More into Pandas DataFrame – Complete Guide"
-description: Learn how to load various data formats like CSV, Excel, JSON, SQL databases, HTML tables, APIs, Google Sheets, and more into a Pandas DataFrame using Python. Step-by-step guide with examples.
-keywords: pandas python, load csv pandas, read excel pandas, json to dataframe, sql to pandas, html table pandas, api data pandas, google sheets pandas, zip file pandas, clipboard data pandas, sample datasets python, mysql to dataframe
+description: "Learn how to load various data formats like CSV, Excel, JSON, SQL databases, HTML tables, APIs, Google Sheets, and more into a Pandas DataFrame using Python. Step-by-step guide with examples."
+keywords: "pandas python, load csv pandas, read excel pandas, json to dataframe, sql to pandas, html table pandas, api data pandas, google sheets pandas, zip file pandas, clipboard data pandas, sample datasets python, mysql to dataframe"
 ---
 
 ## Table of Contents
@@ -327,3 +327,13 @@ df = pd.read_sql(sql, connection_string)
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+
+## Related Articles
+
+- [Data Alignment in Pandas: How Pandas Handles Index Matching & Operations](/python/pandas/data-alignment-in-pandas)
+- [loc vs iloc in Pandas: Key Differences and When to Use Each](/python/pandas/difference-between-iloc-loc)
+- [Python Pandas Module Guide – Functions, Examples & Usage](/python/pandas)
+
+## References
+
+[1] pandas, “User Guide,” [Online]. Available: <https://pandas.pydata.org/docs/user_guide/>.

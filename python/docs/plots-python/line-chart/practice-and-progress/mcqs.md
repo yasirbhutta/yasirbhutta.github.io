@@ -1,3 +1,9 @@
+---
+layout: page
+title: "Python Line Charts MCQs: Test Your Knowledge"
+description: "Practice Line Charts with focused Python questions and exercises. Review key concepts, test your understanding, and build confidence through hands-on tasks."
+keywords: "Python Line Charts MCQs: Test Your Knowledge, Python practice and progress, Python quiz questions, Python data visualization"
+---
 ### A. Multiple-Choice Questions (5)
 
 Select the correct answer for each question.
@@ -51,3 +57,13 @@ B. Area Chart
 C. Bar Chart
 
 D. Scatter Plot
+
+## Related Articles
+
+- [Python Line Charts Assessment: Review and Check Your Skills](/python/plots-python/line-chart/practice-and-progress/assessment)
+- [Python Line Chart Guided Practice: Analyze Monthly Temperatures](/python/plots-python/line-chart/practice-and-progress/guided-practice)
+- [Python Line Chart Hands-On Practice: Modify and Customize Plots](/python/plots-python/line-chart/practice-and-progress/hands-on-practice)
+
+## References
+
+[1] Matplotlib, “User Guide,” [Online]. Available: <https://matplotlib.org/stable/users/index.html>.

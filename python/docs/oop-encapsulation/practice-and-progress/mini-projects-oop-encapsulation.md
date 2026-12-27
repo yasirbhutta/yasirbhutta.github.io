@@ -2,15 +2,15 @@
 layout: page
 title: "🧠 Mini Projects on Python Encapsulation – Apply OOP Concepts in Real Code"
 description: "Explore hands-on mini projects focused on encapsulation in Python. Apply object-oriented programming concepts like private attributes, access modifiers, and method control through practical coding challenges and real-world examples."
-keywords: python encapsulation, mini projects python, oop mini projects, python project-based learning, python encapsulation practice, object-oriented programming, python private variables, python access modifiers, python classes, python coding projects, python oop challenges, yasirbhutta
+keywords: "python encapsulation, mini projects python, oop mini projects, python project-based learning, python encapsulation practice, object-oriented programming, python private variables, python access modifiers, python classes, python coding projects, python oop challenges, yasirbhutta"
 toc: toc/python.html
 topic: "oop-encapsulation"
 course: "python"
 show_practice_progress: true
 show_mini_project: null
 show_toc: true
-prev: /python/docs/oop-encapsulation/practice-and-progress/exercises-oop-encapsulation.html
-next: /python/docs/oop-encapsulation/practice-and-progress/review-questions-oop-encapsulation.html
+prev: /python/oop-encapsulation/practice-and-progress/exercises-oop-encapsulation
+next: /python/oop-encapsulation/practice-and-progress/review-questions-oop-encapsulation
 ---
 
 ### **Project: Bank Account Manager with Encapsulation**  
@@ -119,3 +119,13 @@ Transactions: ['Deposited $50', 'Withdrew $30']
 - Add a `transfer(to_account, amount)` method that validates balances before transferring.  
 
 ---
+
+## Related Articles
+
+- [Python Encapsulation Exercises – Practice Object-Oriented Programming (OOP)](/python/oop-encapsulation/practice-and-progress/exercises-oop-encapsulation)
+- [Python Encapsulation Fill-in-the-Blanks Quiz – Practice OOP Concepts](/python/oop-encapsulation/practice-and-progress/fill-blanks-oop-encapsulation)
+- [Fix & Find Mistakes in Python Encapsulation – OOP Debugging Practice](/python/oop-encapsulation/practice-and-progress/find-fix-mistakes-oop-encapsulation)
+
+## References
+
+[1] Python Software Foundation, “Classes,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/classes.html>.

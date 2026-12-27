@@ -2,7 +2,7 @@
 layout: page
 title: "OOP Lab Exercise in Python | Abstract Class Problem Statement"
 description: "Learn abstraction in Python with a practical example using abstract classes and methods. Understand how to design classes for shapes like Rectangle and Circle."
-keywords: Python abstraction, abstract class in Python, OOP abstraction, Python ABC, abstract methods, Python inheritance, object oriented programming Python
+keywords: "Python abstraction, abstract class in Python, OOP abstraction, Python ABC, abstract methods, Python inheritance, object oriented programming Python"
 ---
 
 Design a Python program to demonstrate the concept of **Abstraction** using abstract classes and methods.
@@ -66,4 +66,13 @@ After completing this practical exam, students will be able to:
 
 Abstraction helps in hiding implementation details and showing only essential features to the user. ([gyata.ai][1])
 
-[1]: https://yasirbhutta.github.io/python/docs/oop-abstraction/ "OOP Abstraction | Learn with Yasir"
+[1]: /python/oop-abstraction "OOP Abstraction | Learn with Yasir"
+
+## Related Articles
+
+- [Concept of Abstract Base Classes (ABC) and Abstract Methods](/python/oop-abstraction/abc-class)
+- [Abstraction and Interfaces in Python OOP for Beginners](/python/oop-abstraction)
+
+## References
+
+[1] Python Software Foundation, “Classes,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/classes.html>.

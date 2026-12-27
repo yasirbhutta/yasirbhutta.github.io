@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Common Python Class Attribute Mistakes and How to Fix Them
-description: Sure! Let's consider another example to illustrate the misuse of class attributes and the correct approach. This time, we'll create a `Library` class...
-keywords: books, library, self, class, name
+title: "Common Python Class Attribute Mistakes and How to Fix Them"
+description: "Learn why mutable class attributes can be shared across Python objects and how to use instance attributes correctly, with a practical Library class example."
+keywords: "Python class attribute mistakes, class vs instance attributes, mutable class attributes, Python OOP examples, shared list bug"
 ---
 # Common Python Class Attribute Mistakes and How to Fix Them
 

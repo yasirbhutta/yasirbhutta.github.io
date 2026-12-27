@@ -1,17 +1,17 @@
 ---
 layout: page
 title: "Python Polymorphism Explained – Types & Examples (OOP Guide)"
-description: Learn polymorphism in Python OOP with practical examples. Understand method overriding, duck typing, and operator overloading for flexible and reusable code.
-keywords: Python polymorphism, polymorphism in OOP, method overriding Python, duck typing Python, operator overloading Python, Python OOP concepts, polymorphism examples, Python inheritance vs polymorphism, dynamic polymorphism Python, Python method overloading
+description: "Learn polymorphism in Python OOP with practical examples. Understand method overriding, duck typing, and operator overloading for flexible and reusable code."
+keywords: "Python polymorphism, polymorphism in OOP, method overriding Python, duck typing Python, operator overloading Python, Python OOP concepts, polymorphism examples, Python inheritance vs polymorphism, dynamic polymorphism Python, Python method overloading"
 author: Muhammad Yasir Bhutta
 course: python
 topic: oop-polymorphism
 toc: toc/python.html
-prev: /python/docs/oop-inheritance/
-next: /python/docs/oop-encapsulation/
+prev: /python/oop-inheritance/
+next: /python/oop-encapsulation/
 breadcrumb: 
 - title: OOP in Python
-url: /python/docs/oop/
+url: /python/oop/
 ---
 
 ## Table of Contents
@@ -333,6 +333,16 @@ print(fixed.calculate_interest())    # 70.0
 ## 📘 **Related Topics**
 
 * **Python OOP Basics** – Learn how to create and use classes in Python with practical examples. Master constructors, methods, attributes, and OOP principles for efficient coding.
-  - 👉 [Learn more](../classes.md)
+  - 👉 [Learn more](/python/classes/classes-objects/classes-objects)
 * **Python Inheritance** - Learn Python OOP inheritance with Beginner's examples! Understand parent & child classes, method overriding, `super()`, and multilevel inheritance.
-  - 👉 [Learn more](../oop-inheritance/)
+  - 👉 [Learn more](/python/oop-inheritance)
+
+## Related Articles
+
+- [Python Performance](/python/best-practices)
+- [Python List, Set and Dict Comprehensions](/python/comprehensions)
+- [Data Visualization in Python](/python/data-visualization)
+
+## References
+
+[1] Python Software Foundation, “Classes,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/classes.html>.

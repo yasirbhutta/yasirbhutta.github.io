@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Python Project: IoT Sensor Data Analysis and Anomaly Detection using Machine Learning
-description: Project Title: IoT Sensor Data Analysis and Anomaly Detection using Machine Learning Project Domain / Category: Internet of Things (IoT) / Data Analyt...
-keywords: data, anomaly, sensor, model, detection
+title: "Python Project: IoT Sensor Data Analysis and Anomaly Detection using Machine Learning"
+description: "Project Domain / Category: Internet of Things (IoT) / Data Analytics / Machine Learning"
+keywords: "Python Project IoT Sensor Data Analysis and Anomaly Detection using Machine Learning, Python projects, Python tutorial"
 ---
 # Python Project: IoT Sensor Data Analysis and Anomaly Detection using Machine Learning
 
@@ -63,3 +63,13 @@ These datasets include temperature, humidity, light, and other environmental rea
 ---
 
 This project allows you to apply machine learning to IoT sensor data for real-time analysis and anomaly detection. It’s a practical project that has real-world applications in industries like manufacturing, smart homes, and environmental monitoring.
+
+## Related Articles
+
+- [Python Project: Movie Ratings Analysis and Insights for a Streaming Service](/python/projects/python-project1)
+- [Python Project: Customer Sales Analysis for a Retail Company](/python/projects/python-project2)
+- [Python Project: Network Intrusion Detection System using Machine Learning](/python/projects/python-project4)
+
+## References
+
+[1] Python Software Foundation, “The Python Tutorial,” Python Documentation. [Online]. Available: <https://docs.python.org/3/tutorial/>.

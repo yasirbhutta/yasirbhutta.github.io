@@ -1,8 +1,8 @@
 ---
 layout: page
 title: "Python Sigmoid Function | Definition & Code Examples"
-description: Learn what the sigmoid function is in Python, how it works in machine learning and statistics, and see easy code examples using Python. Perfect for beginners.
-keywords: Python sigmoid function, sigmoid function Python examples, sigmoid activation function, Python statistics sigmoid, machine learning sigmoid, logistic function in Python
+description: "Learn what the sigmoid function is in Python, how it works in machine learning and statistics, and see easy code examples using Python. Perfect for beginners."
+keywords: "Python sigmoid function, sigmoid function Python examples, sigmoid activation function, Python statistics sigmoid, machine learning sigmoid, logistic function in Python"
 author: Muhammad Yasir Bhutta
 ---
 
@@ -269,3 +269,12 @@ plt.show()
 
 ## 📘 **Related Topics**
 
+## Related Articles
+
+- [Introduction to Confusion Matrix in Python | Classification Evaluation](/python/statistics/confusion-matrix)
+- [Python Statistics and Machine Learning: Regression and Classification Lessons](/python/statistics)
+- [Logistic Regression in Python | Learn Logistic Regression with Examples](/python/statistics/logistic-regression)
+
+## References
+
+[1] Python Software Foundation, “statistics — Mathematical statistics functions,” Python Documentation. [Online]. Available: <https://docs.python.org/3/library/statistics.html>.

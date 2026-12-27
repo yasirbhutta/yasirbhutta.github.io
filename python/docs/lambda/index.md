@@ -1,19 +1,19 @@
 ---
 layout: page
 title: "Understanding Python Lambda Functions: A Comprehensive Guide | Python for Beginners"
-description: Learn how to use Python lambda functions with this detailed guide. Discover syntax, examples, and use cases to enhance your programming skills.
-keywords: Python lambda functions, lambda function tutorial, Python programming, lambda function examples, Python syntax, functional programming in Python,Python for Beginners, python tutorial for beginners
+description: "Learn how to use Python lambda functions with this detailed guide. Discover syntax, examples, and use cases to enhance your programming skills."
+keywords: "Python lambda functions, lambda function tutorial, Python programming, lambda function examples, Python syntax, functional programming in Python,Python for Beginners, python tutorial for beginners"
 toc: toc/python.html
 course: python
 topic: "lambda"
-prev: /python/docs/functions-adv-concepts/agrs-kwargs.html
-next: /python/docs/built-in-functions/map.html
+prev: /python/functions-adv-concepts/agrs-kwargs
+next: /python/built-in-functions/map
 show_toc: true
 show_practice_progress: true
 show_mini_project: false
 breadcrumb: 
 - title: Lambda
-url: /python/docs/lambda/
+url: /python/lambda/
 ---
 
 ## Table of Contents
@@ -156,5 +156,14 @@ Create a lambda function to compute the cube of a number.
 Create a lambda function to compute the average of two numbers.  
 
 **Input**: `10, 20`  
-**Expected Output**: `15.0` 
+**Expected Output**: `15.0`
 
+## Related Articles
+
+- [Python Performance](/python/best-practices)
+- [Python List, Set and Dict Comprehensions](/python/comprehensions)
+- [Data Visualization in Python](/python/data-visualization)
+
+## References
+
+[1] Python Software Foundation, “More Control Flow Tools,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/controlflow.html>.

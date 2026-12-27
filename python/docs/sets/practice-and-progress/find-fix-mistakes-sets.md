@@ -1,20 +1,20 @@
 ---
 layout: page
-title: Python Sets Debugging – Find and Fix Mistakes Exercises for Beginners
-description: Improve your Python skills by finding and fixing common mistakes in sets code. Practice debugging set operations, membership, and manipulation with beginner-friendly exercises and solutions.
-keywords: Python sets debugging, find and fix mistakes Python sets, Python sets exercises, Python set errors, Python set practice, debug Python sets, Python programming exercises, beginner Python sets, Python set
+title: "Python Sets Debugging – Find and Fix Mistakes Exercises for Beginners"
+description: "Improve your Python skills by finding and fixing common mistakes in sets code. Practice debugging set operations, membership, and manipulation with beginner-friendly exercises and solutions."
+keywords: "Python sets debugging, find and fix mistakes Python sets, Python sets exercises, Python set errors, Python set practice, debug Python sets, Python programming exercises, beginner Python sets, Python set"
 author: "Muhammad Yasir Bhutta"
 toc: toc/python.html
 topic: "sets"
 course: "python"
-prev: "/python/docs/sets/practice-and-progress/fill-blanks-sets.html"
-next: "/python/docs/sets/practice-and-progress/find-fix-mistakes-sets.html"
+prev: "/python/sets/practice-and-progress/fill-blanks-sets"
+next: "/python/sets/practice-and-progress/find-fix-mistakes-sets"
 show_practice_progress: true
 show_mini_project: null
 show_toc: true
 breadcrumb: 
 - title: Sets
-url: /python/docs/sets/
+url: /python/sets/
 ---
 
 
@@ -188,3 +188,13 @@ unique_squares = set(x**2 for x in numbers)
 </details>
 
 **Difficulty:** medium
+
+## Related Articles
+
+- [Python Sets Exercises – Practice Problems and Solutions for Beginners](/python/sets/practice-and-progress/exercises-sets)
+- [Python Sets Fill in the Blanks – Interactive Exercises for Beginners](/python/sets/practice-and-progress/fill-blanks-sets)
+- [Python Sets MCQs – Multiple Choice Questions for Practice and Learning](/python/sets/practice-and-progress/mcqs-sets)
+
+## References
+
+[1] Python Software Foundation, “Data Structures,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/datastructures.html>.

@@ -1,8 +1,8 @@
 ---
 layout: page
 title: "Python filter() Function - Complete Guide with Examples & Real-World Uses"
-description: Learn how to use Python's filter() function with clear syntax, beginner examples, and real-life use cases. Master filtering lists, dictionaries, and more efficiently!
-keywords: Python filter function, filter() in Python, Python list filtering, lambda with filter, Python data filtering examples, how to use filter() Python, Python filter list by condition, real-world Python filter examples, Python functional programming, filter vs list comprehension
+description: "Learn how to use Python's filter() function with clear syntax, beginner examples, and real-life use cases. Master filtering lists, dictionaries, and more efficiently!"
+keywords: "Python filter function, filter() in Python, Python list filtering, lambda with filter, Python data filtering examples, how to use filter() Python, Python filter list by condition, real-world Python filter examples, Python functional programming, filter vs list comprehension"
 author: Muhammad Yasir Bhutta
 course: python
 topic: built-in-functions
@@ -139,3 +139,13 @@ Choose based on readability and performance needs - `filter()` can be more memor
 ## 📘 **Related Topics**
 
 - [Python Built-in Functions](/python/built-in-functions)
+
+## Related Articles
+
+- [Python Built-in Functions – Complete Guide with Examples, MCQs, and Practice](/python/built-in-functions)
+- [Python map() Function Explained – Syntax, Usage & Real-Life Examples](/python/built-in-functions/map)
+- [Python zip() Function: Syntax, Usage & Practical Examples for Beginners](/python/built-in-functions/zip)
+
+## References
+
+[1] Python Software Foundation, “More Control Flow Tools,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/controlflow.html>.

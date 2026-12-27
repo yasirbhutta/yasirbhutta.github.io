@@ -1,17 +1,17 @@
 ---
 layout: page
 title: "Python Dictionaries Quiz – Test Your Knowledge with Interactive Questions"
-description: Assess your understanding of Python dictionaries with this interactive online quiz. Practice key concepts like key-value pairs, dictionary methods, and data manipulation to improve your Python programming skills. Ideal for beginners and students preparing for exams or interviews.
-keywords: Python dictionaries quiz, Python dictionary questions, Python dictionary methods, Python key-value pairs, Python programming quiz, Python dictionary exercises, beginner Python quiz, interactive Python quiz, Python coding practice, Python interview questions
+description: "Assess your understanding of Python dictionaries with this interactive online quiz. Practice key concepts like key-value pairs, dictionary methods, and data manipulation to improve your Python programming skills. Ideal for beginners and students preparing for exams or interviews."
+keywords: "Python dictionaries quiz, Python dictionary questions, Python dictionary methods, Python key-value pairs, Python programming quiz, Python dictionary exercises, beginner Python quiz, interactive Python quiz, Python coding practice, Python interview questions"
 author: "Muhammad Yasir Bhutta"
 toc: toc/python.html
 topic: "dictionaries"
 course: "python"
-prev: "/python/docs/dictionaries/practice-and-progress/exercises-dictionaries.html"
-next: "/python/docs/dictionaries/practice-and-progress/review-questions-dictionaries.html"
+prev: "/python/dictionaries/practice-and-progress/exercises-dictionaries"
+next: "/python/dictionaries/practice-and-progress/review-questions-dictionaries"
 breadcrumb: 
 - title: Dictionaries
-url: /python/docs/dictionaries/
+url: /python/dictionaries/
 ---
 
 To learn more about using the `while loop` statement in Python, please visit **[Control Flow Statements: while loop](/python/dictionaries)
@@ -30,3 +30,13 @@ To learn more about using the `while loop` statement in Python, please visit **[
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+
+## Related Articles
+
+- [Python Dictionaries Exercises – Practice Problems and Solutions for Beginners](/python/dictionaries/practice-and-progress/exercises-dictionaries)
+- [Python Dictionaries Fill in the Blanks – Interactive Exercises for Beginners](/python/dictionaries/practice-and-progress/fill-blanks-dictionaries)
+- [Python Dictionaries Debugging – Find and Fix Mistakes Exercises for Beginners](/python/dictionaries/practice-and-progress/find-fix-mistakes-dictionaries)
+
+## References
+
+[1] Python Software Foundation, “Data Structures,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/datastructures.html>.

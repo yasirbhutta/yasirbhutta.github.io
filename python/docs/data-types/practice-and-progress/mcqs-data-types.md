@@ -219,3 +219,13 @@ print(record)
 19. A  20. D  21. A  22. B  23. A  24. B  25. B
 
 </details>
+
+## Related Articles
+
+- [Python Data Types Exercises: Practice with Built-In Types](/python/data-types/practice-and-progress/exercises-data-types)
+- [Python Data Types Fill-in-the-Blanks Practice](/python/data-types/practice-and-progress/fill-blanks-data-types)
+- [Python Data Types Debugging Exercises: Find and Fix Mistakes](/python/data-types/practice-and-progress/find-fix-mistakes-data-types)
+
+## References
+
+[1] Python Software Foundation, “Built-in Types,” Python Documentation. [Online]. Available: <https://docs.python.org/3/library/stdtypes.html>.

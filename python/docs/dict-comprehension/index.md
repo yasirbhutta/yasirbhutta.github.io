@@ -2,7 +2,7 @@
 layout: page
 title: "Python Dictionary Comprehensions: Syntax and Examples"
 description: "Learn Python dictionary comprehension syntax and how to create dictionaries from iterables, with optional conditions and clear examples."
-keywords: Python dictionary comprehension, dictionary comprehension syntax, create dictionaries in Python, Python dict comprehension examples, comprehension with condition
+keywords: "Python dictionary comprehension, dictionary comprehension syntax, create dictionaries in Python, Python dict comprehension examples, comprehension with condition"
 ---
 
 ## Dict Comprehension
@@ -72,3 +72,13 @@ b. [x for x in list if x % 2 == 0]2
 c. [x2 for x in list if x % 2 != 0]
 d. [x for x in list if x % 2 != 0]**2
 Answer: a
+
+## Related Articles
+
+- [Python Performance](/python/best-practices)
+- [Python List, Set and Dict Comprehensions](/python/comprehensions)
+- [Data Visualization in Python](/python/data-visualization)
+
+## References
+
+[1] Python Software Foundation, “Data Structures,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/datastructures.html>.

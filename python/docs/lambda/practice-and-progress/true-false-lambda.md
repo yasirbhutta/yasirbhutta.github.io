@@ -1,12 +1,12 @@
 ---
 layout: page
 title: "Python Lambda Functions: True/False Conditions with Examples | Practice Guide"
-description: Learn how to use Python lambda functions for boolean checks (True/False) with practical examples. Master conditions like even numbers, palindromes, and list filtering for efficient coding.
-keywords: Python lambda functions, True False conditions Python, lambda function examples, boolean checks in Python, Python filter with lambda, lambda for even numbers, check palindrome with lambda, Python one-line conditionals, higher-order functions Python, Python coding practice, lambda function exercises, Python boolean logic, lambda if else Python, Python conditional expressions, lambda function tricks
+description: "Learn how to use Python lambda functions for boolean checks (True/False) with practical examples. Master conditions like even numbers, palindromes, and list filtering for efficient coding."
+keywords: "Python lambda functions, True False conditions Python, lambda function examples, boolean checks in Python, Python filter with lambda, lambda for even numbers, check palindrome with lambda, Python one-line conditionals, higher-order functions Python, Python coding practice, lambda function exercises, Python boolean logic, lambda if else Python, Python conditional expressions, lambda function tricks"
 topic: "lambda"
 course: "python"
-prev: /python/docs/lambda/
-next: /python/docs/lambda/practice-and-progress/mcqs-lambda.html
+prev: /python/lambda/
+next: /python/lambda/practice-and-progress/mcqs-lambda
 mini_project: false
 ---
 
@@ -95,4 +95,14 @@ A lambda function can return any type of result — numeric, string, list, or ev
 
 ## Related Resources
 
-- [Understanding Python Lambda Functions: A Comprehensive Guide](https://yasirbhutta.github.io/python/docs/lambda/)
+- [Understanding Python Lambda Functions: A Comprehensive Guide](/python/lambda)
+
+## References
+
+[1] Python Software Foundation, “More Control Flow Tools,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/controlflow.html>.
+
+## Related Articles
+
+- [Python Lambda Function Exercises - Practice Problems with Solutions](/python/lambda/practice-and-progress/exercises-lambda)
+- [Python Lambda Fill-in-the-Blank Exercises | Hands-On Practice Problems](/python/lambda/practice-and-progress/fill-blanks-lambda)
+- [Python Lambda Debugging Exercises - Find & Fix Mistakes in Lambda Functions](/python/lambda/practice-and-progress/find-fix-mistakes-lambda)

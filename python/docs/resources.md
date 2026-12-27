@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Python Resources — Books, Websites, Tutorials
+title: "Python Resources — Books, Websites, Tutorials"
 description: "Comprehensive Python learning resources for beginners and intermediate learners: books, tutorials, video courses, examples, and exercises to master Python programming and build projects."
 keywords: "Python resources, learn Python, Python tutorials, Python books, Python exercises, Python examples, Python projects, beginner Python, intermediate Python"
 toc: toc/python.html
@@ -36,3 +36,13 @@ toc: toc/python.html
 
 - [Beginners Guide and Download - python docs](https://wiki.python.org/moin/BeginnersGuide/NonProgrammers)
 - [Books, Websites, Tutorials (non-interactive) - python wiki](https://wiki.python.org/moin/BeginnersGuide/Programmers)
+
+## Related Articles
+
+- [Python Performance](/python/best-practices)
+- [Python List, Set and Dict Comprehensions](/python/comprehensions)
+- [Data Visualization in Python](/python/data-visualization)
+
+## References
+
+[1] Python Software Foundation, “The Python Tutorial,” Python Documentation. [Online]. Available: <https://docs.python.org/3/tutorial/>.

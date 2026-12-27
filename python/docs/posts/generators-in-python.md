@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Python Generators: A Beginner's Guide to Memory-Efficient Iteration
-description: - Python Generator Quiz - Test your knowledge In the world of Python programming, efficiency often goes hand-in-hand with effective resource managemen...
-keywords: python, generator, generators, data, memory
+title: "Python Generators: A Beginner’s Guide to Memory-Efficient Iteration"
+description: "Learn how generator functions, `yield`, and generator expressions produce values on demand. Explore practical examples of memory-efficient iteration in Python."
+keywords: "Python generators, generator function, yield in Python, generator expressions, lazy iteration, memory-efficient Python"
 ---
 # Python Generators: A Beginner's Guide to Memory-Efficient Iteration
 

@@ -1,20 +1,20 @@
 ---
 layout: page
 title: "Python Strings Fill in the Blanks – Practice Exercises for Beginners"
-description: Practice Python string concepts with engaging fill-in-the-blank exercises. Improve your understanding of string methods, formatting, and manipulation through interactive questions with answers.
-keywords: Python string fill in the blanks, Python strings practice exercises, string methods Python quiz, Python string manipulation practice, Python beginner exercises, learn Python strings, string formatting fill in the blanks, Python programming practice
+description: "Practice Python string concepts with engaging fill-in-the-blank exercises. Improve your understanding of string methods, formatting, and manipulation through interactive questions with answers."
+keywords: "Python string fill in the blanks, Python strings practice exercises, string methods Python quiz, Python string manipulation practice, Python beginner exercises, learn Python strings, string formatting fill in the blanks, Python programming practice"
 author: "Muhammad Yasir Bhutta"
 toc: toc/python.html
 topic: "strings"
 course: "python"
-prev: /python/docs/strings/practice-and-progress/true-false-strings.html
-next: /python/docs/strings/practice-and-progress/mcqs-strings.html
+prev: /python/strings/practice-and-progress/true-false-strings
+next: /python/strings/practice-and-progress/mcqs-strings
 show_practice_progress: true
 show_mini_project: null
 show_toc: true
 breadcrumb: 
 - title: Strings
-url: /python/docs/strings/
+url: /python/strings/
 ---
 
 
@@ -262,4 +262,14 @@ If the `find()` method does not locate the specified substring, it returns -1, i
 
 ## Related Resources
 
-- [Learn String Methods & Formatting](https://yasirbhutta.github.io/python/docs/strings.html)
+- [Learn String Methods & Formatting](/python/strings)
+
+## References
+
+[1] Python Software Foundation, “Built-in Types,” Python Documentation. [Online]. Available: <https://docs.python.org/3/library/stdtypes.html>.
+
+## Related Articles
+
+- [Learn Python String Methods & Formatting with Coding Exercises.](/python/strings/practice-and-progress/exercises-strings)
+- [Find and Fix Mistakes in Python Strings – Practice with Common String Errors](/python/strings/practice-and-progress/find-fix-mistakes-strings)
+- [Learn Python String Methods & Formatting with MCQs.](/python/strings/practice-and-progress/mcqs-strings)

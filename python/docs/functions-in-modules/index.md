@@ -1,8 +1,8 @@
 ---
 layout: page
 title: "Functions in Python Modules : A Beginner's Guide | Python for Beginners"
-description: Learn how to define and use functions inside Python modules. This guide covers creating a module, importing it, and organizing your Python code for better reusability and clarity.
-keywords: Python modules, Python functions, custom modules in Python, import module Python, how to use functions in modules, Python programming, Python beginner guide, reusable Python code, Python for Beginners, python tutorial for beginners
+description: "Learn how to define and use functions inside Python modules. This guide covers creating a module, importing it, and organizing your Python code for better reusability and clarity."
+keywords: "Python modules, Python functions, custom modules in Python, import module Python, how to use functions in modules, Python programming, Python beginner guide, reusable Python code, Python for Beginners, python tutorial for beginners"
 toc: toc/python.html
 course: python
 topic: "lambda"
@@ -267,4 +267,10 @@ Hello, Alice!
 
 ✅ **Task 4**: Create a module `geometry.py` with functions like `area_of_circle(r)` and `area_of_square(side)`.
 
+## Related Articles
 
+- [Create Custom Python Packages: Structure, Imports, and Best Practices](/python/functions-in-modules/customized-packages)
+
+## References
+
+[1] Python Software Foundation, “More Control Flow Tools,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/controlflow.html>.

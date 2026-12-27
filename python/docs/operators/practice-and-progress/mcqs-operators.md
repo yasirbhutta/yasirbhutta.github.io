@@ -1,8 +1,8 @@
 ---
 layout: page
 title: "Python Operators MCQs – Practice and Progress for Beginners"
-description: Test your understanding of Python operators with these beginner-friendly MCQs. Practice key concepts like arithmetic, comparison, logical, bitwise, and assignment operators with instant answers and explanations.
-keywords: python operators mcqs, python operator questions, practice python mcqs, python mcqs for beginners, python quiz operators, multiple choice questions python, arithmetic operator mcqs, logical operator mcqs, bitwise operator mcqs, python mcq practice, test python skills
+description: "Test your understanding of Python operators with these beginner-friendly MCQs. Practice key concepts like arithmetic, comparison, logical, bitwise, and assignment operators with instant answers and explanations."
+keywords: "python operators mcqs, python operator questions, practice python mcqs, python mcqs for beginners, python quiz operators, multiple choice questions python, arithmetic operator mcqs, logical operator mcqs, bitwise operator mcqs, python mcq practice, test python skills"
 author: Muhammad Yasir Bhutta
 course: python
 topic: operators
@@ -10,11 +10,11 @@ show_toc: false
 toc: toc/python.html
 show_practice_progress: true
 show_mini_project: false
-prev: /python/docs/variables/practice-and-progress/true-false-variables.html
-next: /python/docs/variables/practice-and-progress/find-fix-mistakes-variables.html
+prev: /python/variables/practice-and-progress/true-false-variables
+next: /python/variables/practice-and-progress/find-fix-mistakes-variables
 breadcrumb: 
 - title: Operators
-url: /python/docs/operators/
+url: /python/operators/
 ---
 
 
@@ -702,3 +702,13 @@ The 'in' operator checks for membership and returns True since 4 is in the list.
 </details>
 
 **Difficulty:** easy
+
+## Related Articles
+
+- [Python Operators Exercises – Practice Questions with Answers](/python/operators/practice-and-progress/exercises-operators)
+- [How to Use the SUM Function and AutoSum in Excel  Complete Guide](/python/operators/practice-and-progress/fill-blanks-operators)
+- [Find and Fix Mistakes in Python Operators – Practice with Solutions](/python/operators/practice-and-progress/find-fix-mistakes-operators)
+
+## References
+
+[1] Python Software Foundation, “Expressions,” Python Language Reference. [Online]. Available: <https://docs.python.org/3/reference/expressions.html>.

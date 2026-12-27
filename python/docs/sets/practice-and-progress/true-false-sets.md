@@ -1,20 +1,20 @@
 ---
 layout: page
 title: "Python Sets True/False Questions – Practice and Test Your Knowledge"
-description: Test your understanding of Python sets with true/false questions. Practice set operations, membership, and manipulation to strengthen your Python programming skills. Ideal for beginners and students preparing for exams or interviews.
-keywords: Python sets true false questions, Python sets practice, Python set operations, Python set quiz, Python programming exercises, Python set membership, Python set manipulation, beginner Python sets, Python coding practice, Python interview questions
+description: "Test your understanding of Python sets with true/false questions. Practice set operations, membership, and manipulation to strengthen your Python programming skills. Ideal for beginners and students preparing for exams or interviews."
+keywords: "Python sets true false questions, Python sets practice, Python set operations, Python set quiz, Python programming exercises, Python set membership, Python set manipulation, beginner Python sets, Python coding practice, Python interview questions"
 author: "Muhammad Yasir Bhutta"
 toc: toc/python.html
 topic: "sets"
 course: "python"
-prev: /python/docs/sets/
-next: /python/docs/sets/practice-and-progress/fill-blanks-sets.html
+prev: /python/sets/
+next: /python/sets/practice-and-progress/fill-blanks-sets
 show_practice_progress: true
 show_mini_project: null
 show_toc: true
 breadcrumb: 
 - title: Sets
-url: /python/docs/sets/
+url: /python/sets/
 ---
 
 
@@ -179,3 +179,13 @@ Lists are unhashable (mutable) and cannot be added to sets. You would need to co
 </details>
 
 **Difficulty:** easy
+
+## Related Articles
+
+- [Python Sets Exercises – Practice Problems and Solutions for Beginners](/python/sets/practice-and-progress/exercises-sets)
+- [Python Sets Fill in the Blanks – Interactive Exercises for Beginners](/python/sets/practice-and-progress/fill-blanks-sets)
+- [Python Sets Debugging – Find and Fix Mistakes Exercises for Beginners](/python/sets/practice-and-progress/find-fix-mistakes-sets)
+
+## References
+
+[1] Python Software Foundation, “Data Structures,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/datastructures.html>.

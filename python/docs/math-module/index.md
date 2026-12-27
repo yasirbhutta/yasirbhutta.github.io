@@ -1,8 +1,8 @@
 ---
 layout: page
 title: "Python math Module Tutorial – Functions, Examples, and Usage"
-description: Learn the Python math module with examples of sqrt, pow, ceil, floor, sin, cos, log, and more. Beginner-friendly guide with functions explained.
-keywords: python math module, math module in python, python math functions, python sqrt, python sin cos tan, python log function, math module examples, python math tutorial, python math operations, built-in python modules
+description: "Learn the Python math module with examples of sqrt, pow, ceil, floor, sin, cos, log, and more. Beginner-friendly guide with functions explained."
+keywords: "python math module, math module in python, python math functions, python sqrt, python sin cos tan, python log function, math module examples, python math tutorial, python math operations, built-in python modules"
 author: Muhammad Yasir Bhutta
 course: python
 topic: math-module
@@ -350,3 +350,7 @@ For more details, see Appendix A.
 
 
 ‌
+
+## Related Articles
+
+- [Python Math Module: isinf() vs isfinite() Explained](/python/math-module/isfinite-vs-isinf)

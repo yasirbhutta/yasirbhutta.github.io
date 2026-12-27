@@ -2,7 +2,7 @@
 layout: page
 title: "Python Built-in Functions MCQs – Multiple Choice Questions for Practice and Learning"
 description: "Test your understanding of Python built-in functions with these multiple choice questions. Practice using functions like map(), filter(), len(), and more with beginner-friendly MCQs and detailed answers. Ideal for students and Python learners preparing for exams or interviews."
-keywords: Python built-in functions MCQs, Python multiple choice questions, Python functions quiz, map function Python, filter function Python, len function Python,zip functions Python programming MCQs, Python coding practice, beginner Python quiz, Python interview questions
+keywords: "Python built-in functions MCQs, Python multiple choice questions, Python functions quiz, map function Python, filter function Python, len function Python,zip functions Python programming MCQs, Python coding practice, beginner Python quiz, Python interview questions"
 author: "Muhammad Yasir Bhutta"
 toc: toc/python.html
 topic: "built-in-functions"
@@ -14,7 +14,7 @@ show_mini_project: null
 show_toc: true
 breadcrumb: 
 - title: Built-in Functions
-url: /python/docs/built-in-functions/
+url: /python/built-in-functions/
 ---
 
 
@@ -859,3 +859,13 @@ sum()
 </details>
 
 **Difficulty:** medium
+
+## Related Articles
+
+- [Python filter() Function - Complete Guide with Examples & Real-World Uses](/python/built-in-functions/filter)
+- [Python Built-in Functions – Complete Guide with Examples, MCQs, and Practice](/python/built-in-functions)
+- [Python map() Function Explained – Syntax, Usage & Real-Life Examples](/python/built-in-functions/map)
+
+## References
+
+[1] Python Software Foundation, “More Control Flow Tools,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/controlflow.html>.

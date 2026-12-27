@@ -2,7 +2,7 @@
 layout: page
 title: "Python *args and **kwargs MCQs – Multiple Choice Questions for Practice and Learning"
 description: "Test your understanding of Python *args and **kwargs with these multiple choice questions. Practice function arguments, flexible parameters, and advanced function concepts with beginner-friendly MCQs and detailed answers. Ideal for students and Python learners."
-keywords: Python *args MCQs, Python **kwargs MCQs, Python function arguments, Python multiple choice questions, Python function quiz, Python flexible parameters, Python programming MCQs, Python advanced functions, beginner Python quiz, Python coding
+keywords: "Python *args MCQs, Python **kwargs MCQs, Python function arguments, Python multiple choice questions, Python function quiz, Python flexible parameters, Python programming MCQs, Python advanced functions, beginner Python quiz, Python coding"
 author: "Muhammad Yasir Bhutta"
 toc: toc/python.html
 topic: "args-kwargs"
@@ -14,7 +14,7 @@ show_mini_project: null
 show_toc: true
 breadcrumb: 
 - title: functions
-url: /python/docs/functions/
+url: /python/functions/
 ---
 
 
@@ -383,3 +383,12 @@ In Python, duplicate keyword arguments are not allowed, and defining them result
 </details>
 
 **Difficulty:** hard
+
+## Related Articles
+
+- [*args and **kwargs in Python – Beginner’s Guide with Examples and Coding Tasks](/python/functions-adv-concepts/agrs-kwargs)
+- [Advance Function Concepts](/python/functions-adv-concepts)
+
+## References
+
+[1] Python Software Foundation, “More Control Flow Tools,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/controlflow.html>.

@@ -2,7 +2,7 @@
 layout: page
 title: "Python Basics: Coding Exercises"
 description: "Learn Python basics with coding exercises focused on input, print statements, comments, f-strings, and indentation. Improve your coding skills by mastering essential Python concepts for clean, readable code and efficient programming practices."
-keywords: "name, print, age, number, result, solution, following, years"
+keywords: "Python Basics: Coding Exercises, Python practice and progress, Python practice exercises, Python tutorial"
 toc: toc/python.html
 course: python
 topic: basics
@@ -11,7 +11,7 @@ show_practice_progress: true
 show_mini_project: false
 breadcrumb: 
 - title: Basics
-url: /python/docs/basics/
+url: /python/basics/
 ---
 
 ## Print Functions
@@ -144,3 +144,13 @@ url: /python/docs/basics/
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+
+## Related Articles
+
+- [Python Basics: Fill in the Blanks](/python/basics/practice-and-progress/fill-blanks-basics)
+- [Python Basics: Find and Fix Mistakes](/python/basics/practice-and-progress/find-fix-mistakes-basics)
+- [Python Basics MCQs: Test Your Knowledge](/python/basics/practice-and-progress/mcqs-basics)
+
+## References
+
+[1] Python Software Foundation, “An Informal Introduction to Python,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/introduction.html>.

@@ -1,20 +1,20 @@
 ---
 layout: page
-title: Nested if‑elif‑else Statements in Python – With Examples
-description: Learn how to use nested if‑elif‑else statements in Python to handle complex decision-making. Includes clear syntax, beginner-friendly examples, and practical use cases.
-keywords: nested if statements Python, Python nested conditions, Python nested if elif else, conditional logic in Python, Python decision making, beginner Python conditions, nested control flow Python, Python nested example code
+title: "Nested if‑elif‑else Statements in Python – With Examples"
+description: "Learn how to use nested if‑elif‑else statements in Python to handle complex decision-making. Includes clear syntax, beginner-friendly examples, and practical use cases."
+keywords: "nested if statements Python, Python nested conditions, Python nested if elif else, conditional logic in Python, Python decision making, beginner Python conditions, nested control flow Python, Python nested example code"
 author: "Muhammad Yasir Bhutta"
 toc: toc/python.html
 course: "python"
 topic: "if-elif-else"
-prev: /python/docs/lists/practice-and-progress/mini-projects-lists.html
-next: /python/docs/functions.html
+prev: /python/lists/practice-and-progress/mini-projects-lists
+next: /python/functions
 show_practice_progress: true
 show_mini_project: null
 show_toc: true
 breadcrumb: 
 - title: if-elif-else
-url: /python/docs/if-elif-else/
+url: /python/if-elif-else/
 ---
 
 ## 🔹 What is **Nested Conditions** in Python?
@@ -96,3 +96,12 @@ if age >= 18 and has_id:
     print("Entry allowed")
 ```
 
+## Related Articles
+
+- [Python Conditional Statements Tutorial - Master if, elif, and else with Examples](/python/if-elif-else/if-elif-else)
+- [Python if, elif, else Explained – Conditional Statements with Examples](/python/if-elif-else)
+- [Truthy and Falsy Values in Python – Conditional Logic Simplified](/python/if-elif-else/truthy-falsy-values)
+
+## References
+
+[1] Python Software Foundation, “More Control Flow Tools,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/controlflow.html>.

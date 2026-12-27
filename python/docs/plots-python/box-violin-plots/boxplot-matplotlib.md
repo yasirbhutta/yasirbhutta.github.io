@@ -1,8 +1,8 @@
 ---
 layout: page
 title: "Box Plot in Matplotlib – Python Visualization Guide with Examples"
-description: Learn how to create box plots in Matplotlib using Python. This tutorial covers box plot components, customization, outlier detection, and side-by-side comparisons with violin plots.
-keywords: box plot matplotlib, python boxplot tutorial, boxplot example python, matplotlib box plot customization, boxplot vs violin plot, matplotlib outliers, box plot components, python data visualization, statistical plots python
+description: "Learn how to create box plots in Matplotlib using Python. This tutorial covers box plot components, customization, outlier detection, and side-by-side comparisons with violin plots."
+keywords: "box plot matplotlib, python boxplot tutorial, boxplot example python, matplotlib box plot customization, boxplot vs violin plot, matplotlib outliers, box plot components, python data visualization, statistical plots python"
 author: Muhammad Yasir Bhutta
 course: python
 topic: plots-python
@@ -12,7 +12,7 @@ show_practice_progress: null
 show_mini_project: null
 breadcrumb: 
 - title: Python Visualization
-url: /python/lesson-plans/45-day-python-plotting-plan-matplotlib-seaborn-plotly.html
+url: /python/lesson-plans/45-day-python-plotting-plan-matplotlib-seaborn-plotly
 ---
 
 ## Table of Contents
@@ -175,3 +175,9 @@ print("Outliers:", outliers)
 ## References and Bibliography
 
 [1]: https://www.atlassian.com/data/charts/box-plot-complete-guide "A complete guide to box plots"
+
+## Related Articles
+
+- [Create Box Plots with Plotly in Python](/python/plots-python/box-violin-plots/plotly-box)
+- [Create Box Plots with Seaborn in Python](/python/plots-python/box-violin-plots/seaborn-boxplot)
+- [Create Violin Plots with Seaborn in Python](/python/plots-python/box-violin-plots/violinplot-seaborn)

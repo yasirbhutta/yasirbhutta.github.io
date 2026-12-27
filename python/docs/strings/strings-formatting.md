@@ -1,19 +1,19 @@
 ---
 layout: page
 title: "Formatting Strings"
-description: Master Python strings with this guide. Learn  formatting with examples to improve your Python coding skills fast.
-keywords: ​Python strings, string formatting, Python tutorial, string methods, Python basics, string operations, beginner Python, Python string examples, Python string functions, learn with yasir
+description: "Master Python strings with this guide. Learn  formatting with examples to improve your Python coding skills fast."
+keywords: "​Python strings, string formatting, Python tutorial, string methods, Python basics, string operations, beginner Python, Python string examples, Python string functions, learn with yasir"
 toc: toc/python.html
 topic: "strings"
 course: "python"
 show_practice_progress: true
 show_mini_project: null
 show_toc: true
-prev: /python/docs/strings/strings-manip.html
-next: /python/docs/functions.html
+prev: /python/strings/strings-manip
+next: /python/functions
 breadcrumb: 
 - title: Strings
-url: /python/docs/strings/
+url: /python/strings/
 ---
 
 ## Table of Contents
@@ -383,3 +383,11 @@ Use `partition()` on a string that **doesn't** contain the separator and show th
 
 ---
 
+## Related Articles
+
+- [Python String Tutorial: Learn String Methods & Formatting](/python/strings)
+- [String Manipulations](/python/strings/strings-manip)
+
+## References
+
+[1] Python Software Foundation, “Built-in Types,” Python Documentation. [Online]. Available: <https://docs.python.org/3/library/stdtypes.html>.

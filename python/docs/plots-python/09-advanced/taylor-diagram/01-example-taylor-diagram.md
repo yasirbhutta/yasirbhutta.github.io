@@ -1,8 +1,8 @@
 ---
 layout: page
 title: "Boxplot in Matplotlib: Create Box and Whisker Plots in Python"
-description: Learn how to create boxplots in Python using Matplotlib. Visualize distributions, identify outliers, and compare data groups with clear examples and code.
-keywords: boxplot matplotlib, boxplot python, box and whisker plot matplotlib, matplotlib boxplot example, python data visualization, compare distributions python, matplotlib tutorial, outliers in boxplot, data visualization with matplotlib, boxplot guide
+description: "Learn how to create boxplots in Python using Matplotlib. Visualize distributions, identify outliers, and compare data groups with clear examples and code."
+keywords: "boxplot matplotlib, boxplot python, box and whisker plot matplotlib, matplotlib boxplot example, python data visualization, compare distributions python, matplotlib tutorial, outliers in boxplot, data visualization with matplotlib, boxplot guide"
 author: Muhammad Yasir Bhutta
 course: python
 topic: matplotlib
@@ -11,7 +11,7 @@ toc: toc/python.html
 show_practice_progress: null
 show_mini_project: null
 - title: Python Visualization
-url: /python/lesson-plans/45-day-python-plotting-plan-matplotlib-seaborn-plotly.html
+url: /python/lesson-plans/45-day-python-plotting-plan-matplotlib-seaborn-plotly
 ---
 
 
@@ -73,3 +73,13 @@ ax.legend(loc='upper right', bbox_to_anchor=(1.3, 1), fontsize='5')
 plt.tight_layout()
 plt.show()
 ```
+
+## Related Articles
+
+- [Taylor Diagram in Python: Compare Multiple Models with Matplotlib & SkillMetrics](/python/plots-python/09-advanced/taylor-diagram/create-taylor-diagram)
+- [Taylor Diagram in Python using Matplotlib and Pandas | Visualize Model Performance](/python/plots-python/09-advanced/taylor-diagram)
+- [Understanding Variability in Taylor Diagram | Python Matplotlib Tutorial](/python/plots-python/09-advanced/taylor-diagram/variability-taylor-diagram)
+
+## References
+
+[1] Matplotlib, “User Guide,” [Online]. Available: <https://matplotlib.org/stable/users/index.html>.

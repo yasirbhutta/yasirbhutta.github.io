@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Usage
-description: In Python, type hints allow you to specify the expected data types of variables, function parameters, and return values. They make the code more reada...
-keywords: type, str, hints, return, alice
+title: "Python Type Hints: Usage and Examples"
+description: "In Python, type hints allow you to specify the expected data types of variables, function parameters, and return values. They make the code more readable and…"
+keywords: "Python Type Hints Usage and Examples, Python data types, Python tutorial"
 ---
 ## Type Hints
 
@@ -93,3 +93,13 @@ print(processed_data)  # Output: {'sum': 15, 'count': 5}
 ```
 
 Using type hints doesn’t enforce types at runtime but can improve code readability and help detect type-related issues with tools like **mypy**.
+
+## Related Articles
+
+- [Python Basic Data Types: Numbers, Strings, Booleans, and Collections](/python/data-types/basic-data-types)
+- [Python Mutable vs Immutable Objects: Types and Examples](/python/data-types/immutable-mutable-mutable)
+- [Python Data Types - Comprehensive Guide with Examples and Exercises](/python/data-types)
+
+## References
+
+[1] Python Software Foundation, “Built-in Types,” Python Documentation. [Online]. Available: <https://docs.python.org/3/library/stdtypes.html>.

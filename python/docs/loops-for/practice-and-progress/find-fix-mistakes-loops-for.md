@@ -1,20 +1,20 @@
 ---
 layout: page
-title: Find and Fix Mistakes – Python for Loops Debugging Practice
-description: Improve your Python debugging skills by finding and fixing common errors in for loop code. Practice loop logic, syntax, and indentation with real-world examples.
-keywords: Python for loop debugging, find and fix Python loops, for loop error correction, Python loop mistakes, beginner Python debugging, Python syntax errors, Python loop logic errors, Python for loop practice
+title: "Find and Fix Mistakes – Python for Loops Debugging Practice"
+description: "Improve your Python debugging skills by finding and fixing common errors in for loop code. Practice loop logic, syntax, and indentation with real-world examples."
+keywords: "Python for loop debugging, find and fix Python loops, for loop error correction, Python loop mistakes, beginner Python debugging, Python syntax errors, Python loop logic errors, Python for loop practice"
 author: "Muhammad Yasir Bhutta"
 toc: toc/python.html
 topic: "loops-for"
 course: "python"
-prev: "/python/docs/loops-for/practice-and-progress/fill-blanks-loops-for.html"
-next: "/python/docs/loops-for/practice-and-progress/find-fix-mistakes-loops-for.html"
+prev: "/python/loops-for/practice-and-progress/fill-blanks-loops-for"
+next: "/python/loops-for/practice-and-progress/find-fix-mistakes-loops-for"
 show_practice_progress: true
 show_mini_project: null
 show_toc: true
 breadcrumb: 
 - title: loops-for
-url: /python/docs/loops-for/
+url: /python/loops-for/
 ---
 
 
@@ -172,3 +172,13 @@ for i in range(1, 11, 2):
 </details>
 
 **Difficulty:** medium
+
+## Related Articles
+
+- [Python for Loop Exercises – Practice Iteration with Coding Tasks](/python/loops-for/practice-and-progress/exercises-loops-for)
+- [Python for Loops – Fill in the Blanks Exercises for Beginners](/python/loops-for/practice-and-progress/fill-blanks-loops-for)
+- [Python for Loops MCQs – Multiple Choice Questions for Practice](/python/loops-for/practice-and-progress/mcqs-loops-for)
+
+## References
+
+[1] Python Software Foundation, “More Control Flow Tools,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/controlflow.html>.

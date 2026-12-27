@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Python Project: Movie Ratings Analysis and Insights for a Streaming Service
-description: Project Title: Movie Ratings Analysis and Insights for a Streaming Service Project Domain / Category: Data Analysis / Entertainment Industry This proj...
-keywords: ratings, genres, movie, data, movies
+title: "Python Project: Movie Ratings Analysis and Insights for a Streaming Service"
+description: "Project Domain / Category: Data Analysis / Entertainment Industry"
+keywords: "Python Project Movie Ratings Analysis and Insights for a Streaming Service, Python projects, Python tutorial"
 ---
 # Python Project: Movie Ratings Analysis and Insights for a Streaming Service
 
@@ -82,3 +82,13 @@ These datasets contain information on movies, genres, release dates, viewer rati
 ---
 
 This project is an excellent opportunity to practice data analysis techniques using Pandas and NumPy for data manipulation, and Matplotlib for visualization. It also provides insights into the entertainment industry, focusing on understanding viewer preferences and popular trends in movie ratings.
+
+## Related Articles
+
+- [Python Project: Customer Sales Analysis for a Retail Company](/python/projects/python-project2)
+- [Python Project: IoT Sensor Data Analysis and Anomaly Detection using Machine Learning](/python/projects/python-project3)
+- [Python Project: Network Intrusion Detection System using Machine Learning](/python/projects/python-project4)
+
+## References
+
+[1] Python Software Foundation, “The Python Tutorial,” Python Documentation. [Online]. Available: <https://docs.python.org/3/tutorial/>.

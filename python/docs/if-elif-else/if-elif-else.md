@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Python Conditional Statements Tutorial - Master if, elif, and else with Examples
-description: Learn Python conditional statements with this comprehensive tutorial. Master if, elif, and else with examples, syntax, and practical tasks for beginners..
-keywords: "print, than, output, number, input, greater, else, script"
+title: "Python Conditional Statements Tutorial - Master if, elif, and else with Examples"
+description: "Learn Python conditional statements with this comprehensive tutorial. Master if, elif, and else with examples, syntax, and practical tasks for beginners.."
+keywords: "Python Conditional Statements Tutorial - Master if, elif, and else with Examples, Python if elif else, Python tutorial"
 ---
 
 ## Conditional Statements (if, else, elif)
@@ -485,3 +485,13 @@ You are younger than 18.
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+
+## Related Articles
+
+- [Python if, elif, else Explained – Conditional Statements with Examples](/python/if-elif-else)
+- [Nested if‑elif‑else Statements in Python – With Examples](/python/if-elif-else/nested-conditions)
+- [Truthy and Falsy Values in Python – Conditional Logic Simplified](/python/if-elif-else/truthy-falsy-values)
+
+## References
+
+[1] Python Software Foundation, “More Control Flow Tools,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/controlflow.html>.

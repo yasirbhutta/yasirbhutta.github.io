@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Python Multi-Line F-String Tutorial: Creating Readable and Dynamic Strings
-description: Hey everyone, and welcome back! Today, we're diving into one of Python's most powerful and readable string formatting techniques—multi-line f-strings....
-keywords: strings, line, string, multi, formatting
+title: "Python Multiline F-Strings: Format Readable Text Across Lines"
+description: "Learn how to use multiline f-strings to build readable, dynamic text in Python. See how expressions inside braces contribute to the formatted result."
+keywords: "Python multiline f-strings, Python f-string tutorial, formatted string literals, dynamic strings Python, Python string formatting"
 ---
 # Python Multi-Line F-String Tutorial: Creating Readable and Dynamic Strings
 

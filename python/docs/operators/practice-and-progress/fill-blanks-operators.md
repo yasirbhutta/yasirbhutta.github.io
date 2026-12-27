@@ -1,8 +1,8 @@
 ---
 layout: page
 title: "How to Use the SUM Function and AutoSum in Excel  Complete Guide"
-description: Learn how to use the SUM function and AutoSum in Microsoft Excel to quickly add values across cells, columns, or rows. Includes syntax, examples, and tips for efficient usage.
-keywords: Excel SUM function, how to use SUM in Excel, Excel functions guide, Excel SUM formula, Excel add cells, Excel basics, Excel tutorials, Microsoft Excel functions, SUM formula examples
+description: "Learn how to use the SUM function and AutoSum in Microsoft Excel to quickly add values across cells, columns, or rows. Includes syntax, examples, and tips for efficient usage."
+keywords: "Excel SUM function, how to use SUM in Excel, Excel functions guide, Excel SUM formula, Excel add cells, Excel basics, Excel tutorials, Microsoft Excel functions, SUM formula examples"
 author: Muhammad Yasir Bhutta
 course: ms-excel
 topic: functions
@@ -16,3 +16,13 @@ breadcrumb:
 - title: Functions
 url: /ms-excel/docs/functions.html
 ---
+
+## Related Articles
+
+- [Python Operators Exercises – Practice Questions with Answers](/python/operators/practice-and-progress/exercises-operators)
+- [Find and Fix Mistakes in Python Operators – Practice with Solutions](/python/operators/practice-and-progress/find-fix-mistakes-operators)
+- [Python Operators MCQs – Practice and Progress for Beginners](/python/operators/practice-and-progress/mcqs-operators)
+
+## References
+
+[1] Python Software Foundation, “Expressions,” Python Language Reference. [Online]. Available: <https://docs.python.org/3/reference/expressions.html>.

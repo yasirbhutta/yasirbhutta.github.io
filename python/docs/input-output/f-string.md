@@ -1,19 +1,19 @@
 ---
 layout: page
 title: "Python Input & Output: F-Strings in Python"
-description: Master Python f-strings with this definitive guide! Learn syntax, formatting tricks, multiline f-strings, expressions, and advanced use cases with clear examples.
-keywords: Python f-strings, f-string Python, Python string formatting, Python 3.6 f-strings, Python formatted string literals, f-string syntax, Python string interpolation, f-string expressions, f-string formatting numbers, f-string multiline, f-string datetime, f-string dictionary, f-string alignment, f-string padding, f-string precision, f-string vs format(), f-string vs % formatting, f-string debug, f-string special characters, f-string best practices
+description: "Master Python f-strings with this definitive guide! Learn syntax, formatting tricks, multiline f-strings, expressions, and advanced use cases with clear examples."
+keywords: "Python f-strings, f-string Python, Python string formatting, Python 3.6 f-strings, Python formatted string literals, f-string syntax, Python string interpolation, f-string expressions, f-string formatting numbers, f-string multiline, f-string datetime, f-string dictionary, f-string alignment, f-string padding, f-string precision, f-string vs format(), f-string vs % formatting, f-string debug, f-string special characters, f-string best practices"
 course: python
 topic: input-output
 show_toc: true
 toc: toc/python.html
 show_practice_progress: true
 show_mini_project: false
-prev: /python/docs/input-output/print.html
-next: /python/docs/input-output/input.html
+prev: /python/input-output/print
+next: /python/input-output/input
 breadcrumb: 
 - title: Input - Output
-url: /python/docs/input-output/
+url: /python/input-output/
 ---
 
 ## Table of Contents
@@ -156,5 +156,14 @@ F-strings have become the preferred string formatting method in modern Python du
 ## 📘 **Related Topics**
 
 * [Python print() Function](/python/input-output/print)
-* [Python input() Function](/python/input-output/input) 
+* [Python input() Function](/python/input-output/input)
 
+## Related Articles
+
+- [Python 3.12 F-Strings: PEP 701 Enhancements and Examples](/python/input-output/f-string-enhancement)
+- [Python f-Strings with = and Format Specifiers (Debugging Made Easy)](/python/input-output/f-string-with-equal)
+- [Python Input & Output: print(), input(), and f-strings Guide](/python/input-output)
+
+## References
+
+[1] Python Software Foundation, “Input and Output,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/inputoutput.html>.

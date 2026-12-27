@@ -1,14 +1,14 @@
 ---
 layout: page
 title: "What Does Protected Access Level Mean in Python?"
-description: Learn Python OOP encapsulation with real-world examples. Understand public, protected, and private access levels for clean, secure, and maintainable code.
-keywords: Python OOP, encapsulation in Python, Python access levels, protected variables Python, private vs protected Python, Python class example, object oriented programming Python, Python beginner tutorial, Python inheritance, Python class access control
+description: "Learn Python OOP encapsulation with real-world examples. Understand public, protected, and private access levels for clean, secure, and maintainable code."
+keywords: "Python OOP, encapsulation in Python, Python access levels, protected variables Python, private vs protected Python, Python class example, object oriented programming Python, Python beginner tutorial, Python inheritance, Python class access control"
 author: Muhammad Yasir Bhutta
 course: python
-prev: /python/docs/oop-encapsulation/
-breadcrumb: 
+prev: /python/oop-encapsulation/
+breadcrumb:
 - title: OOP
-url: /python/docs/oop-encapsulation/
+url: /python/oop-encapsulation/
 ---
 
 In Python OOP, **protected access** is a **convention** that suggests a variable or method **should not be accessed directly** from outside the class — but **it still can be**.
@@ -90,4 +90,14 @@ Python allows it, but by convention, you're **not supposed to do it**. Think of 
 ## 📘 **Related Topics**
 
 * **Encapsulation in Python OOP** – Learn Python OOP encapsulation with Beginner's examples.
-  👉 [Learn more](../oop-encapsulation/)
+  👉 [Learn more](/python/oop-encapsulation)
+
+## Related Articles
+
+- [Object-Oriented Programming in Python (OOP): Tutorial](/python/oop)
+- [OOP Lab Exercise in Python: Build a Library Management System](/python/oop/lab-exercise1-oop-python)
+- [OOP Lab Exercise in Python | University Portal System](/python/oop/lab-exercise2-oop-python)
+
+## References
+
+[1] Python Software Foundation, “The Python Tutorial,” Python Documentation. [Online]. Available: <https://docs.python.org/3/tutorial/>.

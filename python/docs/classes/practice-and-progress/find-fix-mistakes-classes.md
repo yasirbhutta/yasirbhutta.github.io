@@ -1,13 +1,13 @@
 ---
 layout: page
-title: Find and Fix Mistakes in Python Classes - Common Errors Explained.
-description: Learn how to identify and fix common mistakes in Python classes with this beginner-friendly exercise. Perfect for understanding constructors, instance variables, and methods.
-keywords: "name, mistakes, age, greet, self, fix, python, errors"
+title: "Find and Fix Mistakes in Python Classes - Common Errors Explained."
+description: "Learn how to identify and fix common mistakes in Python classes with this beginner-friendly exercise. Perfect for understanding constructors, instance variables, and methods."
+keywords: "Find and Fix Mistakes in Python Classes - Common Errors Explained., Python practice and progress, Python review questions, Python tutorial"
 toc: toc/python.html
 topic: "classes"
 course: "python"
-prev: /python/docs/classes/practice-and-progress/mcqs-classes.html
-next: /python/docs/classes/practice-and-progress/exercises-classes.html
+prev: /python/classes/classes-objects/practice-and-progress/mcqs-classes
+next: /python/classes/classes-objects/practice-and-progress/exercises-classes
 ---
 
 # Find and Fix Mistakes in Python Classes: Common Errors Explained
@@ -35,6 +35,14 @@ person1.greet()
 > - Check the parameters of the `__init__` method and ensure they are correctly assigned to instance variables using `self`.  
 > - Verify that the `greet` method includes `self` as a parameter.
 
-[View Solution](/python/classes/practice-and-progress/solutions/find-fix-mistakes-classes1)
+[View Solution](/python/classes/classes-objects/practice-and-progress/solutions/find-fix-mistakes-classes1)
 
+## Related Articles
 
+- [Python Exercises for Beginners - Classes and Objects](/python/classes/classes-objects/practice-and-progress/exercises-classes)
+- [Python Classes Fill-in-the-Blanks Practice.](/python/classes/classes-objects/practice-and-progress/fill-blanks-classes)
+- [Python Classes MCQs - Test Your Knowledge of Object-Oriented Programming.](/python/classes/classes-objects/practice-and-progress/mcqs-classes)
+
+## References
+
+[1] Python Software Foundation, “Classes,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/classes.html>.

@@ -1,8 +1,8 @@
 ---
 layout: page
 title: "Local and Global Variables in Python: Explained with Examples and Tasks | Python for Beginners"
-description: Learn the difference between local and global variables in Python with simple explanations, practical examples, and beginner-friendly tasks. Understand constants, best practices, and how to manage variables effectively in your programs.
-keywords: local variables in Python, global variables in Python, Python constants, Python variable examples, Python beginner tasks, Python global keyword, Python local vs global variables, Python programming basics, how to use variables in Python, Python coding exercises, Python for Beginners, python tutorial for beginners
+description: "Learn the difference between local and global variables in Python with simple explanations, practical examples, and beginner-friendly tasks. Understand constants, best practices, and how to manage variables effectively in your programs."
+keywords: "local variables in Python, global variables in Python, Python constants, Python variable examples, Python beginner tasks, Python global keyword, Python local vs global variables, Python programming basics, how to use variables in Python, Python coding exercises, Python for Beginners, python tutorial for beginners"
 topic: local-global
 mini_project: false
 author: Muhammad Yasir Bhutta
@@ -11,11 +11,11 @@ show_toc: true
 toc: toc/python.html
 show_practice_progress: null
 show_mini_project: null
-prev: /python/docs/functions/
-next: /python/docs/functions-adv-concepts/agrs-kwargs.html
+prev: /python/functions/
+next: /python/functions-adv-concepts/agrs-kwargs
 breadcrumb: 
 - title: Functions
-url: /python/docs/functions
+url: /python/functions
 ---
 
 ## Table of Contents
@@ -192,3 +192,13 @@ Create a program with:
 ## 🧠 Practice & Progress
 
 - [📝 Multiple-Choice Questions (MCQs)](/python/local-global/practice-and-progress/mcqs-local-global)
+
+## Related Articles
+
+- [Python Performance](/python/best-practices)
+- [Python List, Set and Dict Comprehensions](/python/comprehensions)
+- [Data Visualization in Python](/python/data-visualization)
+
+## References
+
+[1] Python Software Foundation, “The Python Tutorial,” Python Documentation. [Online]. Available: <https://docs.python.org/3/tutorial/>.

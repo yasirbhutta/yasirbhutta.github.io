@@ -1,20 +1,20 @@
 ---
 layout: page
-title: Python if‑elif‑else Review Questions – Test Your Understanding
-description: Review your knowledge of Python if‑elif‑else conditional statements with structured questions. Great for beginners preparing for exams, quizzes, or coding interviews.
-keywords: Python if elif else review questions, Python conditional statements practice, Python if else Q&A, Python logic review, beginner Python conditionals test, Python control flow questions, Python if elif else examples
+title: "Python if‑elif‑else Review Questions – Test Your Understanding"
+description: "Review your knowledge of Python if‑elif‑else conditional statements with structured questions. Great for beginners preparing for exams, quizzes, or coding interviews."
+keywords: "Python if elif else review questions, Python conditional statements practice, Python if else Q&A, Python logic review, beginner Python conditionals test, Python control flow questions, Python if elif else examples"
 author: "Muhammad Yasir Bhutta"
 toc: toc/python.html
 course: "python"
 topic: "if-elif-else"
-prev: /python/docs/lists/practice-and-progress/mini-projects-lists.html
-next: /python/docs/functions.html
+prev: /python/lists/practice-and-progress/mini-projects-lists
+next: /python/functions
 show_practice_progress: true
 show_mini_project: null
 show_toc: true
 breadcrumb: 
 - title: if-elif-else
-url: /python/docs/if-elif-else/
+url: /python/if-elif-else/
 ---
 
 
@@ -186,3 +186,13 @@ Use logical operators: 'and' (both true), 'or' (either true), 'not' (inverse). P
 **Related resources**
 
 - [Python Boolean Operations](https://docs.python.org/3/library/stdtypes.html#boolean-operations-and-or-not)
+
+## Related Articles
+
+- [Python if‑elif‑else Exercises – Practice Conditional Logic](/python/if-elif-else/practice-and-progress/exercises-if-elif-else)
+- [Python if‑elif‑else Fill in the Blanks – Practice Conditional Logic](/python/if-elif-else/practice-and-progress/fill-blanks-if-elif-else)
+- [Find and Fix Mistakes – Python if‑elif‑else Practice for Beginners](/python/if-elif-else/practice-and-progress/find-fix-mistakes-if-elif-else)
+
+## References
+
+[1] Python Software Foundation, “More Control Flow Tools,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/controlflow.html>.

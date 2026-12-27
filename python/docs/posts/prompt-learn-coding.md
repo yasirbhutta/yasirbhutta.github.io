@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Level Up Your Coding Skills: Learn with ChatGPT Prompts!
-description: - 📌 1. "Explain [concept/technology] with examples, demonstrate a practical application, and provide exercises for practice. Include best practices, c...
-keywords: include, concept, technology, questions, feature
+title: "Python Practice and Progress Prompts: Quizzes and Coding Exercises"
+description: "Use these prompts to create Python practice materials, including quizzes, fill-in-the-blanks, debugging tasks, coding exercises, and review questions."
+keywords: "Python practice prompts, Python quiz prompts, coding exercise prompts, debugging exercises, practice and progress, learn Python"
 ---
 # Level Up Your Coding Skills: Learn with ChatGPT Prompts!
 

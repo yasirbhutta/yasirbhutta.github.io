@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Python Classes Tutorial – Create, Use & Master Object-Oriented Programming (OOP)
-description: Learn how to create and use classes in Python with practical examples. Master constructors, methods, attributes, and OOP principles for efficient coding.
-keywords: Python classes, Python OOP, class in Python, Python objects, init method, Python class attributes, Python instance methods, inheritance Python, Python constructor, object-oriented programming Python
+title: "Python Classes Tutorial – Create, Use & Master Object-Oriented Programming (OOP)"
+description: "Learn how to create and use classes in Python with practical examples. Master constructors, methods, attributes, and OOP principles for efficient coding."
+keywords: "Python classes, Python OOP, class in Python, Python objects, init method, Python class attributes, Python instance methods, inheritance Python, Python constructor, object-oriented programming Python"
 ---
 
 ## Contents:
@@ -147,7 +147,7 @@ class Dog:
 | **Scope**    | Shared by all objects | Unique per object |  
 | **Defined**  | Outside `__init__` | Inside `__init__` |  
 
-for more details, see [Understanding Class and Instance Attributes in Python](classes/class-instance-attribute.md)
+for more details, see [Understanding Class and Instance Attributes in Python](/python/classes/classes-objects/class-instance-attribute)
 ---  
 
 ## **7. Defining Methods in a Class**  
@@ -339,3 +339,8 @@ print(student2.get_grade())  # Output: 11
 - [Classes - Python documentation](https://docs.python.org/3/tutorial/classes.html)
 - [Python Attributes – Class and Instance Attribute Examples - freecodecamp.org](https://www.freecodecamp.org/news/python-attributes-class-and-instance-attribute-examples/)
 
+## Related Articles
+
+- [Class and Instance Attributes in Python | OOP Basics](/python/classes/classes-objects/class-instance-attribute)
+- [Python Classes Tutorial – Create, Use & Master Object-Oriented Programming (OOP)](/python/classes/classes-objects/lab-exercise-oop-classes)
+- [Python Class and Instance Attributes: Student Class Lab Exercise](/python/classes/classes-objects/lab-exercise2-oop-classes)

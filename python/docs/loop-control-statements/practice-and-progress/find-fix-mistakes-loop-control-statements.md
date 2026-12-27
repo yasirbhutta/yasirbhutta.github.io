@@ -1,20 +1,20 @@
 ---
 layout: page
 title: "Python Loop Control – Find & Fix Code Errors"
-description: Practice debugging Python code with common loop control mistakes. Identify and fix errors using break, continue in realistic scenarios.
-keywords: Python loop debugging, find and fix Python errors, break continue else mistakes, Python loop control errors, Python practice exercises, debug Python code, loop control fix problems, Python loop quiz
+description: "Practice debugging Python code with common loop control mistakes. Identify and fix errors using break, continue in realistic scenarios."
+keywords: "Python loop debugging, find and fix Python errors, break continue else mistakes, Python loop control errors, Python practice exercises, debug Python code, loop control fix problems, Python loop quiz"
 author: "Muhammad Yasir Bhutta"
 toc: toc/python.html
 topic: "loop-control-statements"
 course: "python"
-prev: "/python/docs/loop-control-statements/practice-and-progress/fill-blanks-loop-control-statements.html"
-next: "/python/docs/loop-control-statements/practice-and-progress/find-fix-mistakes-loop-control-statements.html"
+prev: "/python/loop-control-statements/practice-and-progress/fill-blanks-loop-control-statements"
+next: "/python/loop-control-statements/practice-and-progress/find-fix-mistakes-loop-control-statements"
 show_practice_progress: true
 show_mini_project: null
 show_toc: true
 breadcrumb: 
 - title: loop-control-statements
-url: /python/docs/loop-control-statements/
+url: /python/loop-control-statements/
 ---
 
 
@@ -81,3 +81,13 @@ for i in range(len(numbers)):
 </details>
 
 **Difficulty:** medium
+
+## Related Articles
+
+- [Python Loop Control Exercises – Practice with Code](/python/loop-control-statements/practice-and-progress/exercises-loop-control-statements)
+- [Python Loop Control – Fill in the Blanks Exercise](/python/loop-control-statements/practice-and-progress/fill-blanks-loop-control-statements)
+- [Python Loop Control MCQs – Break, Continue](/python/loop-control-statements/practice-and-progress/mcqs-loop-control-statements)
+
+## References
+
+[1] Python Software Foundation, “Classes,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/classes.html>.

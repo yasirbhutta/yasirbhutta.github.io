@@ -1,17 +1,17 @@
 ---
 layout: page
 title: "Python Sets Quiz – Test Your Knowledge with Interactive Questions"
-description: Assess your understanding of Python sets with this interactive online quiz. Practice set operations, membership, and manipulation to improve your Python programming skills. Ideal for beginners and students preparing for exams or interviews.
-keywords: Python sets quiz, Python sets questions, Python set operations, Python set practice, Python programming quiz, Python set membership, Python set manipulation, Python exercises, beginner Python quiz, interactive Python quiz
+description: "Assess your understanding of Python sets with this interactive online quiz. Practice set operations, membership, and manipulation to improve your Python programming skills. Ideal for beginners and students preparing for exams or interviews."
+keywords: "Python sets quiz, Python sets questions, Python set operations, Python set practice, Python programming quiz, Python set membership, Python set manipulation, Python exercises, beginner Python quiz, interactive Python quiz"
 author: "Muhammad Yasir Bhutta"
 toc: toc/python.html
 topic: "sets"
 course: "python"
-prev: "/python/docs/sets/practice-and-progress/exercises-sets.html"
-next: "/python/docs/sets/practice-and-progress/review-questions-sets.html"
+prev: "/python/sets/practice-and-progress/exercises-sets"
+next: "/python/sets/practice-and-progress/review-questions-sets"
 breadcrumb: 
 - title: Sets
-url: /python/docs/sets/
+url: /python/sets/
 ---
 
 To learn more about using the `while loop` statement in Python, please visit **[Control Flow Statements: while loop](/python/sets)
@@ -30,3 +30,13 @@ To learn more about using the `while loop` statement in Python, please visit **[
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+
+## Related Articles
+
+- [Python Sets Exercises – Practice Problems and Solutions for Beginners](/python/sets/practice-and-progress/exercises-sets)
+- [Python Sets Fill in the Blanks – Interactive Exercises for Beginners](/python/sets/practice-and-progress/fill-blanks-sets)
+- [Python Sets Debugging – Find and Fix Mistakes Exercises for Beginners](/python/sets/practice-and-progress/find-fix-mistakes-sets)
+
+## References
+
+[1] Python Software Foundation, “Data Structures,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/datastructures.html>.

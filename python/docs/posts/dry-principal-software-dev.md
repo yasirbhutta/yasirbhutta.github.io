@@ -1,8 +1,8 @@
 ---
 layout: page
-title: "DRY Principle in Software Development: Avoid Code Repetition"
-description: Master the DRY (Don't Repeat Yourself) principle to write maintainable, efficient code. Learn how to eliminate code duplication, improve readability, and reduce technical debt with practical examples.
-keywords: DRY principle, software development best practices, code reusability, avoid code duplication, maintainable code, software engineering principles, DRY vs WET, programming principles, clean code
+title: "The DRY Principle in Software Development: Reduce Code Duplication"
+description: "Learn how the DRY (Don’t Repeat Yourself) principle helps reduce duplicated code and improve maintainability, with practical guidance and examples."
+keywords: "DRY principle, avoid code duplication, reusable code, software development principles, maintainable code"
 author: "Muhammad Yasir Bhutta"
 toc: toc/python.html
 topic: "strings"

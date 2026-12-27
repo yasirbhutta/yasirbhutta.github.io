@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Analyze Line Charts in Python
-description: Learn how to read, interpret, and analyze line charts in Python, including trends, comparisons, and common mistakes in data visualization.
-keywords: analyze line chart Python, read line chart, interpret data visualization, Matplotlib chart analysis, Python trend analysis, data interpretation, line graph examples
+title: "Analyze Line Charts in Python"
+description: "Learn how to read, interpret, and analyze line charts in Python, including trends, comparisons, and common mistakes in data visualization."
+keywords: "analyze line chart Python, read line chart, interpret data visualization, Matplotlib chart analysis, Python trend analysis, data interpretation, line graph examples"
 ---
 
 ## Contents
@@ -212,3 +212,13 @@ Example: Studying the relationship between study hours and examination marks.
 - Bar Chart = Compare categories.
 - Area Chart = Change over time with emphasis on magnitude.
 - Scatter Plot = Relationship between numerical variables.
+
+## Related Articles
+
+- [Create Line Charts in Python with Matplotlib](/python/plots-python/line-chart/create-line-chart)
+- [Customize Line Charts in Python with Matplotlib](/python/plots-python/line-chart/customization)
+- [Python Line Chart Tutorial - Matplotlib Basics](/python/plots-python/line-chart)
+
+## References
+
+[1] Matplotlib, “User Guide,” [Online]. Available: <https://matplotlib.org/stable/users/index.html>.

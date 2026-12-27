@@ -1,14 +1,14 @@
 ---
 layout: page
-title: Python abstraction MCQs – Test Your OOP Knowledge
-description: Challenge your understanding of Python's Object-Oriented Programming with these multiple-choice questions on abstraction. Ideal for beginners, students, and job seekers to reinforce key OOP concepts.
-keywords: python abstraction, oop in python, python mcqs, abstraction quiz, python multiple choice questions, learn with yasir, yasirbhutta, python classes, python access modifiers, python getter setter, python name mangling, python oop practice, python abstraction tutorial
+title: "Python abstraction MCQs – Test Your OOP Knowledge"
+description: "Challenge your understanding of Python's Object-Oriented Programming with these multiple-choice questions on abstraction. Ideal for beginners, students, and job seekers to reinforce key OOP concepts."
+keywords: "python abstraction, oop in python, python mcqs, abstraction quiz, python multiple choice questions, learn with yasir, yasirbhutta, python classes, python access modifiers, python getter setter, python name mangling, python oop practice, python abstraction tutorial"
 author: Muhammad Yasir Bhutta
 toc: toc/python.html
 topic: "oop-abstraction"
 course: "python"
-prev: /python/docs/oop-abstraction/practice-and-progress/fill-blanks-oop-abstraction.html
-next: /python/docs/oop-abstraction/practice-and-progress/find-fix-mistakes-oop-abstraction.html
+prev: /python/oop-abstraction/practice-and-progress/fill-blanks-oop-abstraction
+next: /python/oop-abstraction/practice-and-progress/find-fix-mistakes-oop-abstraction
 ---
 
 
@@ -302,7 +302,7 @@ D. Delete abstract method
 
 ---
 
-[1]: https://yasirbhutta.github.io/python/docs/oop-encapsulation/ "Encapsulation in Python OOP: A Beginner’s Guide | Learn with Yasir"
+[1]: /python/oop-encapsulation "Encapsulation in Python OOP: A Beginner’s Guide | Learn with Yasir"
 [2]: https://www.geeksforgeeks.org/python/data-abstraction-in-python/ "Data Abstraction in Python - GeeksforGeeks"
 [3]: https://www.boot.dev/blog/python/python-encapsulation-vs-abstraction/ "Python Encapsulation vs Abstraction: What Matters | Boot.dev"
 
@@ -839,3 +839,13 @@ This demonstrates encapsulation (validation hiding), method enforcement (`export
 </details>
 
 **Difficulty:** medium
+
+## Related Articles
+
+- [Python abstraction Exercises – Practice Object-Oriented Programming (OOP)](/python/oop-abstraction/practice-and-progress/exercises-oop-abstraction)
+- [Python Abstraction: Fill-in-the-Blank Practice](/python/oop-abstraction/practice-and-progress/fill-blanks-oop-abstraction)
+- [Python Abstraction Exercises: Find and Fix Mistakes](/python/oop-abstraction/practice-and-progress/find-fix-mistakes-oop-abstraction)
+
+## References
+
+[1] Python Software Foundation, “Classes,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/classes.html>.

@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Python Classes - Find and Fix Mistakes with Code Examples.
-description: Learn how to identify and fix common mistakes in Python classes with this step-by-step guide. Perfect for beginners to understand constructors, instance variables, and methods in object-oriented programming.
-keywords: "find, fix, mistakes, solutions, practice-and-progress"
+title: "Python Classes - Find and Fix Mistakes with Code Examples."
+description: "Learn how to identify and fix common mistakes in Python classes with this step-by-step guide. Perfect for beginners to understand constructors, instance variables, and methods in object-oriented programming."
+keywords: "Python Classes - Find and Fix Mistakes with Code Examples., Python solutions, Python review questions, Python tutorial"
 difficulty: 
 beginner: true
 intermediate: false
@@ -20,3 +20,13 @@ related_challenges:
 - name: Find and Fix Mistakes in Python Classes
 url: ../find-fix-mistakes-classes.md
 ---
+
+## Related Articles
+
+- [Python Exercises for Beginners - Classes and Objects](/python/classes/classes-objects/practice-and-progress/exercises-classes)
+- [Python Classes Fill-in-the-Blanks Practice.](/python/classes/classes-objects/practice-and-progress/fill-blanks-classes)
+- [Find and Fix Mistakes in Python Classes - Common Errors Explained.](/python/classes/classes-objects/practice-and-progress/find-fix-mistakes-classes)
+
+## References
+
+[1] Python Software Foundation, “Classes,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/classes.html>.

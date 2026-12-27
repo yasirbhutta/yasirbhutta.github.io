@@ -1,20 +1,20 @@
 ---
 layout: page
 title: "Python Loop Control – Fill in the Blanks Exercise"
-description: Test your knowledge of Python loop control statements with this fill-in-the-blanks exercise. Practice using break, continue, and else effectively.
-keywords: Python loop control, fill in the blanks Python, break continue else, Python loop exercise, loop control statements, Python coding practice, Python programming quiz, Python blanks worksheet
+description: "Test your knowledge of Python loop control statements with this fill-in-the-blanks exercise. Practice using break, continue, and else effectively."
+keywords: "Python loop control, fill in the blanks Python, break continue else, Python loop exercise, loop control statements, Python coding practice, Python programming quiz, Python blanks worksheet"
 author: "Muhammad Yasir Bhutta"
 toc: toc/python.html
 topic: "loop-control-statements"
 course: "python"
-prev: /python/docs/loop-control-statements/practice-and-progress/true-false-loop-control-statements.html
-next: /python/docs/loop-control-statements/practice-and-progress/mcqs-loop-control-statements.html
+prev: /python/loop-control-statements/practice-and-progress/true-false-loop-control-statements
+next: /python/loop-control-statements/practice-and-progress/mcqs-loop-control-statements
 show_practice_progress: true
 show_mini_project: null
 show_toc: true
 breadcrumb: 
 - title: loop-control-statements
-url: /python/docs/loop-control-statements/
+url: /python/loop-control-statements/
 ---
 
 
@@ -83,3 +83,13 @@ The continue statement skips the rest of the current iteration and moves to the 
 </details>
 
 **Difficulty:** medium
+
+## Related Articles
+
+- [Python Loop Control Exercises – Practice with Code](/python/loop-control-statements/practice-and-progress/exercises-loop-control-statements)
+- [Python Loop Control – Find & Fix Code Errors](/python/loop-control-statements/practice-and-progress/find-fix-mistakes-loop-control-statements)
+- [Python Loop Control MCQs – Break, Continue](/python/loop-control-statements/practice-and-progress/mcqs-loop-control-statements)
+
+## References
+
+[1] Python Software Foundation, “Classes,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/classes.html>.

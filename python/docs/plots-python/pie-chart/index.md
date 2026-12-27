@@ -1,8 +1,8 @@
 ---
 layout: page
 title: "Pie Chart in Python — Matplotlib Examples & Best Practices"
-description: Learn how to create clear, publication-ready pie and donut charts in Python using Matplotlib, pandas and Plotly. Includes examples for labeling, percentages, exploded slices, donut charts, CSV input, and best practices for when to (and when not to) use pie charts.
-keywords: pie chart, pie charts, donut chart, Python, Matplotlib, pandas, Plotly, data visualization, autopct, explode, labels, tutorial, example, CSV, charts
+description: "Learn how to create clear, publication-ready pie and donut charts in Python using Matplotlib, pandas and Plotly. Includes examples for labeling, percentages, exploded slices, donut charts, CSV input, and best practices for when to (and when not to) use pie charts."
+keywords: "pie chart, pie charts, donut chart, Python, Matplotlib, pandas, Plotly, data visualization, autopct, explode, labels, tutorial, example, CSV, charts"
 author: Muhammad Yasir Bhutta
 ---
 
@@ -207,5 +207,13 @@ You will see a pie chart showing the distribution of visitor sources:
 
 ## 📘 **Related Topics**
 
-- [100 Ways to Visualize Data Using Python — Complete Guide](python/lesson-plans/100-data-viz-python.md)
+- [100 Ways to Visualize Data Using Python — Complete Guide](/python/lesson-plans/100-data-viz-python.md)
 - [Bar Chart in Python — Matplotlib Examples & Best Practices](../../02-bar-plots/bar-plots/)
+
+## Related Articles
+
+- [Python Data Visualization - Practice and Progress](/python/plots-python/practice-and-progress)
+
+## References
+
+[1] Matplotlib, “User Guide,” [Online]. Available: <https://matplotlib.org/stable/users/index.html>.

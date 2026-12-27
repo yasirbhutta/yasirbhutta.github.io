@@ -1,8 +1,8 @@
 ---
 layout: page
-title: "Python Name Mangling: Protecting Private Attributes in Classes"
-description: Learn how Python name mangling works to protect private attributes in classes. Understand the syntax, purpose, and differences from single underscore conventions with practical examples.
-keywords: Python name mangling, private attributes Python, __variable Python, class encapsulation Python, Python OOP, name decoration Python, protected vs private Python, Python class attributes
+title: "Python Name Mangling: How Double-Underscore Attributes Work"
+description: "Understand how Python transforms names that begin with two underscores inside a class, why name mangling exists, and how it differs from true privacy."
+keywords: "Python name mangling, double underscore Python, private attributes Python, Python classes, name decoration"
 author: "Muhammad Yasir Bhutta"
 toc: toc/python.html
 topic: "strings"

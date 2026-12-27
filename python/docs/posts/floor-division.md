@@ -1,8 +1,8 @@
 ---
 layout: page
-title: **What is the `//` Operator in Python?**
-description: The `//` operator in Python is the floor division operator. It divides two numbers and returns the quotient, rounded down to the nearest whole number...
-keywords: print, output, down, full, script
+title: "Python Floor Division (`//`): Meaning, Examples, and `/` Comparison"
+description: "Learn how Python’s `//` operator performs floor division, how it differs from `/`, and how the result behaves with positive and negative numbers."
+keywords: "Python floor division, // operator Python, Python division operators, floor division examples, Python arithmetic"
 ---
 # **What is the `//` Operator in Python?**
 

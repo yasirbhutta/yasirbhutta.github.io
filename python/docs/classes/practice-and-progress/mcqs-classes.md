@@ -1,13 +1,13 @@
 ---
 layout: page
-title: Python Classes MCQs - Test Your Knowledge of Object-Oriented Programming.
-description: Challenge your understanding of Python classes with these multiple-choice questions. Perfect for beginners to practice key concepts like class creation, object instances, constructors, and methods in Python.
-keywords: "class, name, self, object, instance, dog, print, init"
+title: "Python Classes MCQs - Test Your Knowledge of Object-Oriented Programming."
+description: "Challenge your understanding of Python classes with these multiple-choice questions. Perfect for beginners to practice key concepts like class creation, object instances, constructors, and methods in Python."
+keywords: "Python Classes MCQs - Test Your Knowledge of Object-Oriented Programming., Python practice and progress, Python quiz questions, Python tutorial"
 toc: toc/python.html
 topic: "classes"
 course: "python"
-prev: /python/docs/classes/practice-and-progress/fill-blanks-classes.html
-next: /python/docs/classes/practice-and-progress/find-fix-mistakes-classes.html
+prev: /python/classes/classes-objects/practice-and-progress/fill-blanks-classes
+next: /python/classes/classes-objects/practice-and-progress/find-fix-mistakes-classes
 ---
 # Multiple-Choice Questions (MCQs)
 
@@ -205,3 +205,13 @@ Error
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+
+## Related Articles
+
+- [Python Exercises for Beginners - Classes and Objects](/python/classes/classes-objects/practice-and-progress/exercises-classes)
+- [Python Classes Fill-in-the-Blanks Practice.](/python/classes/classes-objects/practice-and-progress/fill-blanks-classes)
+- [Find and Fix Mistakes in Python Classes - Common Errors Explained.](/python/classes/classes-objects/practice-and-progress/find-fix-mistakes-classes)
+
+## References
+
+[1] Python Software Foundation, “Classes,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/classes.html>.

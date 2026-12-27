@@ -1,8 +1,8 @@
 ---
 layout: page
 title: "Python map() Function Explained – Syntax, Usage & Real-Life Examples"
-description: Learn how to use Python's map() function with clear syntax, beginner-friendly examples, and real-world applications. Master data transformation efficiently!
-keywords: Python map function, map() in Python, Python map examples, map() syntax, Python data transformation, functional programming Python, lambda with map, Python iterator functions, real-life Python map usage, beginner Python map tutorial
+description: "Learn how to use Python's map() function with clear syntax, beginner-friendly examples, and real-world applications. Master data transformation efficiently!"
+keywords: "Python map function, map() in Python, Python map examples, map() syntax, Python data transformation, functional programming Python, lambda with map, Python iterator functions, real-life Python map usage, beginner Python map tutorial"
 author: Muhammad Yasir Bhutta
 course: python
 topic: built-in-functions
@@ -106,3 +106,13 @@ print("Sum:", sum(numbers))  # Output: Sum: 150
 ## 📘 **Related Topics**
 
 - [Python Built-in Functions](/python/built-in-functions)
+
+## Related Articles
+
+- [Python filter() Function - Complete Guide with Examples & Real-World Uses](/python/built-in-functions/filter)
+- [Python Built-in Functions – Complete Guide with Examples, MCQs, and Practice](/python/built-in-functions)
+- [Python zip() Function: Syntax, Usage & Practical Examples for Beginners](/python/built-in-functions/zip)
+
+## References
+
+[1] Python Software Foundation, “More Control Flow Tools,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/controlflow.html>.

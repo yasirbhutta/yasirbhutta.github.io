@@ -2,19 +2,19 @@
 layout: page
 title: "Python Functions MCQs – Multiple Choice Questions for Practice and Learning"
 description: "Test and improve your understanding of Python functions with these multiple choice questions. Practice function definitions, parameters, arguments, return statements, and more with beginner-friendly MCQs and detailed answers. Ideal for students and Python learners."
-keywords: Python functions MCQs, Python function multiple choice questions, Python function quiz, Python function practice, Python programming MCQs, Python function parameters, Python function arguments, Python return statement, Python
+keywords: "Python functions MCQs, Python function multiple choice questions, Python function quiz, Python function practice, Python programming MCQs, Python function parameters, Python function arguments, Python return statement, Python"
 author: "Muhammad Yasir Bhutta"
 toc: toc/python.html
 topic: "functions"
 course: "python"
-prev: "/python/docs/functions/practice-and-progress/fill-blanks-functions.html"
-next: "/python/docs/functions/practice-and-progress/find-fix-mistakes-functions.html"
+prev: "/python/functions/practice-and-progress/fill-blanks-functions"
+next: "/python/functions/practice-and-progress/find-fix-mistakes-functions"
 show_practice_progress: true
 show_mini_project: null
 show_toc: true
 breadcrumb: 
 - title: Functions
-url: /python/docs/functions/
+url: /python/functions/
 ---
 
 
@@ -323,3 +323,13 @@ Functions return None by default if no return statement is provided.
 </details>
 
 **Difficulty:** easy
+
+## Related Articles
+
+- [Python functions Exercises – Practice Problems and Solutions for Beginners](/python/functions/practice-and-progress/exercises-functions)
+- [Fill in the Blanks: Python Functions - Test Your Knowledge](/python/functions/practice-and-progress/fill-blanks-functions)
+- [Python functions Debugging – Find and Fix Mistakes Exercises for Beginners](/python/functions/practice-and-progress/find-fix-mistakes-functions)
+
+## References
+
+[1] Python Software Foundation, “More Control Flow Tools,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/controlflow.html>.

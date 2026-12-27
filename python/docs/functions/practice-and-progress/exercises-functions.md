@@ -1,20 +1,20 @@
 ---
 layout: page
-title: Python functions Exercises – Practice Problems and Solutions for Beginners
-description: Sharpen your Python skills with beginner-friendly functions exercises. Practice set operations, membership, and manipulation with interactive problems and solutions. Perfect for students and developers learning Python functions.
-keywords: Python functions exercises, Python set practice, Python set operations, Python set problems, Python set solutions, learn Python functions, Python set membership, Python set manipulation, Python programming exercises, beginner Python functions
+title: "Python functions Exercises – Practice Problems and Solutions for Beginners"
+description: "Sharpen your Python skills with beginner-friendly functions exercises. Practice set operations, membership, and manipulation with interactive problems and solutions. Perfect for students and developers learning Python functions."
+keywords: "Python functions exercises, Python set practice, Python set operations, Python set problems, Python set solutions, learn Python functions, Python set membership, Python set manipulation, Python programming exercises, beginner Python functions"
 author: Muhammad Yasir Bhutta
 toc: toc/python.html
 topic: functions
 course: python
-prev: "/python/docs/functions/practice-and-progress/find-fix-mistakes-functions.html"
-next: "/python/docs/functions/practice-and-progress/mini-projects-functions.html"
+prev: "/python/functions/practice-and-progress/find-fix-mistakes-functions"
+next: "/python/functions/practice-and-progress/mini-projects-functions"
 show_practice_progress: true
 show_mini_project:
 show_toc: true
 breadcrumb:
 - title: functions
-url: "/python/docs/functions/"
+url: "/python/functions/"
 ---
 
 ## Coding Exercises
@@ -301,3 +301,13 @@ Write a function `fibonacci(n)` that returns the nth Fibonacci number.
 ```
 
 **Difficulty:** intermediate
+
+## Related Articles
+
+- [Fill in the Blanks: Python Functions - Test Your Knowledge](/python/functions/practice-and-progress/fill-blanks-functions)
+- [Python functions Debugging – Find and Fix Mistakes Exercises for Beginners](/python/functions/practice-and-progress/find-fix-mistakes-functions)
+- [Python Functions MCQs – Multiple Choice Questions for Practice and Learning](/python/functions/practice-and-progress/mcqs-functions)
+
+## References
+
+[1] Python Software Foundation, “More Control Flow Tools,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/controlflow.html>.

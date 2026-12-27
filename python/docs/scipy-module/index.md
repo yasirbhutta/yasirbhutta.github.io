@@ -1,8 +1,8 @@
 ---
 layout: page
 title: "Python Programming for Mathematics: Basic Arithmetic and Algebra"
-description: Master SciPy for advanced scientific computing in Python! Learn optimization, signal processing, statistics, and linear algebra with practical examples. Essential for engineers, researchers, and data scientists.
-keywords: SciPy Python, SciPy tutorial, SciPy examples, scientific computing Python, SciPy optimization, SciPy signal processing, SciPy statistics, SciPy linear algebra, SciPy FFT, SciPy interpolation, SciPy integration, SciPy sparse matrices, SciPy special functions, SciPy vs NumPy, SciPy installation, SciPy documentation, Python scientific library, SciPy for engineers, SciPy for data science, SciPy advanced techniques
+description: "Master SciPy for advanced scientific computing in Python! Learn optimization, signal processing, statistics, and linear algebra with practical examples. Essential for engineers, researchers, and data scientists."
+keywords: "SciPy Python, SciPy tutorial, SciPy examples, scientific computing Python, SciPy optimization, SciPy signal processing, SciPy statistics, SciPy linear algebra, SciPy FFT, SciPy interpolation, SciPy integration, SciPy sparse matrices, SciPy special functions, SciPy vs NumPy, SciPy installation, SciPy documentation, Python scientific library, SciPy for engineers, SciPy for data science, SciPy advanced techniques"
 author: Muhammad Yasir Bhutta
 course: python
 topic: scipy-module
@@ -12,7 +12,7 @@ show_practice_progress: false
 show_mini_project: false
 breadcrumb: 
 - title: Math
-url: /python/docs/python-mathematics.html
+url: /python/python-mathematics
 ---
 
 ## SciPy in Python
@@ -263,3 +263,13 @@ Using `SciPy` for statistics and probability provides a comprehensive toolkit fo
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+
+## Related Articles
+
+- [Python Performance](/python/best-practices)
+- [Python List, Set and Dict Comprehensions](/python/comprehensions)
+- [Data Visualization in Python](/python/data-visualization)
+
+## References
+
+[1] SciPy, “User Guide,” [Online]. Available: <https://docs.scipy.org/doc/scipy/tutorial/>.

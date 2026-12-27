@@ -1,14 +1,14 @@
 ---
 layout: page
 title: "Python Quick Guide – Learn Python Basics Fast with Examples"
-description: Get started with Python quickly! This easy-to-follow Python quick guide covers syntax, data types, loops, functions, and more with practical examples. Perfect for beginners.
-keywords: Python quick guide, Python basics, Python tutorial, learn Python fast, Python syntax, Python for beginners, Python examples, Python programming, Python data types, Python functions
+description: "Get started with Python quickly! This easy-to-follow Python quick guide covers syntax, data types, loops, functions, and more with practical examples. Perfect for beginners."
+keywords: "Python quick guide, Python basics, Python tutorial, learn Python fast, Python syntax, Python for beginners, Python examples, Python programming, Python data types, Python functions"
 author: Muhammad Yasir Bhutta
 course: python
 topic: quick-quide
 toc: toc/python.html
 prev: /python/
-next: /python/docs/tools.html
+next: /python/tools
 breadcrumb: 
 - title: Python
 url: /python/
@@ -179,9 +179,9 @@ print(area)
 
 **See also:**
 
-- [Variables in Python](variables.md)
+- [Variables in Python](/python/variables)
 
-[Learn more...](variables/)
+[Learn more...](/python/variables)
 
 ## Types of Data
 
@@ -256,7 +256,7 @@ print(type(is_hungry))  # Output: <class 'bool'>
 
 - [Video: Use of type() function in Python](https://youtu.be/6fXy1ZpQc8c?si=CjWxHfsAXp1B0-sy)
 
-[Learn more...](data-types/)
+[Learn more...](/python/data-types)
 
 ### Operators
 
@@ -292,7 +292,7 @@ is_greater = 12 > 9  # True
 is_less_or_equal = 5 <= 5  # True
 ```
 
-[Learn more..](operators/)
+[Learn more..](/python/operators)
 
 ## Input and Output
 
@@ -367,8 +367,8 @@ print(f"The sum of {a} and {b} is {a + b}.")
 **See also:**
 
 - [Python `print` Function](/python/input-output/print)
-- [F-Strings in Python](input-outpunt/f-string.md)
-- [Python `input()` Function](input-oupt/input.md)
+- [F-Strings in Python](/python/input-output/f-string)
+- [Python `input()` Function](/python/input-output/input)
 
 ## Control Flow
 
@@ -454,7 +454,7 @@ else:
 
 This code will print the message "x is less than 5." to the console.
 
-[Learn more...](if-elif-else/)
+[Learn more...](/python/if-elif-else)
 
 ### Loops
 
@@ -483,7 +483,7 @@ for i in range(5):
 - [Video: Calculate the sum of the first N natural numbers](https://youtu.be/FgMHDLRi_G4)
 - [Video: String as an iterable using for loop](https://youtu.be/uC0bbj08d4A)
 
-[Learn more...](loops-for/)
+[Learn more...](/python/loops-for)
 
 #### while loop
 
@@ -498,7 +498,7 @@ while count <= 10:  # Keep counting as long as we're less than or equal to 10
     count += 1  # Add 1 to the count for the next round
 ```
 
-[Learn more...](loops-while/)
+[Learn more...](/python/loops-while)
 
 ## Defining Functions
 
@@ -544,7 +544,7 @@ greet("Ahmad")  # Output: Hello, Ahmad!
 
 **Key Points:**
 
-- **Parameters:** These are variables passed to the function when it's called. For more details, See [Parameters and Arguments in Python Functions](parameters-arguments.md)
+- **Parameters:** These are variables passed to the function when it's called. For more details, See [Parameters and Arguments in Python Functions](/python/functions/parameters-arguments)
 - **Return Value:** A function can optionally return a value using the `return` statement.
 - **Docstrings:** It's good practice to include a docstring (a string that explains the function's purpose) after the function definition.
 
@@ -578,7 +578,7 @@ print(result)  # Output: 8
    greet("Alice", "Hi")      # Overrides default with "Hi"
    ```
 
-[for more details, see **Functions in Python:\ Complete Guide with Syntax, Examples, and Practice Tasks**](functions/)
+[for more details, see **Functions in Python:\ Complete Guide with Syntax, Examples, and Practice Tasks**](/python/functions)
 
 ## Multiple Choice (Select the best answer)
 
@@ -840,4 +840,8 @@ if x < y:
 - [Python Tutorial - W3Schools](https://www.w3schools.com/python/)
 - [Python for beginners - Training \| Microsoft Learn](https://learn.microsoft.com/en-us/training/paths/beginner-python/)
 
+## Related Articles
 
+- [Python Performance](/python/best-practices)
+- [Python List, Set and Dict Comprehensions](/python/comprehensions)
+- [Data Visualization in Python](/python/data-visualization)

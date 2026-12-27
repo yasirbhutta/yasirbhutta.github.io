@@ -1,8 +1,8 @@
 ---
 layout: page
-title: **Structural Pattern Matching in Python (`match-case`): A Beginner’s Guide**
-description: Learn how to simplify complex conditional logic with Python’s powerful `match-case` syntax! Introduced in Python 3.10, `match-case` is a modern way to...
-keywords: case, print, match, data, matching
+title: "Python `match` and `case`: Structural Pattern Matching Guide"
+description: "Learn Python structural pattern matching with `match` and `case`, introduced in Python 3.10. Understand the syntax and use it to branch on values and patterns."
+keywords: "Python match case, structural pattern matching, match statement Python, Python 3.10, pattern matching examples"
 ---
 # **Structural Pattern Matching in Python (`match-case`): A Beginner’s Guide**  
 *Learn how to simplify complex conditional logic with Python’s powerful `match-case` syntax!*

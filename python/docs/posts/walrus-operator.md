@@ -1,8 +1,8 @@
 ---
 layout: page
-title: **Walrus Operator (`:=`) in Python**
-description: The walrus operator (`:=`) is an assignment expression introduced in Python 3.8. It allows you to assign a value to a variable as part of an expressio...
-keywords: data, print, value, number, script
+title: "Python Walrus Operator (`:=`): Assignment Expressions Explained"
+description: "Learn how Python’s walrus operator (`:=`) assigns a value within an expression. Review examples in conditions, loops, and comprehensions, plus when it can help readability."
+keywords: "Python walrus operator, assignment expression Python, := operator examples, Python 3.8 syntax, assignment in expressions"
 ---
 # **Walrus Operator (`:=`) in Python**
 

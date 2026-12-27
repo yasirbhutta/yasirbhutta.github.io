@@ -2,15 +2,15 @@
 layout: page
 title: "Python Variables: Assignment, Naming Rules, and Examples"
 description: "Learn how Python variables bind names to objects, assign and reassign values, follow identifier rules, and use clear names in practical beginner examples."
-keywords: Python variables, Python variable assignment, Python naming rules, Python identifiers, Python keywords, variable reassignment Python, Python beginner tutorial, Python variable examples
+keywords: "Python variables, Python variable assignment, Python naming rules, Python identifiers, Python keywords, variable reassignment Python, Python beginner tutorial, Python variable examples"
 toc: toc/python.html
 course: python
 topic: variables
-prev: /python/docs/variables/
-next: /python/docs/variables/dynamic-typing.html
+prev: /python/variables/
+next: /python/variables/dynamic-typing
 breadcrumb: 
 - title: Variables
-url: /python/docs/variables/
+url: /python/variables/
 ---
 
 ## What You Will Learn

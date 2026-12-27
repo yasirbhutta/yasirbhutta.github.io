@@ -1,8 +1,8 @@
 ---
 layout: page
 title: "Python While Loops: Syntax, Examples & Best Practices"
-description: Learn how to use Python while loops with clear examples, syntax rules, and best practices.
-keywords: Python while loop, while loop syntax Python, Python loops tutorial, while loop examples, break and continue Python, Python loop control, while else Python, Python programming loops
+description: "Learn how to use Python while loops with clear examples, syntax rules, and best practices."
+keywords: "Python while loop, while loop syntax Python, Python loops tutorial, while loop examples, break and continue Python, Python loop control, while else Python, Python programming loops"
 author: Muhammad Yasir Bhutta
 course: python
 topic: loops-while
@@ -10,11 +10,11 @@ show_toc: true
 toc: toc/python.html
 show_practice_progress: true
 show_mini_project: true
-prev: /python/docs/loops-for/
-next: /python/docs/loop-control-statements/
+prev: /python/loops-for/
+next: /python/loop-control-statements/
 breadcrumb: 
 - title: Control Flow
-url: /python/docs/control-flow/
+url: /python/control-flow/
 ---
 
 ## Table of Contents
@@ -242,11 +242,20 @@ The sum of all numbers is: 35
 ## 📘 **Related Topics**
 
 * **Python FOR Loops** – A `for` loop in Python is a programming statement that repeats a block of code a fixed number of times.
-  👉 [Learn more](../loops-for/)
+  👉 [Learn more](/python/loops-for)
 * **Python Loop Control Statements** – Learn about Break, Continue & Pass. 
-  👉 [Learn more](../loop-control-statements/)
+  👉 [Learn more](/python/loop-control-statements)
 * **Python else Clause in Loops** – In Python, the `else` clause can be used with loops (`for` and `while`).
-  👉 [Learn more](../else-clauses-on-loops/)
+  👉 [Learn more](/python/else-clauses-on-loops)
 * **Match Statement (Python 3.10+)** – Introduced in Python 3.10, **`match-case`** is a modern way to handle data-driven decision-making.
-  👉 [Learn more](../match-statement/)
+  👉 [Learn more](/python/match-statement)
 
+## Related Articles
+
+- [Python Performance](/python/best-practices)
+- [Python List, Set and Dict Comprehensions](/python/comprehensions)
+- [Data Visualization in Python](/python/data-visualization)
+
+## References
+
+[1] Python Software Foundation, “More Control Flow Tools,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/controlflow.html>.

@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Glossary for Data Analytics
-description: - Glossary for Data Analytics - confusion matrix - nominal column - F1 score - harmonic mean A confusion matrix is a table used to evaluate the perfor...
-keywords: mean, score, precision, recall, harmonic
+title: "Glossary for Data Analytics"
+description: "A confusion matrix is a table used to evaluate the performance of a classification model, especially in supervised machine learning. It provides a detailed…"
+keywords: "Glossary for Data Analytics, Python ., Python tutorial"
 ---
 # Glossary for Data Analytics
 
@@ -134,3 +134,13 @@ The harmonic mean speed, rather than the arithmetic mean, better reflects the ov
 \]
 
 Thus, the harmonic mean speed here is 80 km/h, which accurately captures the effective speed over the whole journey.
+
+## Related Articles
+
+- [Python Performance](/python/best-practices)
+- [Python List, Set and Dict Comprehensions](/python/comprehensions)
+- [Data Visualization in Python](/python/data-visualization)
+
+## References
+
+[1] Python Software Foundation, “The Python Tutorial,” Python Documentation. [Online]. Available: <https://docs.python.org/3/tutorial/>.

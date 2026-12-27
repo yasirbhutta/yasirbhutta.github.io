@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Powerful Python One-Liners
-description: Here are some powerful Python one-liners with examples to help you understand how they work. 1. Swap Two Variables a, b = 5, 10 a, b = b, a print(a, b...
-keywords: print, output, list, data, one
+title: "Useful Python One-Liners: Short Code Examples Explained"
+description: "Explore concise Python one-liners for common tasks involving variables, conditional expressions, strings, lists, filtering, and sorting."
+keywords: "Python one-liners, short Python code, Python code examples, Python list operations, Python string operations"
 ---
 # Powerful Python One-Liners
 

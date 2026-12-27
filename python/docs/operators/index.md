@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Python Operators Explained with Examples | Arithmetic, Logical, Comparison & More
-description: Master Python operators with clear examples. Learn how arithmetic, assignment, logical, comparison, identity, membership, and bitwise operators work in Python.
-keywords: python operators, python arithmetic operators, logical operators in python, comparison operators, python operator examples, python bitwise operators, assignment operators, identity operators, membership operators, python programming basics, python tutorials
+title: "Python Operators Explained with Examples | Arithmetic, Logical, Comparison & More"
+description: "Master Python operators with clear examples. Learn how arithmetic, assignment, logical, comparison, identity, membership, and bitwise operators work in Python."
+keywords: "python operators, python arithmetic operators, logical operators in python, comparison operators, python operator examples, python bitwise operators, assignment operators, identity operators, membership operators, python programming basics, python tutorials"
 toc: toc/python.html
 author: Muhammad Yasir Bhutta
 course: python
@@ -10,11 +10,11 @@ topic: operators
 show_toc: true
 show_practice_progress: true
 show_mini_project: false
-prev: /python/docs/basics/
-next: /python/docs/operators/practice-and-progress/find-fix-mistakes-variables.html
+prev: /python/basics/
+next: /python/operators/practice-and-progress/find-fix-mistakes-variables
 breadcrumb: 
 - title: Operators
-url: /python/docs/operators/
+url: /python/operators/
 ---
 
 ## Table of Contents
@@ -337,3 +337,7 @@ This code will print the unique identifiers for the variables `x` and `y`. If yo
 
 
 ‌
+
+## Related Articles
+
+- [Python Comparison Chaining Explained (0 < amount < balance) with Examples](/python/operators/python-comparison-chaining-explained)

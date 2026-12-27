@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Python Line Chart Tutorial - Matplotlib Basics
-description: Learn how to create, customize, and interpret line charts in Python using Matplotlib with practical examples, exercises, and beginner-friendly guidance.
-keywords: Python line chart, Matplotlib line plot, Python data visualization, plotting in Python, line graph tutorial, beginner Python charts, Matplotlib tutorial, Python chart examples
+title: "Python Line Chart Tutorial - Matplotlib Basics"
+description: "Learn how to create, customize, and interpret line charts in Python using Matplotlib with practical examples, exercises, and beginner-friendly guidance."
+keywords: "Python line chart, Matplotlib line plot, Python data visualization, plotting in Python, line graph tutorial, beginner Python charts, Matplotlib tutorial, Python chart examples"
 ---
 
 ## Lesson Overview
@@ -183,3 +183,12 @@ A university records the pass percentage for each year.
 - Purpose: Monitor academic performance.
 - Why a line chart? It helps identify long-term improvement or decline.
 
+## Related Articles
+
+- [Analyze Line Charts in Python](/python/plots-python/line-chart/analyze-line-chart)
+- [Create Line Charts in Python with Matplotlib](/python/plots-python/line-chart/create-line-chart)
+- [Customize Line Charts in Python with Matplotlib](/python/plots-python/line-chart/customization)
+
+## References
+
+[1] Matplotlib, “User Guide,” [Online]. Available: <https://matplotlib.org/stable/users/index.html>.

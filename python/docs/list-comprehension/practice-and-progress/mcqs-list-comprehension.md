@@ -1,19 +1,19 @@
 ---
 layout: page
 title: "Python List Comprehension MCQs – Multiple Choice Questions for Practice and Learning"
-description: Test and improve your understanding of Python dictionaries with these multiple choice questions. Practice key concepts like key-value pairs, dictionary methods, and data manipulation with beginner-friendly MCQs and detailed answers. Ideal for students and Python learners.
-keywords: Python dictionaries MCQs, Python dictionary multiple choice questions, Python dictionary quiz, Python dictionary methods, Python key-value pairs, Python programming MCQs, Python dictionary exercises, beginner Python dictionaries, Python coding practice,
+description: "Test and improve your understanding of Python dictionaries with these multiple choice questions. Practice key concepts like key-value pairs, dictionary methods, and data manipulation with beginner-friendly MCQs and detailed answers. Ideal for students and Python learners."
+keywords: "Python dictionaries MCQs, Python dictionary multiple choice questions, Python dictionary quiz, Python dictionary methods, Python key-value pairs, Python programming MCQs, Python dictionary exercises, beginner Python dictionaries, Python coding practice,"
 author: "Muhammad Yasir Bhutta"
 toc: toc/python.html
 topic: "list-comprehension"
 course: "python"
-prev: "/python/docs/list-comprehension/"
+prev: "/python/list-comprehension/"
 show_practice_progress: null
 show_mini_project: null
 show_toc: true
 breadcrumb: 
 - title: Dictionaries
-url: /python/docs/list-comprehension/
+url: /python/list-comprehension/
 ---
 
 
@@ -397,3 +397,11 @@ It skips 'E' and 'O', and converts remaining to lowercase.
 </details>
 
 **Difficulty:** hard
+
+## Related Articles
+
+- [Python List Comprehension: Syntax, Examples & Real-World Uses](/python/list-comprehension)
+
+## References
+
+[1] Python Software Foundation, “Data Structures,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/datastructures.html>.

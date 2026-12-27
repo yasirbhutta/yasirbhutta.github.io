@@ -1,20 +1,20 @@
 ---
 layout: page
 title: "Python for Loops – Fill in the Blanks Exercises for Beginners"
-description: Practice Python for loops with fill-in-the-blank exercises designed for beginners. Reinforce loop structure, syntax, and logic through interactive and engaging questions.
-keywords: Python for loop fill in the blanks, Python loop exercises, beginner Python loops, Python iteration practice, for loop syntax Python, Python fill in the blank coding, Python loop structure, loop logic Python
+description: "Practice Python for loops with fill-in-the-blank exercises designed for beginners. Reinforce loop structure, syntax, and logic through interactive and engaging questions."
+keywords: "Python for loop fill in the blanks, Python loop exercises, beginner Python loops, Python iteration practice, for loop syntax Python, Python fill in the blank coding, Python loop structure, loop logic Python"
 author: "Muhammad Yasir Bhutta"
 toc: toc/python.html
 topic: "loops-for"
 course: "python"
-prev: /python/docs/loops-for/practice-and-progress/true-false-loops-for.html
-next: /python/docs/loops-for/practice-and-progress/mcqs-loops-for.html
+prev: /python/loops-for/practice-and-progress/true-false-loops-for
+next: /python/loops-for/practice-and-progress/mcqs-loops-for
 show_practice_progress: true
 show_mini_project: null
 show_toc: true
 breadcrumb: 
 - title: loops-for
-url: /python/docs/loops-for/
+url: /python/loops-for/
 ---
 
 
@@ -99,3 +99,13 @@ Nested loops are useful when you need to iterate through multi-dimensional data 
 </details>
 
 **Difficulty:** hard
+
+## Related Articles
+
+- [Python for Loop Exercises – Practice Iteration with Coding Tasks](/python/loops-for/practice-and-progress/exercises-loops-for)
+- [Find and Fix Mistakes – Python for Loops Debugging Practice](/python/loops-for/practice-and-progress/find-fix-mistakes-loops-for)
+- [Python for Loops MCQs – Multiple Choice Questions for Practice](/python/loops-for/practice-and-progress/mcqs-loops-for)
+
+## References
+
+[1] Python Software Foundation, “More Control Flow Tools,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/controlflow.html>.

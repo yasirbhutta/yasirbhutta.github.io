@@ -1,19 +1,19 @@
 ---
 layout: page
 title: "Python f-Strings with = and Format Specifiers (Debugging Made Easy)"
-description: Learn how to use Python f-strings with the = symbol and format specifiers to simplify debugging and output formatting.
-keywords: python f-strings, f-string equals sign, python debugging f-string, format specifiers in f-strings, python 3.12 f-string, expression in f-string, python string formatting, python print debug
+description: "Learn how to use Python f-strings with the = symbol and format specifiers to simplify debugging and output formatting."
+keywords: "python f-strings, f-string equals sign, python debugging f-string, format specifiers in f-strings, python 3.12 f-string, expression in f-string, python string formatting, python print debug"
 course: python
 topic: input-output
 show_toc: true
 toc: toc/python.html
 show_practice_progress: true
 show_mini_project: false
-prev: /python/docs/input-output/f-string.html
-next: /python/docs/input-output/input.html
+prev: /python/input-output/f-string
+next: /python/input-output/input
 breadcrumb: 
 - title: Input - Output
-url: /python/docs/input-output/
+url: /python/input-output/
 ---
 
 ## ✅ **`=` for Debugging + Format Specifiers**
@@ -158,6 +158,14 @@ print(f"{score/10=:.2f}")
 * **F-Strings in Python** – F-strings (formatted string literals) are a feature introduced in Python 3.6 that provide a concise and readable way to embed expressions inside string literals. 
   👉 [Learn more](/python/input-output/f-string)
 * [**Python `print` Function**](/python/input-output/print)
-* [`input()` Function](/python/input-output/input) 
+* [`input()` Function](/python/input-output/input)
 
+## Related Articles
 
+- [Python 3.12 F-Strings: PEP 701 Enhancements and Examples](/python/input-output/f-string-enhancement)
+- [Python Input & Output: F-Strings in Python](/python/input-output/f-string)
+- [Python Input & Output: print(), input(), and f-strings Guide](/python/input-output)
+
+## References
+
+[1] Python Software Foundation, “Input and Output,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/inputoutput.html>.

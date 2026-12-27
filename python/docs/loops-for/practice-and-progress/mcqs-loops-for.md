@@ -1,20 +1,20 @@
 ---
 layout: page
-title: Python for Loops MCQs – Multiple Choice Questions for Practice
-description: Test your understanding of Python for loops with multiple choice questions. These beginner-friendly MCQs cover loop syntax, iteration, range, and nested loops in Python.
-keywords: Python for loop MCQs, Python loop quiz, for loop multiple choice questions, Python loop test, beginner Python quiz, Python for loop practice, Python iteration MCQ, Python range questions
+title: "Python for Loops MCQs – Multiple Choice Questions for Practice"
+description: "Test your understanding of Python for loops with multiple choice questions. These beginner-friendly MCQs cover loop syntax, iteration, range, and nested loops in Python."
+keywords: "Python for loop MCQs, Python loop quiz, for loop multiple choice questions, Python loop test, beginner Python quiz, Python for loop practice, Python iteration MCQ, Python range questions"
 author: "Muhammad Yasir Bhutta"
 toc: toc/python.html
 topic: "loops-for"
 course: "python"
-prev: "/python/docs/loops-for/practice-and-progress/fill-blanks-loops-for.html"
-next: "/python/docs/loops-for/practice-and-progress/find-fix-mistakes-loops-for.html"
+prev: "/python/loops-for/practice-and-progress/fill-blanks-loops-for"
+next: "/python/loops-for/practice-and-progress/find-fix-mistakes-loops-for"
 show_practice_progress: true
 show_mini_project: null
 show_toc: true
 breadcrumb: 
 - title: loops-for
-url: /python/docs/loops-for/
+url: /python/loops-for/
 ---
 
 
@@ -453,3 +453,13 @@ It squares each number from 0 to 4.
 </details>
 
 **Difficulty:** hard
+
+## Related Articles
+
+- [Python for Loop Exercises – Practice Iteration with Coding Tasks](/python/loops-for/practice-and-progress/exercises-loops-for)
+- [Python for Loops – Fill in the Blanks Exercises for Beginners](/python/loops-for/practice-and-progress/fill-blanks-loops-for)
+- [Find and Fix Mistakes – Python for Loops Debugging Practice](/python/loops-for/practice-and-progress/find-fix-mistakes-loops-for)
+
+## References
+
+[1] Python Software Foundation, “More Control Flow Tools,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/controlflow.html>.

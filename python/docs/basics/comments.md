@@ -2,7 +2,7 @@
 layout: page
 title: "Python Comments: How to Write Single Line and Multi Line Comments"
 description: "Learn how to write Python comments using the # symbol and triple quoted strings. See examples of single line and multi line comments and how comments make code easier to understand."
-keywords: Python comments, single line comments in Python, multi line comments in Python, Python comment syntax, Python basics, Python tutorials for beginners
+keywords: "Python comments, single line comments in Python, multi line comments in Python, Python comment syntax, Python basics, Python tutorials for beginners"
 ---
 ## Comments
 
@@ -31,3 +31,12 @@ print("Hello, World!")
 **See also:**
 
 - [Video: A Comprehensive Guide to Single Line & Multi-Line Comments](https://www.youtube.com/watch?v=W7ixMGE2exc&list=PLKYRx0Ibk7Vi-CC7ik98qT0VKK0F7ikja&index=73)
+
+## Related Articles
+
+- [Python Indentation: Rules, Examples, and Best Practices](/python/basics/indentation)
+- [Python Basics: Python Introduction, Setup, Hello World](/python/basics)
+
+## References
+
+[1] Python Software Foundation, “An Informal Introduction to Python,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/introduction.html>.

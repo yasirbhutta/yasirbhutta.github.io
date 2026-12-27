@@ -1,20 +1,20 @@
 ---
 layout: page
 title: "Python While Loops: MCQs for Practice"
-description: Sharpen your Python while loop skills with multiple-choice questions covering beginner, intermediate, and advanced concepts. Practice loop syntax, iteration, break, continue, and the else clause.
-keywords: Python, while loops, MCQs, multiple choice questions, Python practice, programming quizzes, Python exercises, loops, control flow, break statement, continue statement, else in loops
+description: "Sharpen your Python while loop skills with multiple-choice questions covering beginner, intermediate, and advanced concepts. Practice loop syntax, iteration, break, continue, and the else clause."
+keywords: "Python, while loops, MCQs, multiple choice questions, Python practice, programming quizzes, Python exercises, loops, control flow, break statement, continue statement, else in loops"
 author: "Muhammad Yasir Bhutta"
 toc: toc/python.html
 topic: "loops-while"
 course: "python"
-prev: "/python/docs/loops-while/practice-and-progress/fill-blanks-loops-while.html"
-next: "/python/docs/loops-while/practice-and-progress/find-fix-mistakes-loops-while.html"
+prev: "/python/loops-while/practice-and-progress/fill-blanks-loops-while"
+next: "/python/loops-while/practice-and-progress/find-fix-mistakes-loops-while"
 show_practice_progress: true
 show_mini_project: null
 show_toc: true
 breadcrumb: 
 - title: loops-while
-url: /python/docs/loops-while/
+url: /python/loops-while/
 ---
 
 
@@ -287,3 +287,13 @@ If the condition is False initially, the loop body is skipped entirely.
 </details>
 
 **Difficulty:** easy
+
+## Related Articles
+
+- [Python While Loop Exercises: Practice & Master Loops](/python/loops-while/practice-and-progress/exercises-loops-while)
+- [Python While Loops: Fill in the Blanks Exercises](/python/loops-while/practice-and-progress/fill-blanks-loops-while)
+- [Python While Loops: Find & Fix Mistakes | Debugging Practice](/python/loops-while/practice-and-progress/find-fix-mistakes-loops-while)
+
+## References
+
+[1] Python Software Foundation, “More Control Flow Tools,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/controlflow.html>.

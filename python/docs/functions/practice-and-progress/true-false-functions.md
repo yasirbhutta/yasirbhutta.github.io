@@ -1,8 +1,8 @@
 ---
 layout: page
-title: True or False - Python Functions - Test Your Knowledge.
-description: Test your understanding of Python functions with these true or false questions. Perfect for beginners and intermediates to assess and improve their knowledge of key concepts.
-keywords: "function, answer, python, true, false, keyword, defined, functions"
+title: "True or False - Python Functions - Test Your Knowledge."
+description: "Test your understanding of Python functions with these true or false questions. Perfect for beginners and intermediates to assess and improve their knowledge of key concepts."
+keywords: "True or False - Python Functions - Test Your Knowledge., Python practice and progress, Python review questions, Python tutorial"
 ---
 
 ### True or False: Functions in Python
@@ -60,3 +60,13 @@ keywords: "function, answer, python, true, false, keyword, defined, functions"
 
 18. The `return` statement can be used to exit a function early.  
     **Answer:** True
+
+## Related Articles
+
+- [Python functions Exercises – Practice Problems and Solutions for Beginners](/python/functions/practice-and-progress/exercises-functions)
+- [Fill in the Blanks: Python Functions - Test Your Knowledge](/python/functions/practice-and-progress/fill-blanks-functions)
+- [Python functions Debugging – Find and Fix Mistakes Exercises for Beginners](/python/functions/practice-and-progress/find-fix-mistakes-functions)
+
+## References
+
+[1] Python Software Foundation, “More Control Flow Tools,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/controlflow.html>.

@@ -1,20 +1,20 @@
 ---
 layout: page
-title: Python Sets Fill in the Blanks – Interactive Exercises for Beginners
-description: Practice and master Python sets with interactive fill-in-the-blanks exercises. Strengthen your understanding of set operations, membership, and manipulation. Ideal for beginners and students learning Python.
-keywords: Python sets fill in the blanks, Python sets exercises, Python set operations, Python set practice, learn Python sets, Python programming exercises, beginner Python sets, interactive Python sets, Python set membership, Python set manipulation
+title: "Python Sets Fill in the Blanks – Interactive Exercises for Beginners"
+description: "Practice and master Python sets with interactive fill-in-the-blanks exercises. Strengthen your understanding of set operations, membership, and manipulation. Ideal for beginners and students learning Python."
+keywords: "Python sets fill in the blanks, Python sets exercises, Python set operations, Python set practice, learn Python sets, Python programming exercises, beginner Python sets, interactive Python sets, Python set membership, Python set manipulation"
 author: "Muhammad Yasir Bhutta"
 toc: toc/python.html
 topic: "sets"
 course: "python"
-prev: /python/docs/sets/practice-and-progress/true-false-sets.html
-next: /python/docs/sets/practice-and-progress/mcqs-sets.html
+prev: /python/sets/practice-and-progress/true-false-sets
+next: /python/sets/practice-and-progress/mcqs-sets
 show_practice_progress: true
 show_mini_project: null
 show_toc: true
 breadcrumb: 
 - title: Sets
-url: /python/docs/sets/
+url: /python/sets/
 ---
 
 
@@ -179,3 +179,13 @@ issubset() or <= checks if all elements of one set are contained in another set.
 </details>
 
 **Difficulty:** hard
+
+## Related Articles
+
+- [Python Sets Exercises – Practice Problems and Solutions for Beginners](/python/sets/practice-and-progress/exercises-sets)
+- [Python Sets Debugging – Find and Fix Mistakes Exercises for Beginners](/python/sets/practice-and-progress/find-fix-mistakes-sets)
+- [Python Sets MCQs – Multiple Choice Questions for Practice and Learning](/python/sets/practice-and-progress/mcqs-sets)
+
+## References
+
+[1] Python Software Foundation, “Data Structures,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/datastructures.html>.

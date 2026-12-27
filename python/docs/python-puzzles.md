@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Python Code Examples with Errors (Learning Purposes)
-description: Connect with me: Youtube \| LinkedIn \| WhatsApp Channel \| Web \| Facebook \| Twitter - Python Playlist on Youtube Here are a few Python code example...
-keywords: error, print, code, task, corrected
+title: "Python Code Examples with Errors (Learning Purposes)"
+description: "Connect with me: Youtube \\| LinkedIn \\| WhatsApp Channel \\| Web \\| Facebook \\| Twitter"
+keywords: "Python Code Examples with Errors Learning Purposes, Python ., Python tutorial"
 ---
 # Python Code Examples with Errors (Learning Purposes)
 
@@ -2023,3 +2023,13 @@ value = float("12.34")
 **Task**: Fix the error when reading a non-existent CSV file.
 
 ```python
+
+## Related Articles
+
+- [Python Performance](/python/best-practices)
+- [Python List, Set and Dict Comprehensions](/python/comprehensions)
+- [Data Visualization in Python](/python/data-visualization)
+
+## References
+
+[1] Python Software Foundation, “The Python Tutorial,” Python Documentation. [Online]. Available: <https://docs.python.org/3/tutorial/>.

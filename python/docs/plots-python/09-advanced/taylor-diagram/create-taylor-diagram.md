@@ -1,8 +1,8 @@
 ---
 layout: page
 title: "Taylor Diagram in Python: Compare Multiple Models with Matplotlib & SkillMetrics"
-description: Learn how to create a Taylor Diagram in Python using Matplotlib and SkillMetrics. This guide helps you visualize and compare five models against observed data using correlation, standard deviation, and RMS
-keywords: taylor diagram python, matplotlib taylor diagram, python model comparison, skillmetrics python, data visualization python, standard deviation correlation python, taylor diagram example, evaluate model accuracy python, visualize model performance, python statistics plot
+description: "Learn how to create a Taylor Diagram in Python using Matplotlib and SkillMetrics. This guide helps you visualize and compare five models against observed data using correlation, standard deviation, and RMS"
+keywords: "taylor diagram python, matplotlib taylor diagram, python model comparison, skillmetrics python, data visualization python, standard deviation correlation python, taylor diagram example, evaluate model accuracy python, visualize model performance, python statistics plot"
 author: Muhammad Yasir Bhutta
 course: python
 topic: matplotlib
@@ -11,7 +11,7 @@ toc: toc/python.html
 show_practice_progress: null
 show_mini_project: null
 - title: Python Visualization
-url: /python/lesson-plans/45-day-python-plotting-plan-matplotlib-seaborn-plotly.html
+url: /python/lesson-plans/45-day-python-plotting-plan-matplotlib-seaborn-plotly
 ---
 
 To create a **Taylor diagram** in Python for comparing **five models** against observations, you can use the `skill_metrics` or `taylorDiagram` implementations from various libraries. Here’s a step-by-step using **Matplotlib** and **SkillMetrics**, which is commonly used in the geoscience community.
@@ -146,7 +146,7 @@ import numpy as np
 ```
 
 * `pandas`: for reading and handling tabular data from Excel.
-* `matplotlib.pyplot`: for creating the [polar plot](../polar-plot/) (Taylor diagram).
+* `matplotlib.pyplot`: for creating the [polar plot](/python/plots-python/09-advanced/polar-plot) (Taylor diagram).
 * `numpy`: for numerical operations like standard deviation and correlation.
 
 ---
@@ -326,3 +326,13 @@ This code reads observed and model data from Excel and uses a **Taylor diagram**
   👉 [Learn more](/python/plots-python/09-advanced/taylor-diagram/what-taylor-diagram)
 * **Understanding Variability in Taylor Diagram | Python Matplotlib Tutorial** – Explore the concept of variability in a Taylor Diagram using Python and Matplotlib. Learn how variability helps interpret model performance with practical visualization examples.
   👉 [Learn more](/python/plots-python/09-advanced/taylor-diagram/variability-taylor-diagram)
+
+## Related Articles
+
+- [Boxplot in Matplotlib: Create Box and Whisker Plots in Python](/python/plots-python/09-advanced/taylor-diagram/01-example-taylor-diagram)
+- [Taylor Diagram in Python using Matplotlib and Pandas | Visualize Model Performance](/python/plots-python/09-advanced/taylor-diagram)
+- [Understanding Variability in Taylor Diagram | Python Matplotlib Tutorial](/python/plots-python/09-advanced/taylor-diagram/variability-taylor-diagram)
+
+## References
+
+[1] Matplotlib, “User Guide,” [Online]. Available: <https://matplotlib.org/stable/users/index.html>.

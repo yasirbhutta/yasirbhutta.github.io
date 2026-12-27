@@ -1,8 +1,8 @@
 ---
 layout: page
 title: "Mini Projects Using Python Variables | Practice & Progress"
-description: Build practical mini‑projects that reinforce Python variable concepts—covering declaration, assignment, scope, naming, and debugging through real‑world challenges.
-keywords: python mini projects variables, python variables projects, python hands-on variable projects, python project practice variables, python variable challenges mini projects, python projects for beginners, python variable coding projects, real world python variables, python practical variable exercises, learn python variables by project
+description: "Build practical mini‑projects that reinforce Python variable concepts—covering declaration, assignment, scope, naming, and debugging through real‑world challenges."
+keywords: "python mini projects variables, python variables projects, python hands-on variable projects, python project practice variables, python variable challenges mini projects, python projects for beginners, python variable coding projects, real world python variables, python practical variable exercises, learn python variables by project"
 author: Muhammad Yasir Bhutta
 course: python
 topic: variables
@@ -10,11 +10,11 @@ show_toc: null
 toc: toc/python.html
 show_practice_progress: true
 show_mini_project: false
-prev: /python/docs/variables/practice-and-progress/fill-blanks-variables.html
-next: /python/docs/variables/practice-and-progress/mcqs-variables.html
+prev: /python/variables/practice-and-progress/fill-blanks-variables
+next: /python/variables/practice-and-progress/mcqs-variables
 breadcrumb: 
 - title: Variables
-url: /python/docs/variables/
+url: /python/variables/
 ---
 
 ## **Project: The Dynamic User Profile** 📝
@@ -128,3 +128,13 @@ print("Special Status:", special_status)
 print("New type of 'special_status':", type(special_status))
 print("-" * 20)
 ```
+
+## Related Articles
+
+- [Python Variable Exercises | Hands-On Practice & Progress](/python/variables/practice-and-progress/exercises-variables)
+- [Fill-in-the-Blanks Variables in Python | Practice & Progress](/python/variables/practice-and-progress/fill-blanks-variables)
+- [Find & Fix Variable Mistakes in Python | Practice & Progress](/python/variables/practice-and-progress/find-fix-mistakes-variables)
+
+## References
+
+[1] Python Software Foundation, “Built-in Types,” Python Documentation. [Online]. Available: <https://docs.python.org/3/library/stdtypes.html>.

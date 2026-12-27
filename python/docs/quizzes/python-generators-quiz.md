@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Python Generators Quiz
-description: - Python Quizzes – Test Your Knowledge <iframe src="https://docs.google.com/forms/d/e/1FAIpQLScfkYnnTQW347X82x-b46zl9b0R3UA9tYr6Z3A9-nhEr3lzzw/viewfor...
-keywords: script, adsbygoogle, data, python, iframe
+title: "Python Generators Quiz"
+description: "Practice Generators with focused Python questions and exercises. Review key concepts, test your understanding, and build confidence through hands-on tasks."
+keywords: "Python Generators Quiz, Python quizzes, Python tutorial"
 ---
 # Python Generators Quiz
 
@@ -22,3 +22,11 @@ keywords: script, adsbygoogle, data, python, iframe
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+
+## Related Articles
+
+- [Python Quizzes for Beginners & Advanced | Test Your Skills](/python/quizzes)
+
+## References
+
+[1] Python Software Foundation, “More Control Flow Tools,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/controlflow.html>.

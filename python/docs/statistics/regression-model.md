@@ -1,8 +1,8 @@
 ---
 layout: page
 title: "Introduction to Regression & Regression Models in Python | Tutorial & Examples"
-description: Learn the introduction to regression and regression models in Python. Understand regression concepts, build regression models, and see practical Python examples using scikit-learn and statsmodels.
-keywords: Introduction to Regression, Regression Model Python, Python regression tutorial, Regression modeling in Python, Linear regression Python, Multiple regression Python, Regression analysis Python examples, Scikit-learn regression
+description: "Learn the introduction to regression and regression models in Python. Understand regression concepts, build regression models, and see practical Python examples using scikit-learn and statsmodels."
+keywords: "Introduction to Regression, Regression Model Python, Python regression tutorial, Regression modeling in Python, Linear regression Python, Multiple regression Python, Regression analysis Python examples, Scikit-learn regression"
 author: Muhammad Yasir Bhutta
 ---
 
@@ -220,4 +220,13 @@ print(model.predict([[6]]))
 
 - [Logistic Regression in Python /| Learn Logistic Regression with Examples](/python/statistics/logistic-regression)
 - [Introduction to Confusion Matrix in Python /| Classification Evaluation](/python/statistics/confusion-matrix)
-  
+
+## Related Articles
+
+- [Introduction to Confusion Matrix in Python | Classification Evaluation](/python/statistics/confusion-matrix)
+- [Python Statistics and Machine Learning: Regression and Classification Lessons](/python/statistics)
+- [Logistic Regression in Python | Learn Logistic Regression with Examples](/python/statistics/logistic-regression)
+
+## References
+
+[1] Python Software Foundation, “statistics — Mathematical statistics functions,” Python Documentation. [Online]. Available: <https://docs.python.org/3/library/statistics.html>.

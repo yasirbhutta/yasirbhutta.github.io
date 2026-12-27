@@ -15,3 +15,13 @@ Explore these lessons to learn how Python can help describe data, build predicti
 - [Logistic Regression in Python](/python/statistics/logistic-regression) — Understand how logistic regression estimates probabilities for classification tasks.
 - [The Sigmoid Function in Python](/python/statistics/sigmoid-function) — Learn how the sigmoid function maps values to probabilities and supports logistic regression.
 - [Confusion Matrix in Python](/python/statistics/confusion-matrix) — Evaluate a classification model using true positives, false positives, true negatives, and false negatives.
+
+## Related Articles
+
+- [Introduction to Confusion Matrix in Python | Classification Evaluation](/python/statistics/confusion-matrix)
+- [Logistic Regression in Python | Learn Logistic Regression with Examples](/python/statistics/logistic-regression)
+- [Introduction to Regression & Regression Models in Python | Tutorial & Examples](/python/statistics/regression-model)
+
+## References
+
+[1] Python Software Foundation, “statistics — Mathematical statistics functions,” Python Documentation. [Online]. Available: <https://docs.python.org/3/library/statistics.html>.

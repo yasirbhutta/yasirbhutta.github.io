@@ -1,20 +1,20 @@
 ---
 layout: page
-title: Python functions Debugging – Find and Fix Mistakes Exercises for Beginners
-description: Improve your Python skills by finding and fixing common mistakes in functions code. Practice debugging set operations, membership, and manipulation with beginner-friendly exercises and solutions.
-keywords: Python functions debugging, find and fix mistakes Python functions, Python functions exercises, Python set errors, Python set practice, debug Python functions, Python programming exercises, beginner Python functions, Python set
+title: "Python functions Debugging – Find and Fix Mistakes Exercises for Beginners"
+description: "Improve your Python skills by finding and fixing common mistakes in functions code. Practice debugging set operations, membership, and manipulation with beginner-friendly exercises and solutions."
+keywords: "Python functions debugging, find and fix mistakes Python functions, Python functions exercises, Python set errors, Python set practice, debug Python functions, Python programming exercises, beginner Python functions, Python set"
 author: "Muhammad Yasir Bhutta"
 toc: toc/python.html
 topic: "functions"
 course: "python"
-prev: "/python/docs/functions/practice-and-progress/fill-blanks-functions.html"
-next: "/python/docs/functions/practice-and-progress/find-fix-mistakes-functions.html"
+prev: "/python/functions/practice-and-progress/fill-blanks-functions"
+next: "/python/functions/practice-and-progress/find-fix-mistakes-functions"
 show_practice_progress: true
 show_mini_project: null
 show_toc: true
 breadcrumb: 
 - title: functions
-url: /python/docs/functions/
+url: /python/functions/
 ---
 
 
@@ -469,3 +469,13 @@ print(recursive_sum([1, 2, 3, 4]))
 </details>
 
 **Difficulty:** hard
+
+## Related Articles
+
+- [Python functions Exercises – Practice Problems and Solutions for Beginners](/python/functions/practice-and-progress/exercises-functions)
+- [Fill in the Blanks: Python Functions - Test Your Knowledge](/python/functions/practice-and-progress/fill-blanks-functions)
+- [Python Functions MCQs – Multiple Choice Questions for Practice and Learning](/python/functions/practice-and-progress/mcqs-functions)
+
+## References
+
+[1] Python Software Foundation, “More Control Flow Tools,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/controlflow.html>.

@@ -1,13 +1,13 @@
 ---
 layout: page
-title: polymorphism in Python - True or False Questions with Answers
-description: Test your understanding of Object-Oriented Programming (OOP) in Python with these carefully crafted True or False questions on polymorphism. Great for beginners and intermediate learners to reinforce OOP concepts.
-keywords: Python polymorphism quiz, True or false questions on Python polymorphism, Python OOP polymorphism practice, Object oriented programming in Python, Python polymorphism MCQs, Learn Python polymorphism, Python class and object quiz, Python OOP interview questions, Python coding practice questions, polymorphism concepts in Python
+title: "polymorphism in Python - True or False Questions with Answers"
+description: "Test your understanding of Object-Oriented Programming (OOP) in Python with these carefully crafted True or False questions on polymorphism. Great for beginners and intermediate learners to reinforce OOP concepts."
+keywords: "Python polymorphism quiz, True or false questions on Python polymorphism, Python OOP polymorphism practice, Object oriented programming in Python, Python polymorphism MCQs, Learn Python polymorphism, Python class and object quiz, Python OOP interview questions, Python coding practice questions, polymorphism concepts in Python"
 toc: toc/python.html
 topic: "oop-polymorphism"
 course: "python"
-prev: /python/docs/oop-polymorphism.html
-next: /python/docs/oop-polymorphism/practice-and-progress/mcqs-oop-polymorphism.html
+prev: /python/oop-polymorphism
+next: /python/oop-polymorphism/practice-and-progress/mcqs-oop-polymorphism
 ---
 
 
@@ -124,3 +124,13 @@ The + operator performs concatenation with strings and addition with numbers, sh
 </details>
 
 **Difficulty:** easy
+
+## Related Articles
+
+- [Python OOP polymorphism Coding Exercises for Beginners](/python/oop-polymorphism/practice-and-progress/exercises-oop-polymorphism)
+- [Fill in the Blanks – Python polymorphism Practice Questions](/python/oop-polymorphism/practice-and-progress/fill-blanks-oop-polymorphism)
+- [Find and Fix Mistakes – Python polymorphism Practice Questions.](/python/oop-polymorphism/practice-and-progress/find-fix-mistakes-oop-polymorphism)
+
+## References
+
+[1] Python Software Foundation, “Classes,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/classes.html>.

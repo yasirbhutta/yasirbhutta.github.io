@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Python Multiple Inheritance – OOP Explained with Examples
-description: Learn Python multiple inheritance in object-oriented programming. Understand how classes inherit from multiple parents with clear syntax and real-life examples.
-keywords: Python multiple inheritance, OOP inheritance Python, object oriented programming, Python classes, multiple parent classes, Python inheritance examples, OOP concepts, Python programming tutorial
+title: "Python Multiple Inheritance – OOP Explained with Examples"
+description: "Learn Python multiple inheritance in object-oriented programming. Understand how classes inherit from multiple parents with clear syntax and real-life examples."
+keywords: "Python multiple inheritance, OOP inheritance Python, object oriented programming, Python classes, multiple parent classes, Python inheritance examples, OOP concepts, Python programming tutorial"
 toc: toc/python.html
 author: Muhammad Yasir Bhutta
 course: python
@@ -10,11 +10,11 @@ topic: oop-inheritance
 show_toc: true
 show_practice_progress: true
 show_mini_project: false
-prev: /python/docs/basics/
-next: /python/docs/operators/practice-and-progress/find-fix-mistakes-variables.html
+prev: /python/basics/
+next: /python/operators/practice-and-progress/find-fix-mistakes-variables
 breadcrumb: 
 - title: Inheritance
-url: /python/docs/oop-inheritance/
+url: /python/oop-inheritance/
 ---
 
 ## **1. What is Multiple Inheritance?**
@@ -256,3 +256,12 @@ hero.fly()   # Output: Flying
 - Mixins are your friend for adding features cleanly.
 
 By mastering these concepts, you’ll write flexible and powerful Python code! 🚀
+
+## Related Articles
+
+- [Python Inheritance - Beginner's Guide with Examples](/python/oop-inheritance)
+- [Python MRO (Method Resolution Order) – OOP Guide](/python/oop-inheritance/what-is-mro)
+
+## References
+
+[1] Python Software Foundation, “Classes,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/classes.html>.

@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Say Goodbye to Long If-Elif Chains with Python's Match Case
-description: Imagine you're writing a program, and you need to perform different actions based on various conditions. Often, this leads to a series of if, elif (el...
-keywords: case, match, python, print, https
+title: "Python `match` Statement: Replace Long `if`–`elif` Chains"
+description: "Learn how Python’s `match` statement can handle several value-based cases clearly. Review its syntax, examples, and situations where pattern matching is useful."
+keywords: "Python match statement, match case examples, replace if elif Python, structural pattern matching, Python control flow"
 ---
 # Say Goodbye to Long If-Elif Chains with Python's Match Case
 

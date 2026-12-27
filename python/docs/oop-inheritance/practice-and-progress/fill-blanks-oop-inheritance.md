@@ -1,16 +1,16 @@
 ---
 layout: page
-title: Fill in the Blanks – Python Inheritance Practice Questions
-description: Sharpen your understanding of Object-Oriented Programming with these fill-in-the-blank exercises on Python inheritance. Perfect for students, beginners, and interview prep to reinforce key OOP concepts in Python.
-keywords: Python inheritance fill in the blanks, OOP in Python exercises, Python class and object practice, fill in the blanks Python OOP, object oriented programming Python questions, inheritance in Python quiz, Python programming MCQs, Python OOP practice problems, Python inheritance worksheet, learn Python inheritance concepts
+title: "Fill in the Blanks – Python Inheritance Practice Questions"
+description: "Sharpen your understanding of Object-Oriented Programming with these fill-in-the-blank exercises on Python inheritance. Perfect for students, beginners, and interview prep to reinforce key OOP concepts in Python."
+keywords: "Python inheritance fill in the blanks, OOP in Python exercises, Python class and object practice, fill in the blanks Python OOP, object oriented programming Python questions, inheritance in Python quiz, Python programming MCQs, Python OOP practice problems, Python inheritance worksheet, learn Python inheritance concepts"
 toc: toc/python.html
 topic: "oop-inheritance"
 course: "python"
 show_practice_progress: true
 show_mini_project: null
 show_toc: true
-prev: /python/docs/oop-inheritance/practice-and-progress/fill-blanks-oop-inheritance.html
-next: /python/docs/oop-inheritance/practice-and-progress/mcqs-oop-inheritance.html
+prev: /python/oop-inheritance/practice-and-progress/fill-blanks-oop-inheritance
+next: /python/oop-inheritance/practice-and-progress/mcqs-oop-inheritance
 ---
 
 
@@ -154,4 +154,14 @@ Vehicle
 
 ## Related Resources
 
-- [Learn Inheritance in Python](https://yasirbhutta.github.io/python/docs/oop-inheritance.html)
+- [Learn Inheritance in Python](/python/oop-inheritance)
+
+## References
+
+[1] Python Software Foundation, “Classes,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/classes.html>.
+
+## Related Articles
+
+- [Python OOP Inheritance Coding Exercises for Beginners](/python/oop-inheritance/practice-and-progress/exercises-oop-inheritance)
+- [Find and Fix Mistakes – Python Inheritance Practice Questions.](/python/oop-inheritance/practice-and-progress/find-fix-mistakes-oop-inheritance)
+- [Multiple Choice Questions (MCQs) on Inheritance in Python – OOP Practice](/python/oop-inheritance/practice-and-progress/mcqs-oop-inheritance)

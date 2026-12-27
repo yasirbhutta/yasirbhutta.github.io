@@ -1,14 +1,14 @@
 ---
 layout: page
 title: "Python OOP Review Questions – Object-Oriented Programming Practice"
-description: Test and review your Python OOP knowledge with practice questions on classes, objects, inheritance, polymorphism, encapsulation, and abstraction.
-keywords: Python OOP review questions, object-oriented programming review, Python OOP practice, Python classes quiz, Python inheritance questions, Python polymorphism quiz, encapsulation review, abstraction questions, OOP concepts Python
+description: "Test and review your Python OOP knowledge with practice questions on classes, objects, inheritance, polymorphism, encapsulation, and abstraction."
+keywords: "Python OOP review questions, object-oriented programming review, Python OOP practice, Python classes quiz, Python inheritance questions, Python polymorphism quiz, encapsulation review, abstraction questions, OOP concepts Python"
 author: Muhammad Yasir Bhutta
 course: python
 topic: oop
 toc: toc/python.html
-prev: /python/docs/decorators.html
-next: /python/docs/classes.html
+prev: /python/decorators
+next: /python/classes/classes-objects
 breadcrumb: 
 - title: Python
 url: /python/
@@ -138,3 +138,12 @@ print((t1 + t2).x)
 
 ---
 
+## Related Articles
+
+- [Object-Oriented Programming in Python (OOP): Tutorial](/python/oop)
+- [OOP Lab Exercise in Python: Build a Library Management System](/python/oop/lab-exercise1-oop-python)
+- [OOP Lab Exercise in Python | University Portal System](/python/oop/lab-exercise2-oop-python)
+
+## References
+
+[1] Python Software Foundation, “Classes,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/classes.html>.

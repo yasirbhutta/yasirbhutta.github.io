@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Python Encapsulation MCQs – Test Your OOP Knowledge
-description: Challenge your understanding of Python's Object-Oriented Programming with these multiple-choice questions on encapsulation. Ideal for beginners, students, and job seekers to reinforce key OOP concepts.
-keywords: python encapsulation, oop in python, python mcqs, encapsulation quiz, python multiple choice questions, learn with yasir, yasirbhutta, python classes, python access modifiers, python getter setter, python name mangling, python oop practice, python encapsulation tutorial
+title: "Python Encapsulation MCQs – Test Your OOP Knowledge"
+description: "Challenge your understanding of Python's Object-Oriented Programming with these multiple-choice questions on encapsulation. Ideal for beginners, students, and job seekers to reinforce key OOP concepts."
+keywords: "python encapsulation, oop in python, python mcqs, encapsulation quiz, python multiple choice questions, learn with yasir, yasirbhutta, python classes, python access modifiers, python getter setter, python name mangling, python oop practice, python encapsulation tutorial"
 author: Muhammad Yasir Bhutta
 toc: toc/python.html
 topic: "oop-encapsulation"
@@ -10,8 +10,8 @@ course: "python"
 show_practice_progress: true
 show_mini_project: null
 show_toc: true
-prev: /python/docs/oop-encapsulation/practice-and-progress/fill-blanks-oop-encapsulation.html
-next: /python/docs/oop-encapsulation/practice-and-progress/find-fix-mistakes-oop-encapsulation.html
+prev: /python/oop-encapsulation/practice-and-progress/fill-blanks-oop-encapsulation
+next: /python/oop-encapsulation/practice-and-progress/find-fix-mistakes-oop-encapsulation
 ---
 
 
@@ -274,7 +274,7 @@ What should be done to encapsulate `speed`?
 
 ---
 
-[1]: https://yasirbhutta.github.io/python/docs/oop-encapsulation/ "Encapsulation in Python OOP: A Beginner’s Guide | Learn with Yasir"
+[1]: /python/oop-encapsulation "Encapsulation in Python OOP: A Beginner’s Guide | Learn with Yasir"
 [2]: https://www.geeksforgeeks.org/python/data-abstraction-in-python/ "Data Abstraction in Python - GeeksforGeeks"
 [3]: https://www.boot.dev/blog/python/python-encapsulation-vs-abstraction/ "Python Encapsulation vs Abstraction: What Matters | Boot.dev"
 
@@ -714,3 +714,13 @@ Single underscore `_get_key()` is
 </details>
 
 **Difficulty:** hard
+
+## Related Articles
+
+- [Python Encapsulation Exercises – Practice Object-Oriented Programming (OOP)](/python/oop-encapsulation/practice-and-progress/exercises-oop-encapsulation)
+- [Python Encapsulation Fill-in-the-Blanks Quiz – Practice OOP Concepts](/python/oop-encapsulation/practice-and-progress/fill-blanks-oop-encapsulation)
+- [Fix & Find Mistakes in Python Encapsulation – OOP Debugging Practice](/python/oop-encapsulation/practice-and-progress/find-fix-mistakes-oop-encapsulation)
+
+## References
+
+[1] Python Software Foundation, “Classes,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/classes.html>.

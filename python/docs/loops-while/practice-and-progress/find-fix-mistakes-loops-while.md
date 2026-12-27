@@ -1,20 +1,20 @@
 ---
 layout: page
 title: "Python While Loops: Find & Fix Mistakes | Debugging Practice"
-description: Enhance your Python while loop debugging skills by identifying and correcting common errors in code. Practice with beginner, intermediate, and advanced challenges.
-keywords: Python, while loops, debugging, fix mistakes, find errors, Python practice, programming, coding, Python exercises, loop errors, syntax errors, indentation errors, problem solving
+description: "Enhance your Python while loop debugging skills by identifying and correcting common errors in code. Practice with beginner, intermediate, and advanced challenges."
+keywords: "Python, while loops, debugging, fix mistakes, find errors, Python practice, programming, coding, Python exercises, loop errors, syntax errors, indentation errors, problem solving"
 author: "Muhammad Yasir Bhutta"
 toc: toc/python.html
 topic: "loops-while"
 course: "python"
-prev: "/python/docs/loops-while/practice-and-progress/fill-blanks-loops-while.html"
-next: "/python/docs/loops-while/practice-and-progress/find-fix-mistakes-loops-while.html"
+prev: "/python/loops-while/practice-and-progress/fill-blanks-loops-while"
+next: "/python/loops-while/practice-and-progress/find-fix-mistakes-loops-while"
 show_practice_progress: true
 show_mini_project: null
 show_toc: true
 breadcrumb: 
 - title: loops-while
-url: /python/docs/loops-while/
+url: /python/loops-while/
 ---
 
 
@@ -176,3 +176,13 @@ while counter < 6:
 </details>
 
 **Difficulty:** hard
+
+## Related Articles
+
+- [Python While Loop Exercises: Practice & Master Loops](/python/loops-while/practice-and-progress/exercises-loops-while)
+- [Python While Loops: Fill in the Blanks Exercises](/python/loops-while/practice-and-progress/fill-blanks-loops-while)
+- [Python While Loops: MCQs for Practice](/python/loops-while/practice-and-progress/mcqs-loops-while)
+
+## References
+
+[1] Python Software Foundation, “More Control Flow Tools,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/controlflow.html>.

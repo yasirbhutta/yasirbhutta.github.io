@@ -2,15 +2,15 @@
 layout: page
 title: "Review Questions on Python Encapsulation – Test Your OOP Understanding"
 description: "Reinforce your understanding of encapsulation in Python with these structured review questions. Ideal for students and self-learners to assess their grasp of object-oriented concepts like access control, private variables, and class design."
-keywords: python encapsulation, review questions python, oop review questions, python encapsulation quiz, python oop practice, object-oriented programming, python private attributes, python access modifiers, python classes, python exam preparation, yasirbhutta
+keywords: "python encapsulation, review questions python, oop review questions, python encapsulation quiz, python oop practice, object-oriented programming, python private attributes, python access modifiers, python classes, python exam preparation, yasirbhutta"
 toc: toc/python.html
 topic: "oop-encapsulation"
 course: "python"
 show_practice_progress: true
 show_mini_project: null
 show_toc: true
-prev: /python/docs/oop-encapsulation/practice-and-progress/mini-projects-oop-encapsulation.html
-next: /python/docs/oop-abstraction/
+prev: /python/oop-encapsulation/practice-and-progress/mini-projects-oop-encapsulation
+next: /python/oop-abstraction/
 ---
 
 
@@ -111,3 +111,13 @@ By using the `@property` decorator without defining a setter method.
 **Related resources**
 
 - [Python Read-Only Properties](https://www.pythontutorial.net/python-oop)
+
+## Related Articles
+
+- [Python Encapsulation Exercises – Practice Object-Oriented Programming (OOP)](/python/oop-encapsulation/practice-and-progress/exercises-oop-encapsulation)
+- [Python Encapsulation Fill-in-the-Blanks Quiz – Practice OOP Concepts](/python/oop-encapsulation/practice-and-progress/fill-blanks-oop-encapsulation)
+- [Fix & Find Mistakes in Python Encapsulation – OOP Debugging Practice](/python/oop-encapsulation/practice-and-progress/find-fix-mistakes-oop-encapsulation)
+
+## References
+
+[1] Python Software Foundation, “Classes,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/classes.html>.

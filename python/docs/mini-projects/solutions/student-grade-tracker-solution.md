@@ -1,8 +1,8 @@
 ---
 layout: page
 title: "Student Grade Tracker Solution – Python Mini Project with Code"
-description: Explore the complete Python solution for the Student Grade Tracker mini project. Learn how to implement grade entry, calculation, and file-based data management with clean and beginner-friendly code.
-keywords: Python student grade tracker solution, Python mini project code, grade tracker Python example, student grade management Python, Python file handling project, beginner Python project solution, Python grading system, Python student record program
+description: "Explore the complete Python solution for the Student Grade Tracker mini project. Learn how to implement grade entry, calculation, and file-based data management with clean and beginner-friendly code."
+keywords: "Python student grade tracker solution, Python mini project code, grade tracker Python example, student grade management Python, Python file handling project, beginner Python project solution, Python grading system, Python student record program"
 ---
 
 [Project Details](/python/mini-projects/student-grade-tracker-python-mini-project)
@@ -112,4 +112,12 @@ if __name__ == "__main__":
     main()
 ```
 
+## Related Articles
 
+- [Python Mini-Project: Guess the Number Game](/python/mini-projects/guess-number-game)
+- [Python Mini Projects for Beginners](/python/mini-projects)
+- [Mini Project: Simple Weather App with API Integration](/python/mini-projects/python-weather-app)
+
+## References
+
+[1] Python Software Foundation, “The Python Tutorial,” Python Documentation. [Online]. Available: <https://docs.python.org/3/tutorial/>.

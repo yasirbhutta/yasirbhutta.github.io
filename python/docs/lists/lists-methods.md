@@ -1,11 +1,11 @@
 ---
 layout: page
-title: Python List Methods
-description: Explore all the essential methods for manipulating Python lists. Learn how to add, remove, sort, and search elements with clear examples..
-keywords: Python, lists, methods, append, insert, remove, sort, index, count, pop, del,
+title: "Python List Methods"
+description: "Explore all the essential methods for manipulating Python lists. Learn how to add, remove, sort, and search elements with clear examples.."
+keywords: "Python, lists, methods, append, insert, remove, sort, index, count, pop, del,"
 toc: toc/python.html
-prev: /python/docs/lists/lists-slicing.html
-next: /python/docs/sets/
+prev: /python/lists/lists-slicing
+next: /python/sets/
 course: python
 topic: lists
 show_toc: true
@@ -13,7 +13,7 @@ show_practice_progress: true
 show_mini_project: false
 breadcrumb: 
 - title: Lists
-url: /python/docs/lists/
+url: /python/lists/
 ---
 
 ## Table of Contents
@@ -224,4 +224,8 @@ except IndexError:
 
 - [1] Python Software Foundation, *The Python Tutorial: Data Structures*. \[Online]. Available: [https://docs.python.org/3/tutorial/datastructures.html](https://docs.python.org/3/tutorial/datastructures.html). \[Accessed: May 5, 2025].
 
+## Related Articles
 
+- [Deep Copy in Python – Explained with Examples and Comparison](/python/lists/deep-copy)
+- [Python Lists: Index Method](/python/lists/index-method)
+- [Python Lists Tutorial for Beginners | Learn with Examples](/python/lists)

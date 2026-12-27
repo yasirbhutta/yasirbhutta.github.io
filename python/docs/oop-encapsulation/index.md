@@ -2,18 +2,18 @@
 layout: page
 title: "Encapsulation in Python OOP: A Beginner's Guide"
 description: "Learn Python OOP encapsulation with Beginner's examples! Understand parent & child classes, method overriding, `super()`, and multilevel encapsulation."
-keywords: Python encapsulation tutorial, Python OOP encapsulation, parent and child classes in Python, method overriding in Python, Python `super()` example, multilevel encapsulation Python, Python OOP basics, Python programming for beginners, Python class encapsulation examples
+keywords: "Python encapsulation tutorial, Python OOP encapsulation, parent and child classes in Python, method overriding in Python, Python `super()` example, multilevel encapsulation Python, Python OOP basics, Python programming for beginners, Python class encapsulation examples"
 toc: toc/python.html
 topic: "oop-encapsulation"
 course: "python"
-prev: /python/docs/classes.html
-next: /python/docs/oop-polymorphism/
+prev: /python/classes/classes-objects
+next: /python/oop-polymorphism/
 show_practice_progress: true
 show_mini_project: null
 show_toc: true
 breadcrumb: 
 - title: OOP in Python
-url: /python/docs/oop/
+url: /python/oop/
 ---
 
 ## Table of Contents
@@ -95,12 +95,12 @@ account.withdraw(2000)  # ❌ Insufficient balance
 
 ### 🧱 How It Works:
 
-* `__balance` is a **private variable** ([name mangling](../../posts/name-mangling-python.md) in Python makes it hard to access directly).
+* `__balance` is a **private variable** ([name mangling](/python/posts/name-mangling-python) in Python makes it hard to access directly).
 * You access it **only through methods** like `get_balance()`, `deposit()`, and `withdraw()`.
 
 ### See also:
 
-- [Understanding Name Mangling in Python - Syntax and Purpose](../../posts/name-mangling-python.md)
+- [Understanding Name Mangling in Python - Syntax and Purpose](/python/posts/name-mangling-python)
 - [Python Comparison Chaining Explained (0 < amount < balance) with Examples](/python/operators/python-comparison-chaining-explained)
   
 ---
@@ -176,13 +176,22 @@ thermo.set_celsius(-300)  # Shows warning message
 ## 📘 **Related Topics**
 
 * **Classes and Objects** – Learn how to create and use classes in Python with practical examples.
-  👉 [Learn more](/python/docs/classes.html)
+  👉 [Learn more](/python/classes/classes-objects)
 * **Inheritance in Python** – Learn Python OOP inheritance with Beginner's examples! Understand parent & child classes, method overriding, `super()`, and multilevel inheritance.
-  👉 [Learn more](/python/docs/oop-inheritance/)
+  👉 [Learn more](/python/oop-inheritance)
 * **Polymorphism** – Learn polymorphism in Python OOP with practical examples. Understand method overriding, duck typing, and operator overloading for flexible and reusable code.
-  👉 [Learn more](/python/docs/oop-polymorphism/)
+  👉 [Learn more](/python/oop-polymorphism)
 * **Abstraction and Interfaces** – Learn about abstraction in python
-  👉 [Learn more](/python/docs/oop-abstraction/)
+  👉 [Learn more](/python/oop-abstraction)
 * **Protected Access Level** – Learn about Protected Access Level in python
   👉 [Learn more](/python/oop/protected)
 
+## Related Articles
+
+- [Python Performance](/python/best-practices)
+- [Python List, Set and Dict Comprehensions](/python/comprehensions)
+- [Data Visualization in Python](/python/data-visualization)
+
+## References
+
+[1] Python Software Foundation, “Classes,” Python Tutorial. [Online]. Available: <https://docs.python.org/3/tutorial/classes.html>.

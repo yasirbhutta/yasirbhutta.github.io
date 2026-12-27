@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Data Analysis using Python
-description: Course Title: Data Analysis using Python Duration: 15 Weeks (3 lectures per week) Total Lectures: 45 Target Audience: Beginners to Intermediate learne...
-keywords: lecture, data, analysis, week, introduction
+title: "Data Analysis using Python"
+description: "Target Audience: Beginners to Intermediate learners"
+keywords: "Data Analysis using Python, Python ., Python tutorial"
 ---
 # Data Analysis using Python
 
@@ -373,4 +373,12 @@ This schedule prioritizes **applied learning** with minimal theory lectures. Adj
 - Incorporating SQL for data extraction (e.g., Week 13).  
 - Expanding on cloud tools if needed.
 
+## Related Articles
 
+- [Python Performance](/python/best-practices)
+- [Python List, Set and Dict Comprehensions](/python/comprehensions)
+- [Data Visualization in Python](/python/data-visualization)
+
+## References
+
+[1] Python Software Foundation, “The Python Tutorial,” Python Documentation. [Online]. Available: <https://docs.python.org/3/tutorial/>.
