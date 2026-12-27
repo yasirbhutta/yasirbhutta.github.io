@@ -7,9 +7,7 @@ keywords: "install Jupyter Notebook Android, Pydroid 3 Jupyter, Python on Androi
 
 ## **📺 Video Tutorial: How to: Install Jupyter Notebook on an Android device | Python Tutorial for Beginners**  
 
-{% assign video_type = "short" %}
-{% assign video_id = "b2XNfD3xEwY" %}
-{% include youtube-video.html video_type=video_type video_id=video_id %}
+https://www.youtube.com/embed/b2XNfD3xEwY
 
 ## Install Jupyter Notebook on an Android Device
 
@@ -81,16 +79,18 @@ Follow these steps to install and run Jupyter Notebook on your Android device:
 ## 📘 **Related Topics**
 
 * **PYTHON IDE or Editors** – Learn how to Install python.
-  👉 [Learn more](../docs/tools.md)
+  👉 [Learn more](/python/tools)
 
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1602443888929206"
-     crossorigin="anonymous"></script>
-<ins class="adsbygoogle"
-     style="display:block; text-align:center;"
-     data-ad-layout="in-article"
-     data-ad-format="fluid"
-     data-ad-client="ca-pub-1602443888929206"
-     data-ad-slot="6296238623"></ins>
-<script>
-     (adsbygoogle = window.adsbygoogle || []).push({});
-</script>
+## Related Articles
+
+- [Python Tools and IDEs](/python/tools)
+- [Install and Set Up Python](/python/python-ide-installation)
+- [Python Basics and First Steps](/python/basics)
+
+## References
+
+[1] Project Jupyter, “Installing Jupyter.” [Online]. Available: <https://jupyter.org/install>.
+
+[2] Lider Soft KZ, “Pydroid 3 - IDE for Python 3,” *Google Play*. [Online]. Available: <https://play.google.com/store/apps/details?id=ru.iiec.pydroid3>.
+
+[3] Lider Soft KZ, “Pydroid repository plugin,” *Google Play*. [Online]. Available: <https://play.google.com/store/apps/details?id=ru.iiec.pydroid3.quickinstallrepo>.
