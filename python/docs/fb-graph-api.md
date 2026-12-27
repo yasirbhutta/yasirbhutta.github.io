@@ -8,9 +8,7 @@ toc: toc/python.html
 
 ## How to Publish a Facebook Page Post Using the Facebook Graph API in Python
 
-<div class="yt-video">
-<iframe src="https://www.youtube.com/embed/oSIFwDkBWB4?si=TBpex89UMzdI-P0X" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-</div>
+https://www.youtube.com/embed/oSIFwDkBWB4
 
 ## Overview of Facebook Graph API
 

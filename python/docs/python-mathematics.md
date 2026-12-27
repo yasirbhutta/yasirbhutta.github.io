@@ -38,19 +38,6 @@ Python lets you define variables to represent unknown values, which is helpful w
    ```
 [Learn more ...](/python/mathematics/variables-expressions)
 
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1602443888929206"
-     crossorigin="anonymous"></script>
-<ins class="adsbygoogle"
-     style="display:block; text-align:center;"
-     data-ad-layout="in-article"
-     data-ad-format="fluid"
-     data-ad-client="ca-pub-1602443888929206"
-     data-ad-slot="6296238623"></ins>
-<script>
-     (adsbygoogle = window.adsbygoogle || []).push({});
-</script>
-
-
 ### 3. **Math Library for Advanced Calculations**
 
 The `math` library offers functions for more advanced calculations like square roots, logarithms, trigonometry, and more.
@@ -103,18 +90,6 @@ The `math` library offers functions for more advanced calculations like square r
    ```
 [Learn more ...](/python/data-visualization)
 
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1602443888929206"
-     crossorigin="anonymous"></script>
-<ins class="adsbygoogle"
-     style="display:block; text-align:center;"
-     data-ad-layout="in-article"
-     data-ad-format="fluid"
-     data-ad-client="ca-pub-1602443888929206"
-     data-ad-slot="6296238623"></ins>
-<script>
-     (adsbygoogle = window.adsbygoogle || []).push({});
-</script>
-
 ### 6. **Statistics and Probability with SciPy**
 
 For advanced statistical and probability functions, the `SciPy` library provides tools for distribution, statistical tests, and probability functions.
@@ -148,19 +123,6 @@ For advanced statistical and probability functions, the `SciPy` library provides
    ```
 
 [Learn more ...](/python/sympy-module)
-
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1602443888929206"
-     crossorigin="anonymous"></script>
-<!-- display square -->
-<ins class="adsbygoogle"
-     style="display:block"
-     data-ad-client="ca-pub-1602443888929206"
-     data-ad-slot="9845543342"
-     data-ad-format="auto"
-     data-full-width-responsive="true"></ins>
-<script>
-     (adsbygoogle = window.adsbygoogle || []).push({});
-</script>
 
 ## 📘 **Related Topics**
 

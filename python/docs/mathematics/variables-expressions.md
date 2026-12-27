@@ -3,18 +3,6 @@ layout: page
 title: "Python Programming for Mathematics: Variables and Expressions"
 description: "Learn Python variables & mathematical expressions with clear examples! Understand variable assignment, arithmetic operations, and expression evaluation in Python. Perfect for beginners!"
 keywords: "Python variables, Python expressions, Python variable assignment, Python arithmetic expressions, Python math variables, Python mathematical operations, Python variable examples, Python expression evaluation, Python data types, Python operators, Python beginner math, Python coding basics, Python variable naming rules, Python dynamic typing, Python calculations, Python numeric operations, Python variable scope, Python constants, Python math syntax, Python programming fundamentals"
-author: Muhammad Yasir Bhutta
-course: python
-topic: variables-expressions
-show_toc: true
-toc: toc/python.html
-show_practice_progress: false
-show_mini_project: false
-prev: /python/mathematics/arithmetic-algebra
-next: /python/math-module/
-breadcrumb: 
-- title: Math
-url: /python/python-mathematics
 ---
 
 # Variables and Expressions
