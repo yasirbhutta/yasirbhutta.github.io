@@ -1,3 +1,8 @@
+---
+layout: page
+title: "PostgreSQL Date and Time Functions"
+description: "Work with dates and timestamps, extract date parts and calculate time differences."
+---
 # Student Notes: Date and Time Functions in PostgreSQL
 
 ## 1. Introduction

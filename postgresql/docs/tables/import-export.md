@@ -1,3 +1,8 @@
+---
+layout: page
+title: "Importing and Exporting PostgreSQL Data"
+description: "Move records between PostgreSQL tables and files and check the results."
+---
 # Student Notes: Importing and Exporting Data in PostgreSQL
 
 ## 1. Introduction

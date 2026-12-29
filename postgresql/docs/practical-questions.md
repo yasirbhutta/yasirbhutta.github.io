@@ -1,3 +1,8 @@
+---
+layout: page
+title: "PostgreSQL Administration Practice Problems"
+description: "Design database roles and permissions for students, teachers and administrators in a university."
+---
 ## Administrations
 
 ### Roles and Privileges

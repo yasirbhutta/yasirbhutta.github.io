@@ -1,3 +1,8 @@
+---
+layout: page
+title: "Joining Tables in PostgreSQL"
+description: "Combine related records from multiple tables and compare how different joins handle unmatched rows."
+---
 # Student Notes: JOINS in PostgreSQL
 
 ## 1. Introduction

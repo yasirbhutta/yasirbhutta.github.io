@@ -1,3 +1,8 @@
+---
+layout: page
+title: "CASE Expressions in PostgreSQL"
+description: "Use conditional expressions to label records and return different values based on the data."
+---
 # Student Notes: CASE Expression in PostgreSQL
 
 ## 1. Introduction

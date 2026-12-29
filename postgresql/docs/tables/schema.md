@@ -1,3 +1,8 @@
+---
+layout: page
+title: "PostgreSQL Schemas"
+description: "Organize tables in schemas and use qualified names to find the right database objects."
+---
 # Student Notes: PostgreSQL Schema Management
 
 ## 1. Introduction

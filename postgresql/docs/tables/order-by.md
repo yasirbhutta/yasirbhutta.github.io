@@ -1,3 +1,8 @@
+---
+layout: page
+title: "Sorting Results with ORDER BY in PostgreSQL"
+description: "Sort query results in ascending or descending order using one or more columns."
+---
 # ORDER BY Clause in PostgreSQL
 
 ## 1. Introduction

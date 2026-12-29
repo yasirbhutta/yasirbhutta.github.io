@@ -1,3 +1,8 @@
+---
+layout: page
+title: "Transactions in PostgreSQL"
+description: "Group database changes in a transaction and use COMMIT or ROLLBACK to save or undo them."
+---
 # Student Notes: Transactions in PostgreSQL
 
 ## 1. Introduction

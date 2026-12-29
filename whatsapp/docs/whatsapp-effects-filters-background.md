@@ -1,10 +1,10 @@
 ---
 layout: page
-title: WhatsApp: How to use effects, filters, and backgrounds (Android)
+title: "How to Use WhatsApp Effects, Filters and Backgrounds on Android"
 permalink: /whatsapp/use-effects-filters-backgrounds-android/
 redirect_from:
   - /whatsapp/docs/whatsapp-effects-filters-background
-description: Use effects, filter, or backgrounds - Step 1: Join a video call or open your camera in WhatsApp. - Step 2: Tap effects <span class="icon-image"> !alt...
+description: "Learn how to apply effects, filters and backgrounds to WhatsApp video calls and camera images on Android."
 keywords: span, effects, step, tap, whatsapp
 ---
 # WhatsApp: How to use effects, filters, and backgrounds (Android)

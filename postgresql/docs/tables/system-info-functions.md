@@ -1,3 +1,8 @@
+---
+layout: page
+title: "PostgreSQL System Information Functions"
+description: "Identify the current database, user, schema and server version with SQL queries."
+---
 # Student Notes: System and Information Functions in PostgreSQL
 
 ## 1. Introduction

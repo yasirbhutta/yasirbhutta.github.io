@@ -1,3 +1,8 @@
+---
+layout: page
+title: "PostgreSQL Administration Review Questions"
+description: "Test your understanding of PostgreSQL roles, login permissions and access privileges."
+---
 
 
 ## Administrations

@@ -1,3 +1,8 @@
+---
+layout: page
+title: "Window Functions in PostgreSQL"
+description: "Rank rows and calculate values across related records while keeping individual rows in the result."
+---
 # Student Notes: Window Functions in PostgreSQL
 
 ## 1. Introduction

@@ -1,3 +1,8 @@
+---
+layout: page
+title: "LIMIT and OFFSET in PostgreSQL"
+description: "Restrict the number of rows returned and use a consistent sort order to retrieve successive pages of results."
+---
 # LIMIT and OFFSET in PostgreSQL
 
 ## 1. Introduction

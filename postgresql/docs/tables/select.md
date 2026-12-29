@@ -1,3 +1,8 @@
+---
+layout: page
+title: "Retrieving Data with SELECT in PostgreSQL"
+description: "Choose columns and write SELECT queries to retrieve the records you need from a table."
+---
 # SELECT Statement in PostgreSQL
 
 ## 1. Introduction

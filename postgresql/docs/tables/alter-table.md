@@ -1,3 +1,8 @@
+---
+layout: page
+title: "Changing Tables with ALTER TABLE"
+description: "Modify an existing PostgreSQL table by adding, renaming or changing columns and constraints."
+---
 # Student Notes: ALTER TABLE in PostgreSQL
 
 ## 1. Introduction

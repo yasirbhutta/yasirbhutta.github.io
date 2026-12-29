@@ -1,3 +1,8 @@
+---
+layout: page
+title: "Deleting Rows in PostgreSQL"
+description: "Use DELETE and WHERE to remove selected records and check which rows the condition matches."
+---
 # DELETE Statement in PostgreSQL
 
 ## 1. Introduction

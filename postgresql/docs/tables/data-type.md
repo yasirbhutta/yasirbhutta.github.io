@@ -1,3 +1,8 @@
+---
+layout: page
+title: "PostgreSQL Data Types"
+description: "Choose appropriate types for numbers, text, dates and other values in a PostgreSQL table."
+---
 # Data Types in PostgreSQL
 
 Student Notes | Database Management Systems (DBMS)

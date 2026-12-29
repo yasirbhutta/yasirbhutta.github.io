@@ -1,3 +1,8 @@
+---
+layout: page
+title: "Subqueries in PostgreSQL"
+description: "Use the result of one query inside another to filter records and make comparisons."
+---
 # Student Notes: Subqueries in PostgreSQL
 
 ## 1. Introduction

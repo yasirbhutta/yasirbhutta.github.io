@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Python Programming for Mathematics: Basic Arithmetic and Algebra"
+title: "Scientific Computing with SciPy in Python"
 description: "Master SciPy for advanced scientific computing in Python! Learn optimization, signal processing, statistics, and linear algebra with practical examples. Essential for engineers, researchers, and data scientists."
 keywords: "SciPy Python, SciPy tutorial, SciPy examples, scientific computing Python, SciPy optimization, SciPy signal processing, SciPy statistics, SciPy linear algebra, SciPy FFT, SciPy interpolation, SciPy integration, SciPy sparse matrices, SciPy special functions, SciPy vs NumPy, SciPy installation, SciPy documentation, Python scientific library, SciPy for engineers, SciPy for data science, SciPy advanced techniques"
 author: Muhammad Yasir Bhutta
