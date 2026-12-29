@@ -1,3 +1,8 @@
+---
+layout: page
+title: "PostgreSQL String Functions"
+description: "Transform text, extract substrings and combine values using SQL string functions."
+---
 # Student Notes: String Functions in PostgreSQL
 
 ## 1. Introduction

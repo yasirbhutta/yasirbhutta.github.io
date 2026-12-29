@@ -1,3 +1,8 @@
+---
+layout: page
+title: "Grouping Rows with GROUP BY in PostgreSQL"
+description: "Calculate totals, counts and averages for each group of rows using aggregate functions."
+---
 # Student Notes: GROUP BY Clause in PostgreSQL
 
 ## 1. Introduction

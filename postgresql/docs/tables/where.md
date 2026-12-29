@@ -1,3 +1,8 @@
+---
+layout: page
+title: "Filtering Rows with WHERE in PostgreSQL"
+description: "Write conditions that select only the records you need in a PostgreSQL query."
+---
 # WHERE Clause in PostgreSQL
 
 ## 1. Introduction

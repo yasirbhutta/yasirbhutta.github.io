@@ -1,3 +1,8 @@
+---
+layout: page
+title: "PostgreSQL Table Constraints"
+description: "Use constraints to prevent duplicate keys, missing values and invalid data."
+---
 # Constraints in PostgreSQL
 
 ## 1. Introduction

@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Excel video training
-description: - Download PDF - To access the updated handouts, please click on the following link: https://yasirbhutta.github.io/ms-excel/resources/video-training-e...
+description: "Learn Microsoft Excel through video lessons and download the accompanying training materials."
 keywords: excel, video, data, download, workbook
 ---
 # Excel video training

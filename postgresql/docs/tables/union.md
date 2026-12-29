@@ -1,3 +1,8 @@
+---
+layout: page
+title: "UNION and UNION ALL in PostgreSQL"
+description: "Combine compatible query results and decide whether to preserve duplicate rows."
+---
 # Student Notes: UNION and UNION ALL in PostgreSQL
 
 ## 1. Introduction

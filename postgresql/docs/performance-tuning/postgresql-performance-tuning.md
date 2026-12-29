@@ -1,3 +1,8 @@
+---
+layout: page
+title: "PostgreSQL Performance Tuning"
+description: "Explore factors that slow down PostgreSQL queries and ways to improve database performance."
+---
 # **PostgreSQL Performance Tuning – Student Notes (CLO-3)**
 
 

@@ -1,3 +1,8 @@
+---
+layout: page
+title: "Tables, Rows and Columns in PostgreSQL"
+description: "Learn how a table represents records, how columns describe each field and how rows store individual values."
+---
 
 # Lesson 1.9: Understanding Tables, Rows, Columns and Records
 

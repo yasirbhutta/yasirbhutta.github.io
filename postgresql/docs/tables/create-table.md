@@ -1,3 +1,8 @@
+---
+layout: page
+title: "Creating Tables in PostgreSQL"
+description: "Define columns, data types and constraints with CREATE TABLE and check your table structure."
+---
 # Introduction to Tables in PostgreSQL
 
 Student Notes | Database Management Systems (DBMS)

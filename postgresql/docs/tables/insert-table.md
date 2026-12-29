@@ -1,3 +1,8 @@
+---
+layout: page
+title: "Adding Rows with INSERT in PostgreSQL"
+description: "Add records to a PostgreSQL table using INSERT INTO and check the values you saved."
+---
 # INSERT INTO Statement in PostgreSQL
 
 ## 1. Introduction

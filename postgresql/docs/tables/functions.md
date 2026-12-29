@@ -1,3 +1,8 @@
+---
+layout: page
+title: "PostgreSQL Functions"
+description: "Create and call functions with parameters and return values, then compare them with built-in functions."
+---
 # Student Notes: Functions in PostgreSQL
 
 ## 1. Introduction

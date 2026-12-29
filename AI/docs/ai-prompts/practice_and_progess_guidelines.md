@@ -1,3 +1,8 @@
+---
+layout: page
+title: "Formatting Guidelines for MCQs and Coding Exercises"
+description: "Use Markdown to write consistent question headings, answer choices and programming exercises."
+---
 ## MCQ Formatting Guidelines
 
 ### Mandatory Markdown Format

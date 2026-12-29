@@ -1,3 +1,8 @@
+---
+layout: page
+title: "Updating Rows in PostgreSQL"
+description: "Change existing records with UPDATE and use WHERE to limit the changes to the intended rows."
+---
 # UPDATE Statement in PostgreSQL
 
 ## 1. Introduction

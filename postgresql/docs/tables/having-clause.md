@@ -1,3 +1,8 @@
+---
+layout: page
+title: "Filtering Groups with HAVING in PostgreSQL"
+description: "Filter grouped results using aggregate conditions and compare HAVING with WHERE."
+---
 # Student Notes: HAVING Clause in PostgreSQL
 
 ## 1. Introduction

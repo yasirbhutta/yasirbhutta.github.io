@@ -1,3 +1,8 @@
+---
+layout: page
+title: "Self Joins in PostgreSQL"
+description: "Use table aliases to join a table to itself and compare related records within the same table."
+---
 # Student Notes: SELF JOIN in PostgreSQL
 
 ## 1. Introduction

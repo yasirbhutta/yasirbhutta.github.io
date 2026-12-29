@@ -1,3 +1,8 @@
+---
+layout: page
+title: "PostgreSQL Mathematical Functions"
+description: "Perform calculations and round numeric results with PostgreSQL functions."
+---
 # Student Notes: Mathematical Functions in PostgreSQL
 
 ## 1. Introduction

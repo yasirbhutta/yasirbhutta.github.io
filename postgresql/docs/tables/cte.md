@@ -1,3 +1,8 @@
+---
+layout: page
+title: "Common Table Expressions in PostgreSQL"
+description: "Use WITH to give a query a name and break a complex SQL statement into readable steps."
+---
 # Student Notes: Common Table Expressions (CTEs) in PostgreSQL
 
 ## 1. Introduction

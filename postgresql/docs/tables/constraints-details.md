@@ -1,3 +1,8 @@
+---
+layout: page
+title: "PostgreSQL Constraints in Depth"
+description: "Explore how primary keys, foreign keys, unique constraints and checks work together to protect data integrity."
+---
 # Student Notes: PostgreSQL Constraints in Depth
 
 ## 1. Introduction
